@@ -118,13 +118,14 @@ def validate_services(services: list[dict[str, Any]]) -> None:
             if not isinstance(docs, list) or not docs:
                 raise ValueError(f"{name}: '{section_name}' must be a non-empty list")
             for doc in docs:
-                if (
-                    not isinstance(doc, dict)
-                    or not doc.get("label")
-                    or not str(doc.get("url", "")).startswith(("https://", "http://"))
-                ):
+                if not isinstance(doc, dict) or not doc.get("label"):
                     raise ValueError(
-                        f"{name}: each entry in '{section_name}' must have 'label' and valid 'url'"
+                        f"{name}: each entry in '{section_name}' must have 'label'"
+                    )
+                doc_url = doc.get("url")
+                if doc_url is not None and not str(doc_url).startswith(("https://", "http://")):
+                    raise ValueError(
+                        f"{name}: '{section_name}' url must start with https:// or http://"
                     )
 
 
@@ -144,7 +145,13 @@ def format_name(name: str) -> str:
 def format_docs(docs: list[dict[str, str]] | None) -> str:
     if not docs:
         return "-"
-    return " / ".join(f"[{d['label']}]({d['url']})" for d in docs)
+    parts: list[str] = []
+    for d in docs:
+        if d.get("url"):
+            parts.append(f"[{d['label']}]({d['url']})")
+        else:
+            parts.append(d["label"])
+    return " / ".join(parts)
 
 
 def render_readme(services: list[dict[str, Any]]) -> str:
