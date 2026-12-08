@@ -333,7 +333,8 @@
 - name: Businessmap
   url: https://businessmap.io/
   api:
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+    - label: My Account / API キー管理
+      url: https://knowledgebase.businessmap.io/hc/en-us/articles/115003305549-Overview-of-the-My-Account-Menu
 
 - name: Calendly
   url: https://calendly.com/
@@ -418,7 +419,11 @@
 - name: ClickUp
   url: https://clickup.com/
   oauth:
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+    - label: OAuth 認証ドキュメント
+      url: https://developer.clickup.com/docs/authentication
+  api:
+    - label: Personal API Token 再生成
+      url: https://developer.clickup.com/docs/authentication
 
 - name: Clockify
   url: https://clockify.me/
@@ -510,7 +515,7 @@
 - name: CyberMail
   url: https://www.cybersolutions.co.jp/product/cybermail/
   api:
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+    - label: WebAPI キーは提供元サポートへ問い合わせ（URL 不明・PR 歓迎）
 
 - name: cybozu.com 共通管理
   url: https://www.cybozu.com/jp/
@@ -639,7 +644,8 @@
 - name: Domo
   url: https://www.domo.com/ja
   api:
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+    - label: アクセストークンの取り消し
+      url: https://www.domo.com/docs/s/article/360042934494#revoke-an-access-token
 
 - name: Drata
   url: https://drata.com/
@@ -734,7 +740,7 @@
 - name: FileForce
   url: https://www.fileforce.jp/
   oauth:
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+    - label: URL 不明（PR 歓迎）
 
 - name: Firebase
   url: https://firebase.google.com/?hl=ja
@@ -896,12 +902,14 @@
 - name: GMOサイン
   url: https://www.gmosign.com/
   api:
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+    - label: API ユーザーキー・シークレットキー設定
+      url: https://helpcenter.gmosign.com/hc/ja/articles/63175395986969-API%E9%80%A3%E6%90%BA-API%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%AD%E3%83%BC-API%E3%82%B7%E3%83%BC%E3%82%AF%E3%83%AC%E3%83%83%E3%83%88%E3%82%AD%E3%83%BC-%E3%81%AE%E8%A8%AD%E5%AE%9A-%E7%99%BA%E8%A1%8C%E6%96%B9%E6%B3%95
 
 - name: GMOトラスト・ログイン
   url: https://trustlogin.com/
   api:
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+    - label: SCIM IDP 連携設定
+      url: https://support.trustlogin.com/hc/ja/articles/11036000234393-SaaS%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E9%80%A3%E6%90%BA-by-Bundle-Bundle%E3%81%A8%E3%81%AESCIM-IDP%E9%80%A3%E6%90%BA-%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95
 
 - name: Google Ads
   url: https://ads.google.com/
@@ -1056,7 +1064,7 @@
 - name: Hubble (SCIM)
   url: https://hubble-docs.com/
   api:
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+    - label: URL 不明（要ログイン・PR 歓迎）
 
 - name: HubSpot
   url: https://www.hubspot.jp/
@@ -1408,12 +1416,13 @@
 - name: Mekari Jurnal
   url: https://www.jurnal.id/
   oauth:
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+    - label: URL 不明（PR 歓迎）
 
 - name: Mekari Talenta
   url: https://www.talenta.co/
   api:
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+    - label: HMAC API アクセス設定
+      url: https://help-center.talenta.co/hc/en-us/articles/11617708664473-How-to-Set-Talenta-s-HMAC-API-Access
 
 - name: Microsoft 365
   url: https://www.microsoft.com/ja-jp/microsoft-365
@@ -1966,7 +1975,9 @@
   oauth:
     - label: Open API 仕様書（OAuth 2.0）
       url: https://files.splashtop.com/doc/Splashtop_Open_API.pdf
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+  api:
+    - label: サードパーティ統合用 API キー設定
+      url: https://support-splashtopbusiness.splashtop.com/hc/ja/articles/360034476831-%E3%82%B5%E3%83%BC%E3%83%89%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%81%AE%E7%B5%B1%E5%90%88%E3%81%AB%E5%BF%85%E8%A6%81%E3%81%AAAPI%E3%82%AD%E3%83%BC%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95
 
 - name: Square
   url: https://squareup.com/jp/ja
@@ -2026,7 +2037,8 @@
 - name: TalentLMS
   url: https://www.talentlms.com/
   api:
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+    - label: TalentLMS API V2
+      url: https://help.talentlms.com/hc/en-us/articles/24874457011356-TalentLMS-API-V2
 
 - name: TeamGantt
   url: https://www.teamgantt.com/
@@ -2068,7 +2080,8 @@
 - name: TestRail
   url: https://www.testrail.com/
   api:
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+    - label: API Management Dashboard
+      url: https://support.testrail.com/hc/en-us/articles/53326600062100-Managing-API-Access-with-the-API-Management-Dashboard
 
 - name: TimeCrowd
   url: https://timecrowd.net/
@@ -2246,7 +2259,7 @@
 - name: ZAC
   url: https://www.oro.com/zac/
   oauth:
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+    - label: URL 不明（要ログイン・PR 歓迎）
 
 - name: Zapier
   url: https://zapier.com/
@@ -2427,7 +2440,7 @@
 - name: ホットプロファイル
   url: https://www.hammock.jp/hpr/
   api:
-    - label: URL 不明（ボット対策で未確認・PR 歓迎）
+    - label: URL 不明（要ログイン・PR 歓迎）
 
 - name: マネーフォワード クラウド人事管理
   url: https://biz.moneyforward.com/employee/
