@@ -1,0 +1,41 @@
+name: Validate YAML & Check Links
+
+on:
+  schedule:
+    # 毎週月曜 09:00 JST (00:00 UTC) に実行
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "services.yaml"
+      - "scripts/generate_readme.py"
+
+jobs:
+  validate-and-check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyYAML
+        run: pip install pyyaml
+
+      - name: Validate services.yaml and render README.md
+        run: python3 scripts/generate_readme.py
+
+      - name: Check links with lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --verbose
+            --no-progress
+            --accept 200,204,206,403,429
+            --exclude "https://example\.com/"
+            --exclude "https://docs\.example\.com/.*"
+            README.md
+          fail: true
