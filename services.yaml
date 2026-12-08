@@ -370,10 +370,10 @@
 - name: Chatwork
   url: https://go.chatwork.com/ja/
   oauth:
-    - label: OAuth クライアント
+    - label: OAuth クライアント（シークレット再発行）
       url: https://help.chatwork.com/hc/ja/articles/115000169521-OAuth%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B
   api:
-    - label: API トークン
+    - label: API トークン（再発行）
       url: https://help.chatwork.com/hc/ja/articles/115000172402-API%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%82%92%E7%99%BA%E8%A1%8C%E3%81%99%E3%82%8B
 
 - name: Cisco Duo
@@ -442,7 +442,7 @@
 - name: Cloudflare
   url: https://www.cloudflare.com/
   api:
-    - label: Roll tokens
+    - label: API トークンのロール（再発行・無効化）
       url: https://developers.cloudflare.com/fundamentals/api/how-to/roll-token/
 
 - name: Cloudflare Zero Trust
@@ -894,9 +894,9 @@
     - label: OAuth 連携
       url: https://docs.gitlab.com/ja-jp/integration/oauth_provider/
   api:
-    - label: PAT
+    - label: PAT の失効・ローテーション
       url: https://docs.gitlab.com/ja-jp/user/profile/personal_access_tokens/
-    - label: グループトークン
+    - label: グループトークンの失効・ローテーション
       url: https://docs.gitlab.com/ja-jp/user/group/settings/group_access_tokens/
 
 - name: GMOサイン
@@ -1029,10 +1029,10 @@
 - name: Heroku
   url: https://www.heroku.com/
   oauth:
-    - label: OAuth
+    - label: OAuth（承認の取り消し）
       url: https://devcenter.heroku.com/ja/articles/oauth
   api:
-    - label: API 認証
+    - label: Heroku CLI 認証
       url: https://devcenter.heroku.com/ja/articles/authentication
 
 - name: Hex
@@ -1150,7 +1150,7 @@
 - name: Kandji (Iru)
   url: https://www.kandji.io/
   api:
-    - label: Kandji API
+    - label: Kandji API（トークン取り消し）
       url: https://support.kandji.io/kb/kandji-api
 
 - name: Keeper
@@ -1170,10 +1170,10 @@
 - name: Kibela
   url: https://kibe.la/
   oauth:
-    - label: 連携済みアプリ
+    - label: 連携済みアプリ管理
       url: https://support.kibe.la/ja-jp/%E9%80%A3%E6%90%BA%E6%B8%88%E3%81%BF%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1-%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E7%AE%A1%E7%90%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6
   api:
-    - label: アクセストークン
+    - label: API アクセストークン管理
       url: https://support.kibe.la/ja-jp/api%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88-%E3%82%AF%E3%83%B3%E3%81%AE%E5%8F%96%E5%BE%97%E6%96%B9%E6%B3%95%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-
 
 - name: kickflow
@@ -1295,7 +1295,7 @@
 - name: Linear
   url: https://linear.app/
   oauth:
-    - label: "Security & Access"
+    - label: "Security & Access（連携アプリ・API キー）"
       url: https://linear.app/docs/security-and-access
   api:
     - label: "API & Webhooks"
@@ -1586,7 +1586,7 @@
 - name: OneLogin
   url: https://www.onelogin.com/
   api:
-    - label: API Credentials
+    - label: API Credentials 管理
       url: https://developers.onelogin.com/api-docs/2/getting-started/working-with-api-credentials/
 
 - name: Onshape
@@ -1646,7 +1646,7 @@
     - label: Linked Accounts 解除
       url: https://docs.pagerduty.com/account-admin/user-profile/user-settings
   api:
-    - label: API Access Keys
+    - label: API アクセスキー管理
       url: https://docs.pagerduty.com/account-admin/api-access-keys
 
 - name: PandaDoc
@@ -1847,15 +1847,15 @@
 - name: SendGrid
   url: https://sendgrid.com/
   api:
-    - label: API Keys
+    - label: API キー管理・削除
       url: https://sendgrid.kke.co.jp/docs/User_Manual_JP/Settings/api_keys.html
-    - label: Twilio SendGrid 公式
+    - label: API キー削除（Twilio 公式）
       url: https://www.twilio.com/docs/sendgrid/ui/account-and-settings/api-keys
 
 - name: Sentry
   url: https://sentry.io/
   api:
-    - label: Auth Tokens
+    - label: Auth Tokens（トークン取り消し）
       url: https://docs.sentry.io/account/auth-tokens/
     - label: Internal Integration
       url: https://docs.sentry.io/integrations/integration-platform/internal-integration/
@@ -1945,7 +1945,7 @@
 - name: Snyk
   url: https://snyk.io/
   api:
-    - label: API トークン
+    - label: API トークンの取り消し・再生成
       url: https://docs.snyk.io/developer-tools/snyk-api/authentication-for-api/revoke-and-regenerate-a-snyk-api-token
     - label: PAT
       url: https://docs.snyk.io/developer-tools/snyk-api/authentication-for-api/personal-access-tokens-pats
@@ -2055,7 +2055,7 @@
   oauth:
     - label: Salesforce OAuth セッション管理
       url: https://help.salesforce.com/s/articleView?language=ja&id=xcloud.connected_app_manage_current_sessions.htm&type=5
-    - label: TeamSpirit マニュアル（URL 不明・要ログイン）
+    - label: TeamSpirit マニュアル（URL 不明・要ログイン・PR 歓迎）
 
 - name: TeamViewer
   url: https://www.teamviewer.com/ja/
@@ -2143,7 +2143,7 @@
     - label: Integration 解除
       url: https://vercel.com/docs/integrations/install-an-integration/product-integration
   api:
-    - label: Access tokens
+    - label: アクセストークン管理
       url: https://vercel.com/docs/accounts/access-tokens
 
 - name: WakaTime
@@ -2215,10 +2215,10 @@
 - name: Wrike
   url: https://www.wrike.com/
   oauth:
-    - label: OAuth 2.0
+    - label: OAuth 2.0（トークン取り消し）
       url: https://developers.wrike.com/docs/oauth-20-authorization
   api:
-    - label: Wrike API
+    - label: Wrike API（トークン無効化）
       url: https://help.wrike.com/hc/ja/articles/210409445-Wrike-API
 
 - name: X-point Cloud
@@ -2270,7 +2270,7 @@
 - name: Zendesk
   url: https://www.zendesk.com/
   oauth:
-    - label: 外部 OAuth クライアント
+    - label: 外部 OAuth クライアント管理・トークン削除
       url: https://support.zendesk.com/hc/ja/articles/9447118302362
   api:
     - label: API トークン管理
