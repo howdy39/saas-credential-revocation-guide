@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 YAML_PATH = ROOT / "services.yaml"
 README_PATH = ROOT / "README.md"
 VALID_DOC_SECTIONS = {"oauth", "api"}
+MAX_URL_DISPLAY_LEN = 30
 
 
 def _unquote(value: str) -> str:
@@ -142,6 +143,16 @@ def format_name(name: str) -> str:
     return f"**{name}**"
 
 
+def format_url(url: str, max_len: int = MAX_URL_DISPLAY_LEN) -> str:
+    label = re.sub(r"^https?://", "", url)
+    if label.startswith("www.") and label.count(".") >= 2:
+        label = label[4:]
+    label = label.rstrip("/")
+    if len(label) > max_len:
+        label = label[: max_len - 1] + "…"
+    return f"[{label}]({url})"
+
+
 def format_docs(docs: list[dict[str, str]] | None) -> str:
     if not docs:
         return "-"
@@ -159,7 +170,7 @@ def render_readme(services: list[dict[str, Any]]) -> str:
     rows: list[str] = []
     for svc in ordered:
         name_cell = format_name(svc["name"])
-        url_cell = svc["url"]
+        url_cell = format_url(svc["url"])
         oauth_cell = format_docs(svc.get("oauth"))
         api_cell = format_docs(svc.get("api"))
         rows.append(f"| {name_cell} | {url_cell} | {oauth_cell} | {api_cell} |")
