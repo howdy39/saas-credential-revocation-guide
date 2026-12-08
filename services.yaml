@@ -1,0 +1,583 @@
+# SaaS 認証情報・OAuth 連携解除ガイド 正データ
+# oauth / api の少なくとも一方を指定してください。
+# main へマージ後、日次の GitHub Actions により README.md 更新用 PR が自動作成されます。
+
+- name: Airtable
+  url: https://www.airtable.com/
+  oauth:
+    - label: OAuth 連携（英語）
+      url: https://support.airtable.com/articles/6811769763-third-party-integrations-via-oauth-overview
+  api:
+    - label: PAT 管理（英語）
+      url: https://support.airtable.com/articles/9934989703-creating-personal-access-tokens
+
+- name: Asana
+  url: https://asana.com/
+  oauth:
+    - label: API / 認可解除
+      url: https://help.asana.com/s/article/api?language=ja
+    - label: 管理者向け連携管理
+      url: https://help.asana.com/s/article/app-management-and-integrations?language=ja
+  api:
+    - label: API / 認可解除
+      url: https://help.asana.com/s/article/api?language=ja
+
+- name: Atlassian (Jira / Confluence)
+  url: https://www.atlassian.com/
+  oauth:
+    - label: サードパーティアプリ管理（一部英語）
+      url: https://support.atlassian.com/ja/security-and-access-policies/docs/manage-your-users-third-party-apps/
+  api:
+    - label: API トークンの取り消し
+      url: https://support.atlassian.com/ja/security-and-access-policies/docs/revoke-user-api-tokens/
+
+- name: Auth0
+  url: https://auth0.com/
+  oauth:
+    - label: トークン取り消し（英語）
+      url: https://auth0.com/docs/secure/tokens/refresh-tokens/revoke-refresh-tokens
+  api:
+    - label: Client Secret ローテーション（英語）
+      url: https://auth0.com/docs/get-started/applications/rotate-client-secret
+
+- name: AWS
+  url: https://aws.amazon.com/
+  api:
+    - label: 公式ドキュメント
+      url: https://docs.aws.amazon.com/ja_jp/IAM/latest/UserGuide/id_credentials_access-keys.html
+
+- name: Backlog
+  url: https://backlog.com/
+  api:
+    - label: 公式ヘルプ
+      url: https://support-ja.backlog.com/hc/ja/articles/360035641754-API%E3%81%AE%E8%A8%AD%E5%AE%9A
+
+- name: Bitbucket (Bitbucket Cloud)
+  url: https://bitbucket.org/
+  oauth:
+    - label: OAuth 認可（一部英語）
+      url: https://support.atlassian.com/ja/bitbucket-cloud/kb/revoke-app-authorization-from-a-bitbucket-account/
+  api:
+    - label: API トークン
+      url: https://support.atlassian.com/ja/bitbucket-cloud/docs/revoke-an-api-token/
+    - label: ワークスペース用
+      url: https://support.atlassian.com/ja/bitbucket-cloud/docs/revoke-a-workspace-access-token/
+
+- name: Bitwarden
+  url: https://bitwarden.com/
+  api:
+    - label: Bitwarden 公開 API
+      url: https://bitwarden.com/ja-jp/help/public-api/
+
+- name: Box
+  url: https://www.box.com/
+  oauth:
+    - label: 統合アプリ設定
+      url: https://docs.box.com/ja/box-admin-tools/how-to-guides-for-admins/application-settings-for-your-enterprise
+  api:
+    - label: Platform アプリ管理
+      url: https://docs.box.com/ja/box-admin-tools/how-to-guides-for-admins/managing-platform-apps
+
+- name: Calendly
+  url: https://calendly.com/
+  oauth:
+    - label: OAuth 取り消し（英語）
+      url: https://developer.calendly.com/api-docs/calendly-o-auth/o-auth/post-oauth-revoke
+  api:
+    - label: PAT 管理（英語）
+      url: https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens
+
+- name: ChatGPT / OpenAI API
+  url: https://openai.com/
+  oauth:
+    - label: ChatGPT 接続済みアプリ
+      url: https://help.openai.com/ja-jp/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt
+  api:
+    - label: API キー管理
+      url: https://help.openai.com/ja-jp/articles/4936850-where-do-i-find-my-openai-api-key
+
+- name: Chatwork
+  url: https://go.chatwork.com/ja/
+  oauth:
+    - label: OAuth クライアント
+      url: https://help.chatwork.com/hc/ja/articles/115000169521-OAuth%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B
+  api:
+    - label: API トークン
+      url: https://help.chatwork.com/hc/ja/articles/115000172402-API%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%82%92%E7%99%BA%E8%A1%8C%E3%81%99%E3%82%8B
+
+- name: Claude コンソール (Anthropic)
+  url: https://www.anthropic.com/
+  api:
+    - label: 開発者 API キー
+      url: https://platform.claude.com/docs/ja/manage-claude/api-keys
+
+- name: Cloudflare
+  url: https://www.cloudflare.com/
+  api:
+    - label: Roll tokens（英語）
+      url: https://developers.cloudflare.com/fundamentals/api/how-to/roll-token/
+
+- name: CloudGate UNO
+  url: https://www.cloudgate.jp/
+  api:
+    - label: API クライアント
+      url: https://cg-support.isr.co.jp/hc/ja/articles/900001138486-API%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E7%94%BB%E9%9D%A2-API%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%BF%E3%83%96
+    - label: SP 削除
+      url: https://cg-support.isr.co.jp/hc/ja/articles/8422999722265-%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%97%E3%83%AD%E3%83%90%E3%82%A4%E3%83%80%E3%83%BC%E3%82%92%E5%89%8A%E9%99%A4%E3%81%99%E3%82%8B
+
+- name: Datadog
+  url: https://www.datadoghq.com/
+  api:
+    - label: API / アプリケーションキー
+      url: https://docs.datadoghq.com/ja/account_management/api-app-keys/
+
+- name: DirectCloud
+  url: https://directcloud.jp/
+  api:
+    - label: API キー管理
+      url: https://help.directcloud.jp/s/article/operation-of-administrator-function11164
+
+- name: Discord
+  url: https://discord.com/
+  oauth:
+    - label: アプリの使い方
+      url: https://support-apps.discord.com/hc/ja/articles/26593412574359-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9
+  api:
+    - label: Bot トークン（英語）
+      url: https://support-dev.discord.com/hc/en-us/articles/6470840524311-Why-can-t-I-copy-my-bot-s-token
+
+- name: DocBase
+  url: https://docbase.io/
+  api:
+    - label: セキュリティパック
+      url: https://help.docbase.io/posts/250561
+    - label: API ドキュメント
+      url: https://help.docbase.io/posts/45703
+
+- name: DocuSign
+  url: https://www.docusign.com/
+  oauth:
+    - label: 同意取り消し（英語）
+      url: https://developers.docusign.com/platform/auth/consent/
+  api:
+    - label: アプリとキー
+      url: https://support.docusign.com/s/document-item?language=ja&bundleId=pik1583277475390&topicId=pmp1583277397015.html&_LANG=jajp
+
+- name: Dropbox Business
+  url: https://www.dropbox.com/
+  oauth:
+    - label: チームアプリ管理
+      url: https://help.dropbox.com/ja-jp/integrations/app-integrations
+    - label: 個人リンク解除
+      url: https://help.dropbox.com/ja-jp/integrations/third-party-apps
+
+- name: esa
+  url: https://esa.io/
+  oauth:
+    - label: API アクセス設定
+      url: https://docs.esa.io/posts/556
+  api:
+    - label: API アクセス設定
+      url: https://docs.esa.io/posts/556
+    - label: アクセスリクエスト
+      url: https://docs.esa.io/posts/558
+
+- name: freee
+  url: https://www.freee.co.jp/
+  oauth:
+    - label: 公式ヘルプ
+      url: https://support.freee.co.jp/hc/ja/articles/360028792712-freee%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9
+
+- name: freeeサイン
+  url: https://www.freee.co.jp/sign/
+  oauth:
+    - label: OAuth クライアント
+      url: https://support.freee.co.jp/hc/ja/articles/7119702256537-OAuth2-0API%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B
+    - label: API 仕様
+      url: https://ninja-sign.com/v1/docs#/
+  api:
+    - label: 認証版 API ガイド
+      url: https://support.freee.co.jp/hc/ja/articles/7509424637721-freee%E3%82%B5%E3%82%A4%E3%83%B3%E8%AA%8D%E8%A8%BC%E7%89%88API-%E5%88%A9%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89
+
+- name: GitHub
+  url: https://github.com/
+  oauth:
+    - label: OAuth アプリの拒否
+      url: https://docs.github.com/ja/organizations/managing-oauth-access-to-your-organizations-data/denying-access-to-a-previously-approved-oauth-app-for-your-organization
+  api:
+    - label: PAT の取り消し
+      url: https://docs.github.com/ja/organizations/managing-programmatic-access-to-your-organization/reviewing-and-revoking-personal-access-tokens-in-your-organization
+
+- name: GitLab
+  url: https://about.gitlab.com/
+  oauth:
+    - label: OAuth 連携
+      url: https://docs.gitlab.com/ja-jp/integration/oauth_provider/
+  api:
+    - label: PAT
+      url: https://docs.gitlab.com/ja-jp/user/profile/personal_access_tokens/
+    - label: グループトークン
+      url: https://docs.gitlab.com/ja-jp/user/group/settings/group_access_tokens/
+
+- name: GMOトラスト・ログイン
+  url: https://trustlogin.com/
+  api:
+    - label: 公式サポート
+      url: https://support.trustlogin.com/hc/ja
+
+- name: Google Cloud
+  url: https://cloud.google.com/
+  api:
+    - label: 公式ドキュメント
+      url: https://docs.cloud.google.com/iam/docs/keys-create-delete?hl=ja
+
+- name: Google Workspace
+  url: https://workspace.google.com/
+  oauth:
+    - label: 公式ヘルプ
+      url: https://support.google.com/a/answer/7281227?hl=ja
+
+- name: HENNGE One
+  url: https://hennge.com/jp/service/one/
+  api:
+    - label: API 機能の利用方法
+      url: https://support.hdeone.com/hc/ja/articles/43325331847065--Access-Control-API-%E6%A9%9F%E8%83%BD%E3%81%AE%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95
+
+- name: Heroku
+  url: https://www.heroku.com/
+  oauth:
+    - label: OAuth
+      url: https://devcenter.heroku.com/ja/articles/oauth
+  api:
+    - label: API 認証
+      url: https://devcenter.heroku.com/ja/articles/authentication
+
+- name: HubSpot
+  url: https://www.hubspot.jp/
+  oauth:
+    - label: 公式ヘルプ
+      url: https://knowledge.hubspot.com/ja/integrations/manage-your-connected-apps
+
+- name: Kandji
+  url: https://www.kandji.io/
+  api:
+    - label: Kandji API（英語）
+      url: https://support.kandji.io/kb/kandji-api
+
+- name: Keeper
+  url: https://www.keepersecurity.com/
+  api:
+    - label: 管理者向け REST API
+      url: https://docs.keeper.io/keeperpam/jp/commander-cli/admin-rest-api
+    - label: アクセス取り消し
+      url: https://docs.keeper.io/keeperpam/jp/secrets-manager/about/security-encryption-model
+
+- name: Kibela
+  url: https://kibe.la/
+  oauth:
+    - label: 連携済みアプリ
+      url: https://support.kibe.la/ja-jp/%E9%80%A3%E6%90%BA%E6%B8%88%E3%81%BF%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1-%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E7%AE%A1%E7%90%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6
+  api:
+    - label: アクセストークン
+      url: https://support.kibe.la/ja-jp/api%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88-%E3%82%AF%E3%83%B3%E3%81%AE%E5%8F%96%E5%BE%97%E6%96%B9%E6%B3%95%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-
+
+- name: KING OF TIME
+  url: https://www.kingoftime.jp/
+  api:
+    - label: WebAPI 利用ガイド
+      url: https://support.ta.kingoftime.jp/hc/ja/articles/360038857633-API%E9%80%A3%E6%90%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E4%BB%A5%E5%A4%96%E3%81%AB-%E7%9B%B4%E6%8E%A5WebAPI%E3%82%92%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95
+
+- name: kintone (cybozu.com)
+  url: https://kintone.cybozu.co.jp/
+  oauth:
+    - label: 外部連携解除
+      url: https://jp.kintone.help/general/ja/user/list_personal/cooperation
+  api:
+    - label: kintone API トークン
+      url: https://jp.kintone.help/k/ja/app/api/api_token
+    - label: 共通管理 API トークン
+      url: https://jp.kintone.help/general/ja/admin/list_externalservices/api_token
+
+- name: LANSCOPE
+  url: https://www.lanscope.jp/
+  api:
+    - label: サポート案内（要ログイン）
+      url: https://www.lanscope.jp/endpoint-manager/support/user/
+
+- name: Lark
+  url: https://www.larksuite.com/
+  oauth:
+    - label: アプリ削除・無効化
+      url: https://www.larksuite.com/hc/ja-JP/articles/284874730500-%E7%AE%A1%E7%90%86%E8%80%85-%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9%E3%81%8B%E3%82%89%E3%82%A2%E3%83%97%E3%83%AA%E3%82%92%E5%89%8A%E9%99%A4%E3%83%BB%E7%84%A1%E5%8A%B9%E5%8C%96%E3%81%99%E3%82%8B
+
+- name: LastPass
+  url: https://www.lastpass.com/
+  api:
+    - label: Enterprise API（英語）
+      url: https://support.lastpass.com/s/document-item?bundleId=lastpass&topicId=LastPass%2Fenterprise_api_reset_provisioning_hash.html&_LANG=enus
+
+- name: LINE WORKS
+  url: https://line-works.com/
+  oauth:
+    - label: 認可・認証
+      url: https://developers.worksmobile.com/jp/docs/auth
+  api:
+    - label: SCIM 長期トークン
+      url: https://developers.worksmobile.com/jp/docs/scim-long-lived-token
+
+- name: Linear
+  url: https://linear.app/
+  oauth:
+    - label: "Security & Access（英語）"
+      url: https://linear.app/docs/security-and-access
+  api:
+    - label: "API & Webhooks（英語）"
+      url: https://linear.app/docs/api-and-webhooks
+
+- name: Lucidchart
+  url: https://www.lucidchart.com/
+  oauth:
+    - label: アカウント設定
+      url: https://help.lucid.co/hc/ja/articles/360049864551-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E8%A8%AD%E5%AE%9A%E3%81%B8%E3%81%AE%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%A8%E6%9B%B4%E6%96%B0
+  api:
+    - label: 開発者ツール / SCIM
+      url: https://help.lucid.co/hc/ja/articles/17919029366164-Lucid-%E3%81%AE%E9%96%8B%E7%99%BA%E8%80%85%E3%83%84%E3%83%BC%E3%83%AB
+
+- name: Microsoft Entra ID (Microsoft 365)
+  url: https://www.microsoft.com/ja-jp/security/business/identity-access/microsoft-entra-id
+  oauth:
+    - label: アプリ削除
+      url: https://learn.microsoft.com/ja-jp/entra/identity/enterprise-apps/delete-application-portal
+    - label: アクセス許可の確認・取り消し
+      url: https://learn.microsoft.com/ja-jp/entra/identity/enterprise-apps/manage-application-permissions
+
+- name: Miro
+  url: https://miro.com/
+  oauth:
+    - label: アプリ削除
+      url: https://help.miro.com/hc/ja/articles/360017731093-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95
+    - label: アプリ管理
+      url: https://help.miro.com/hc/ja/articles/4404659741458-%E3%82%A2%E3%83%97%E3%83%AA%E7%AE%A1%E7%90%86
+
+- name: Netlify
+  url: https://www.netlify.com/
+  oauth:
+    - label: トークン・OAuth 取り消し（英語）
+      url: https://docs.netlify.com/api-and-cli-guides/cli-guides/get-started-with-cli/
+  api:
+    - label: トークン・OAuth 取り消し（英語）
+      url: https://docs.netlify.com/api-and-cli-guides/cli-guides/get-started-with-cli/
+
+- name: Netskope
+  url: https://www.netskope.com/
+  api:
+    - label: RBAC / トークン管理（英語）
+      url: https://docs.netskope.com/en/administrators-rbac-v3#create-a-new-service-account
+    - label: REST API v2（英語）
+      url: https://docs.netskope.com/en/rest-api-v2-overview-312207
+
+- name: New Relic
+  url: https://newrelic.com/
+  api:
+    - label: New Relic API キー
+      url: https://docs.newrelic.com/jp/docs/apis/intro-apis/new-relic-api-keys/
+
+- name: NotePM
+  url: https://notepm.jp/
+  api:
+    - label: API 機能の無効化
+      url: https://help.notepm.jp/hc/ja/articles/17261014906521-%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%AE%E7%99%BA%E8%A1%8C-API%E6%A9%9F%E8%83%BD-%E3%82%92%E7%84%A1%E5%8A%B9%E3%81%AB%E3%81%99%E3%82%8B
+    - label: API ドキュメント
+      url: https://notepm.jp/docs/api
+
+- name: Notion
+  url: https://www.notion.com/
+  oauth:
+    - label: 公式ヘルプ
+      url: https://www.notion.com/ja/help/add-and-manage-connections-with-the-api
+  api:
+    - label: 公式ヘルプ
+      url: https://www.notion.com/ja/help/add-and-manage-connections-with-the-api
+
+- name: Okta
+  url: https://www.okta.com/
+  api:
+    - label: API トークン管理
+      url: https://help.okta.com/oie/ja-jp/content/topics/security/api.htm
+
+- name: OneLogin
+  url: https://www.onelogin.com/
+  api:
+    - label: API Credentials（英語）
+      url: https://developers.onelogin.com/api-docs/2/getting-started/working-with-api-credentials/
+
+- name: PagerDuty
+  url: https://www.pagerduty.com/
+  api:
+    - label: API Access Keys（英語）
+      url: https://docs.pagerduty.com/account-admin/api-access-keys
+
+- name: Salesforce
+  url: https://www.salesforce.com/
+  oauth:
+    - label: OAuth セッション管理
+      url: https://help.salesforce.com/s/articleView?language=ja&id=xcloud.connected_app_manage_current_sessions.htm&type=5
+
+- name: Sansan
+  url: https://jp.sansan.com/
+  api:
+    - label: API 連携ガイド
+      url: https://jp-help.sansan.com/hc/ja/articles/206511517-API%E3%82%92%E5%88%A9%E7%94%A8%E3%81%97%E3%81%A6%E4%BB%96%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%A8%E9%80%A3%E6%90%BA%E3%81%99%E3%82%8B
+    - label: ユーザー一時停止
+      url: https://jp-help.sansan.com/hc/ja/articles/15640494829337-%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%92%E4%B8%80%E6%99%82%E5%81%9C%E6%AD%A2%E3%81%99%E3%82%8B
+
+- name: SendGrid
+  url: https://sendgrid.com/
+  api:
+    - label: API Keys（日本語）
+      url: https://sendgrid.kke.co.jp/docs/User_Manual_JP/Settings/api_keys.html
+    - label: Twilio 公式（英語）
+      url: https://www.twilio.com/docs/sendgrid/ui/account-and-settings/api-keys
+
+- name: Sentry
+  url: https://sentry.io/
+  api:
+    - label: Auth Tokens（英語）
+      url: https://docs.sentry.io/account/auth-tokens/
+    - label: Internal Integration（英語）
+      url: https://docs.sentry.io/integrations/integration-platform/internal-integration/
+
+- name: Slack
+  url: https://slack.com/
+  oauth:
+    - label: 公式ヘルプ
+      url: https://slack.com/intl/ja-jp/help/articles/360003125231-%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9%E3%81%8B%E3%82%89%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%A4%E3%83%B3%E3%83%86%E3%82%B0%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E5%89%8A%E9%99%A4%E3%81%99%E3%82%8B
+
+- name: SmartHR
+  url: https://smarthr.jp/
+  oauth:
+    - label: 連携停止（要ログイン）
+      url: https://support.smarthr.jp/ja/help/articles/a315cdcf-3e83-469b-ac92-ed3ebb44d0aa/
+    - label: 連携アプリ削除（要ログイン）
+      url: https://support.smarthr.jp/ja/help/articles/6b4687dd-d00d-45a2-b8fc-293d071fb956/
+  api:
+    - label: アクセストークン（要ログイン）
+      url: https://support.smarthr.jp/ja/help/articles/360026266033/
+
+- name: Snyk
+  url: https://snyk.io/
+  api:
+    - label: API トークン（英語）
+      url: https://docs.snyk.io/developer-tools/snyk-api/authentication-for-api/revoke-and-regenerate-a-snyk-api-token
+    - label: PAT（英語）
+      url: https://docs.snyk.io/developer-tools/snyk-api/authentication-for-api/personal-access-tokens-pats
+    - label: Service Account（英語）
+      url: https://docs.snyk.io/platform-administration/service-accounts/service-accounts
+
+- name: Trello
+  url: https://trello.com/
+  oauth:
+    - label: トークンの取り消し
+      url: https://support.atlassian.com/ja/trello/docs/revoking-a-trello-token/
+  api:
+    - label: トークンの取り消し
+      url: https://support.atlassian.com/ja/trello/docs/revoking-a-trello-token/
+
+- name: Vercel
+  url: https://vercel.com/
+  oauth:
+    - label: Integration 解除（英語）
+      url: https://vercel.com/docs/integrations/install-an-integration/product-integration
+  api:
+    - label: Access tokens（英語）
+      url: https://vercel.com/docs/accounts/access-tokens
+
+- name: Webex
+  url: https://www.webex.com/
+  oauth:
+    - label: アクセス取り消し
+      url: https://help.webex.com/ja-jp/article/osit0i/Webex-Meetings-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%8B%E3%82%89%E3%81%AE%E3%82%B5%E3%83%BC%E3%83%89%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E7%B5%B1%E5%90%88%E3%82%92%E5%8F%96%E3%82%8A%E6%B6%88%E3%81%99
+    - label: Control Hub 設定
+      url: https://help.webex.com/ja-jp/article/4c30cx/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%AB%E3%83%8F%E3%83%96%E3%81%A7-Webex-%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AE%E3%82%B5%E3%83%BC%E3%83%89%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E7%B5%B1%E5%90%88%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%97%E3%81%BE%E3%81%99
+
+- name: Wrike
+  url: https://www.wrike.com/
+  oauth:
+    - label: OAuth 2.0（英語）
+      url: https://developers.wrike.com/docs/oauth-20-authorization
+  api:
+    - label: Wrike API
+      url: https://help.wrike.com/hc/ja/articles/210409445-Wrike-API
+
+- name: X-point Cloud
+  url: https://www.atled.jp/xpoint_cloud/
+  oauth:
+    - label: REST API 利用ガイド
+      url: https://atled-workflow.github.io/X-point-doc/api/doc/manual.html
+  api:
+    - label: REST API 利用ガイド
+      url: https://atled-workflow.github.io/X-point-doc/api/doc/manual.html
+
+- name: Zapier
+  url: https://zapier.com/
+  oauth:
+    - label: App Connections 管理（英語）
+      url: https://help.zapier.com/hc/en-us/articles/8496290788109-Manage-your-app-connections
+
+- name: Zendesk
+  url: https://www.zendesk.com/
+  oauth:
+    - label: 外部 OAuth クライアント
+      url: https://support.zendesk.com/hc/ja/articles/9447118302362
+  api:
+    - label: API トークン管理
+      url: https://support.zendesk.com/hc/ja/articles/4408889192858-Zendesk-API%E3%81%B8%E3%81%AEAPI%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%AE%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E7%AE%A1%E7%90%86
+
+- name: Zoom
+  url: https://www.zoom.com/
+  oauth:
+    - label: Marketplace アプリ管理
+      url: https://support.zoom.com/hc/ja/article?id=zm_kb&sysparm_article=KB0060124
+    - label: Server-to-Server OAuth（英語）
+      url: https://developers.zoom.us/docs/internal-apps/s2s-oauth/
+
+- name: カオナビ
+  url: https://www.kaonavi.jp/
+  api:
+    - label: API v2 仕様
+      url: https://developer.kaonavi.jp/api/v2.0/index.html
+
+- name: ジョブカン
+  url: https://jobcan.ne.jp/
+  api:
+    - label: アクセストークン設定
+      url: https://jobcan.zendesk.com/hc/ja/articles/4405597884569-%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%AE%E5%8F%96%E5%BE%97%E6%96%B9%E6%B3%95
+
+- name: セキュリオ
+  url: https://www.lrm.jp/seculio/
+  api:
+    - label: SCIM トークン再発行手順
+      url: https://support.lrm.jp/hc/ja/articles/65044599159961--%E6%B3%A8%E6%84%8F%E5%96%9A%E8%B5%B7-Josys%E9%80%A3%E6%90%BA%E3%82%92%E3%81%94%E5%88%A9%E7%94%A8%E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%B8-SCIM-API%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E5%86%8D%E7%99%BA%E8%A1%8C%E3%81%AE%E3%81%8A%E9%A1%98%E3%81%84
+    - label: SCIM 仕様書
+      url: https://support.lrm.jp/hc/ja/articles/39998469477273-SCIM-API-%E4%BB%95%E6%A7%98%E6%9B%B8
+
+- name: バクラク
+  url: https://bakuraku.jp/
+  api:
+    - label: 公式ヘルプ（要ログイン）
+      url: https://bakuraku-id.layerx.jp/hc/ja
+
+- name: ハーモス勤怠
+  url: https://hrmos.co/kintai/
+  api:
+    - label: 公式 FAQ（詳細マニュアル要ログイン）
+      url: https://hrmos.co/kintai/faq/
+
+- name: マネーフォワード クラウド
+  url: https://biz.moneyforward.com/
+  oauth:
+    - label: 連携中アプリの解除
+      url: https://biz.moneyforward.com/support/app-portal/guide/g016.html
+  api:
+    - label: API キー削除
+      url: https://biz.moneyforward.com/support/app-portal/guide/g017.html
