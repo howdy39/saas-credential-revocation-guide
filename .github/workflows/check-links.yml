@@ -39,6 +39,9 @@ jobs:
             --accept 200,204,206,401,403,429
             --exclude "https://example\.com/"
             --exclude "https://docs\.example\.com/.*"
-            --exclude "https://www\.servicenow\.com/jp/"
+            --exclude "^https://www\.servicenow\.com/jp/$"
+            --exclude "^https://www\.bugsnag\.com/$"
+            --exclude "^https://clickhouse\.com/$"
+            --exclude "^https://www\.domo\.com/ja$"
             README.md
           fail: true
