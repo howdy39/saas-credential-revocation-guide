@@ -16,6 +16,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -28,11 +30,53 @@ jobs:
       - name: Generate README.md
         run: python3 scripts/generate_readme.py
 
+      - name: Build PR body with source changes
+        id: pr-body
+        run: |
+          python3 - <<'PY'
+          import os, re, subprocess
+
+          def git(*args):
+              return subprocess.check_output(["git", *args], text=True).strip()
+
+          last_readme = git("log", "-n", "1", "--first-parent", "--format=%H", "--", "README.md")
+          rev_range = f"{last_readme}..HEAD" if last_readme else "HEAD"
+          raw = git(
+              "log", rev_range, "--first-parent",
+              "--pretty=format:%h%x1f%s%x1f%b%x1e",
+              "--", "services.yaml", "scripts/generate_readme.py",
+          )
+
+          items = []
+          for record in raw.split("\x1e"):
+              record = record.strip()
+              if not record:
+                  continue
+              short_hash, subject, body = (record.split("\x1f", 2) + ["", ""])[:3]
+              m = re.match(r"^Merge pull request (#\d+) from ", subject)
+              first_body_line = next((l.strip() for l in body.splitlines() if l.strip()), "")
+              if m and first_body_line:
+                  items.append(f"- {m.group(1)} {first_body_line} (`{short_hash}`)")
+              else:
+                  items.append(f"- {subject} (`{short_hash}`)")
+
+          lines = ["`services.yaml` の更新に伴い `README.md` を自動生成しました。"]
+          if items:
+              lines.append("")
+              lines.append("### 反映元の変更")
+              lines.extend(items)
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write("body<<EOF_PR_BODY\n")
+              f.write("\n".join(lines) + "\n")
+              f.write("EOF_PR_BODY\n")
+          PY
+
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v7
         with:
           commit-message: "docs: auto-update README.md from services.yaml"
           title: "docs: auto-update README.md from services.yaml"
-          body: "`services.yaml` の更新に伴い `README.md` を自動生成しました。"
+          body: ${{ steps.pr-body.outputs.body }}
           branch: auto/update-readme
           delete-branch: true
