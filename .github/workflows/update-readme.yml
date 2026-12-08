@@ -79,4 +79,5 @@ jobs:
           title: "docs: auto-update README.md from services.yaml"
           body: ${{ steps.pr-body.outputs.body }}
           branch: auto/update-readme
+          reviewers: ${{ github.repository_owner }}
           delete-branch: true
