@@ -525,7 +525,7 @@
       url: https://help.miro.com/hc/ja/articles/4404659741458-%E3%82%A2%E3%83%97%E3%83%AA%E7%AE%A1%E7%90%86
 
 - name: Monday.com
-  url: https://monday.com/lang/ja
+  url: https://monday.com/
   oauth:
     - label: 管理セクション（アプリ管理）
       url: https://support.monday.com/hc/ja/articles/115005321509-monday-com-%E3%81%AE%E7%AE%A1%E7%90%86%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3
