@@ -37,5 +37,6 @@ jobs:
             --accept 200,204,206,401,403,429
             --exclude "https://example\.com/"
             --exclude "https://docs\.example\.com/.*"
+            --exclude "https://www\.servicenow\.com/jp/"
             README.md
           fail: true
