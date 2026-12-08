@@ -238,7 +238,7 @@
       url: https://support.google.com/a/answer/7281227?hl=ja
 
 - name: HENNGE One
-  url: https://hennge.com/jp/service/henngeone/
+  url: https://hennge.com/jp/service/one/
   api:
     - label: API 機能の利用方法
       url: https://support.hdeone.com/hc/ja/articles/43325331847065--Access-Control-API-%E6%A9%9F%E8%83%BD%E3%81%AE%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95
@@ -568,7 +568,7 @@
       url: https://bakuraku-id.layerx.jp/hc/ja
 
 - name: ハーモス勤怠
-  url: https://hrmos.co/b2b/kintai/
+  url: https://hrmos.co/kintai/
   api:
     - label: 公式 FAQ（詳細マニュアル要ログイン）
       url: https://hrmos.co/kintai/faq/

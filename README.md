@@ -41,7 +41,7 @@
 | **GMOトラスト・ログイン** | https://trustlogin.com/ | - | [公式サポート](https://support.trustlogin.com/hc/ja) |
 | **Google Cloud** | https://cloud.google.com/ | - | [公式ドキュメント](https://docs.cloud.google.com/iam/docs/keys-create-delete?hl=ja) |
 | **Google Workspace** | https://workspace.google.com/ | [公式ヘルプ](https://support.google.com/a/answer/7281227?hl=ja) | - |
-| **HENNGE One** | https://hennge.com/jp/service/henngeone/ | - | [API 機能の利用方法](https://support.hdeone.com/hc/ja/articles/43325331847065--Access-Control-API-%E6%A9%9F%E8%83%BD%E3%81%AE%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95) |
+| **HENNGE One** | https://hennge.com/jp/service/one/ | - | [API 機能の利用方法](https://support.hdeone.com/hc/ja/articles/43325331847065--Access-Control-API-%E6%A9%9F%E8%83%BD%E3%81%AE%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95) |
 | **Heroku** | https://www.heroku.com/ | [OAuth](https://devcenter.heroku.com/ja/articles/oauth) | [API 認証](https://devcenter.heroku.com/ja/articles/authentication) |
 | **HubSpot** | https://www.hubspot.jp/ | [公式ヘルプ](https://knowledge.hubspot.com/ja/integrations/manage-your-connected-apps) | - |
 | **Kandji** | https://www.kandji.io/ | - | [Kandji API（英語）](https://support.kandji.io/kb/kandji-api) |
@@ -83,7 +83,7 @@
 | **カオナビ** | https://www.kaonavi.jp/ | - | [API v2 仕様](https://developer.kaonavi.jp/api/v2.0/index.html) |
 | **ジョブカン** | https://jobcan.ne.jp/ | - | [アクセストークン設定](https://jobcan.zendesk.com/hc/ja/articles/4405597884569-%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%AE%E5%8F%96%E5%BE%97%E6%96%B9%E6%B3%95) |
 | **セキュリオ** | https://www.lrm.jp/seculio/ | - | [SCIM トークン再発行手順](https://support.lrm.jp/hc/ja/articles/65044599159961--%E6%B3%A8%E6%84%8F%E5%96%9A%E8%B5%B7-Josys%E9%80%A3%E6%90%BA%E3%82%92%E3%81%94%E5%88%A9%E7%94%A8%E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%B8-SCIM-API%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E5%86%8D%E7%99%BA%E8%A1%8C%E3%81%AE%E3%81%8A%E9%A1%98%E3%81%84) / [SCIM 仕様書](https://support.lrm.jp/hc/ja/articles/39998469477273-SCIM-API-%E4%BB%95%E6%A7%98%E6%9B%B8) |
-| **ハーモス勤怠** | https://hrmos.co/b2b/kintai/ | - | [公式 FAQ（詳細マニュアル要ログイン）](https://hrmos.co/kintai/faq/) |
+| **ハーモス勤怠** | https://hrmos.co/kintai/ | - | [公式 FAQ（詳細マニュアル要ログイン）](https://hrmos.co/kintai/faq/) |
 | **バクラク** | https://bakuraku.jp/ | - | [公式ヘルプ（要ログイン）](https://bakuraku-id.layerx.jp/hc/ja) |
 | **マネーフォワード クラウド** | https://biz.moneyforward.com/ | [連携中アプリの解除](https://biz.moneyforward.com/support/app-portal/guide/g016.html) | [API キー削除](https://biz.moneyforward.com/support/app-portal/guide/g017.html) |
 
