@@ -208,7 +208,7 @@
     - label: OAuth アプリ連携解除（Nulab）
       url: https://support-ja.nulab.com/hc/ja/articles/115001055548-%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E7%AE%A1%E7%90%86
   api:
-    - label: 公式ヘルプ
+    - label: API キー設定・削除
       url: https://support-ja.backlog.com/hc/ja/articles/360035641754-API%E3%81%AE%E8%A8%AD%E5%AE%9A
 
 - name: BambooHR
@@ -238,12 +238,12 @@
 - name: Bitbucket (Bitbucket Cloud)
   url: https://bitbucket.org/
   oauth:
-    - label: OAuth 認可
+    - label: OAuth 認可の取り消し
       url: https://support.atlassian.com/ja/bitbucket-cloud/kb/revoke-app-authorization-from-a-bitbucket-account/
   api:
-    - label: API トークン
+    - label: API トークンの取り消し
       url: https://support.atlassian.com/ja/bitbucket-cloud/docs/revoke-an-api-token/
-    - label: ワークスペース用
+    - label: ワークスペース用トークンの取り消し
       url: https://support.atlassian.com/ja/bitbucket-cloud/docs/revoke-a-workspace-access-token/
 
 - name: Bitdefender
@@ -614,7 +614,7 @@
 - name: DocBase
   url: https://docbase.io/
   api:
-    - label: セキュリティパック
+    - label: セキュリティパック（アクセストークン無効化）
       url: https://help.docbase.io/posts/250561
     - label: API ドキュメント
       url: https://help.docbase.io/posts/45703
@@ -770,13 +770,13 @@
 - name: freee人事労務
   url: https://www.freee.co.jp/hr/
   oauth:
-    - label: 公式ヘルプ
+    - label: アプリ連携解除（freeeアプリストア）
       url: https://support.freee.co.jp/hc/ja/articles/360028792712-freee%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9
 
 - name: freee会計
   url: https://www.freee.co.jp/accounting/
   oauth:
-    - label: 公式ヘルプ
+    - label: アプリ連携解除（freeeアプリストア）
       url: https://support.freee.co.jp/hc/ja/articles/360028792712-freee%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9
 
 - name: FreshBooks
@@ -947,7 +947,7 @@
 - name: Google Workspace
   url: https://workspace.google.com/
   oauth:
-    - label: 公式ヘルプ
+    - label: サードパーティアプリのアクセス制御
       url: https://support.google.com/a/answer/7281227?hl=ja
 
 - name: Gorgias
@@ -1061,7 +1061,7 @@
 - name: HubSpot
   url: https://www.hubspot.jp/
   oauth:
-    - label: 公式ヘルプ
+    - label: 接続済みアプリの管理・解除
       url: https://knowledge.hubspot.com/ja/integrations/manage-your-connected-apps
 
 - name: Hubstaff
@@ -1252,7 +1252,7 @@
 - name: LastPass
   url: https://www.lastpass.com/
   api:
-    - label: Enterprise API
+    - label: Provisioning Hash 設定・リセット
       url: https://support.lastpass.com/s/document-item?bundleId=lastpass&topicId=LastPass%2Fenterprise_api_reset_provisioning_hash.html&_LANG=enus
 
 - name: LaunchDarkly
@@ -1562,10 +1562,10 @@
 - name: Notion
   url: https://www.notion.com/
   oauth:
-    - label: 公式ヘルプ
+    - label: コネクトの管理・解除
       url: https://www.notion.com/ja/help/add-and-manage-connections-with-the-api
   api:
-    - label: 公式ヘルプ
+    - label: コネクトの管理・解除
       url: https://www.notion.com/ja/help/add-and-manage-connections-with-the-api
 
 - name: Okta
@@ -1890,7 +1890,7 @@
 - name: Slack
   url: https://slack.com/
   oauth:
-    - label: 公式ヘルプ
+    - label: アプリ・カスタムインテグレーション削除
       url: https://slack.com/intl/ja-jp/help/articles/360003125231-%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9%E3%81%8B%E3%82%89%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%A4%E3%83%B3%E3%83%86%E3%82%B0%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E5%89%8A%E9%99%A4%E3%81%99%E3%82%8B
 
 - name: SmartDB
