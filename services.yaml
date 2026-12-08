@@ -265,13 +265,13 @@
 - name: freee人事労務
   url: https://www.freee.co.jp/hr/
   oauth:
-    - label: 公式ヘルプ
+    - label: アプリ連携解除（freeeアプリストア）
       url: https://support.freee.co.jp/hc/ja/articles/360028792712-freee%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9
 
 - name: freee会計
   url: https://www.freee.co.jp/accounting/
   oauth:
-    - label: 公式ヘルプ
+    - label: アプリ連携解除（freeeアプリストア）
       url: https://support.freee.co.jp/hc/ja/articles/360028792712-freee%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9
 
 - name: GitHub
