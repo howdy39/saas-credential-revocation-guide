@@ -161,7 +161,7 @@ def render_readme(services: list[dict[str, Any]]) -> str:
     return f"""<!-- This file is auto-generated from services.yaml. Do not edit directly. -->
 # SaaS 認証情報・OAuth 連携解除クイックガイド
 
-インシデント発生時や定期棚卸しの際に、主要 SaaS の **OAuth 連携解除・API キー／トークン無効化** の公式手順へ素早く辿り着くためのリンク集です（現在 {len(ordered)} サービス掲載、アルファベット順 → 五十音順）。
+インシデント発生時や定期棚卸しの際に、SaaS の **OAuth 連携解除・API キー／トークン無効化** の公式手順へ素早く辿り着くためのリンク集です（現在 {len(ordered)} サービス掲載、アルファベット順 → 五十音順）。
 
 * `Cmd + F` / `Ctrl + F` でサービス名を検索してご利用ください。
 * 正データは [`services.yaml`](services.yaml) で管理しています（そのまま CSV 化・社内ツール取り込み等にも利用できます）。
