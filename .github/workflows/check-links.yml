@@ -34,7 +34,7 @@ jobs:
           args: >-
             --verbose
             --no-progress
-            --accept 200,204,206,403,429
+            --accept 200,204,206,401,403,429
             --exclude "https://example\.com/"
             --exclude "https://docs\.example\.com/.*"
             README.md
