@@ -13,10 +13,13 @@
   - 個別記事の URL が特定できずサポートトップしか分からない場合は、トップページを貼らず `url` を省略して `label: URL 不明（要ログイン・PR 歓迎）` のように記載する。
 - **管理画面パスや詳細手順は書かない**: UI 変更による陳腐化を防ぐため、公式ドキュメントへのリンク集に徹する。
 
-## 検証
+## 検証（PR 作成前に必須）
 
-`services.yaml` 編集後、以下でスキーマエラーがないことを確認する（PR に `README.md` を含めない場合は生成後に `git checkout -- README.md` で戻すか、そのまま一緒にコミットする）。
+`services.yaml` 編集後、**PR を作成・push する前に必ず**以下 2 つを実行し、スキーマエラー・リンク切れ・HTTP/2 エラーがないことを確認する（PR に `README.md` を含めない場合は生成後に `git checkout -- README.md` で戻す）。
 
 ```bash
 python3 scripts/generate_readme.py
+python3 scripts/check_links.py --changed
 ```
+
+※ 全 URL をチェックしたい場合は `python3 scripts/check_links.py` を実行する。`.github/workflows/check-links.yml` の `--exclude` 設定を自動で参照する。
