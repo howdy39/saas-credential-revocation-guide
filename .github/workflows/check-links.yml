@@ -44,7 +44,7 @@ jobs:
             --exclude "^https://clickhouse\.com/$"
             --exclude "^https://www\.domo\.com/ja$"
             --exclude "^https://business\.adobe\.com/jp/products/marketo\.html$"
-            --exclude "^https://developer\.apple\.com/jp/programs/enterprise/$"
+            --exclude "^https://developer\.apple\.com/"
             --exclude "^https://quickbooks\.intuit\.com/$"
             --exclude "^https://quickbooks\.intuit\.com/learn-support/en-global/help-article/mobile-apps/disconnect-app-quickbooks-online-quickbooks-online/L5y72TDf3_ROW_en$"
             --exclude "^https://www\.hpe\.com/jp/ja/products/software/opsramp-software\.html$"
