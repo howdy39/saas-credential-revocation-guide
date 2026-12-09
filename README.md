@@ -1,7 +1,7 @@
 <!-- This file is auto-generated from services.yaml. Do not edit directly. -->
 # SaaS 認証情報・OAuth 連携解除クイックガイド
 
-インシデント発生時や定期棚卸しの際に、SaaS の **OAuth 連携解除・API キー／トークン無効化** に関する公式ドキュメントへ素早く辿り着くためのリンク集です（現在 441 サービス掲載、アルファベット順 → 五十音順）。
+インシデント発生時や定期棚卸しの際に、SaaS の **OAuth 連携解除・API キー／トークン無効化** に関する公式ドキュメントへ素早く辿り着くためのリンク集です（現在 482 サービス掲載、アルファベット順 → 五十音順）。
 
 * `Cmd + F` / `Ctrl + F` でサービス名を検索してご利用ください。
 * 正データは [`services.yaml`](services.yaml) で管理しています（そのまま CSV 化・社内ツール取り込み等にも利用できます）。
@@ -15,6 +15,7 @@
 | --- | --- | --- | --- |
 | **15Five** | [15five.com](https://www.15five.com/) | - | [SCIM トークン設定ガイド（関連）](https://success.15five.com/hc/en-us/articles/50988324130075-Set-up-SCIM-provisioning-with-Google-Workspace) |
 | **1Password** | [1password.com/jp](https://1password.com/jp) | - | [Service Accounts 管理・トークン取り消し](https://www.1password.dev/service-accounts/manage-service-accounts) / [Connect サーバー・トークン管理](https://www.1password.dev/connect/manage-connect) |
+| **Acall** | [workstyleos.com](https://www.workstyleos.com/) | [Google カレンダー連携解除](https://support.workstyleos.com/faq/show/775?site_domain=default) / [Outlook カレンダー連携解除](https://support.workstyleos.com/faq/show/767?site_domain=default) | [Public API 案内（関連）](https://support.workstyleos.com/faq/show/598?site_domain=default) |
 | **ActiveCampaign** | [activecampaign.com](https://www.activecampaign.com/) | - | [API キーのリセット（管理画面）](https://help.activecampaign.com/hc/en-us/articles/207317590) / [API キーのリセット（API）](https://developers.activecampaign.com/reference/reset-an-api-key) |
 | **Admina** | [admina.moneyforward.com/jp](https://admina.moneyforward.com/jp) | - | [API キー管理](https://support.i.moneyforward.com/api-reference/it-management/authentication) |
 | **Adobe** | [adobe.com/jp](https://www.adobe.com/jp/) | [OAuth Server-to-Server](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/implementation) / [Credentials 管理](https://developer.adobe.com/developer-console/docs/guides/credentials) | [OAuth Server-to-Server](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/implementation) |
@@ -54,7 +55,9 @@
 | **Bitdefender** | [bitdefender.com/ja-jp](https://www.bitdefender.com/ja-jp/) | - | [API キー管理](https://www.bitdefender.com/business/support/en/77209-1382873-api-keys.html) / [Service API キー管理](https://www.bitdefender.com/business/support/en/77211-1658556-service-api-keys.html) |
 | **Bitrise** | [bitrise.io](https://bitrise.io/) | - | [パーソナルアクセストークン](https://docs.bitrise.io/ja/bitrise-platform/accounts/personal-access-tokens) / [Workspace API トークン](https://docs.bitrise.io/ja/bitrise-platform/workspaces/workspace-api-token) |
 | **Bitwarden** | [bitwarden.com](https://bitwarden.com/) | - | [API キーのローテーション](https://bitwarden.com/ja-jp/help/personal-api-key/) / [Bitwarden 公開 API](https://bitwarden.com/ja-jp/help/public-api/) |
+| **BIZTEL** | [biztel.jp](https://biztel.jp/) | [OAuth アカウント設定（関連）](https://manual.biztel.jp/hc/ja/articles/900001267563-1-OAuth%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E8%A8%AD%E5%AE%9A) | [API トークン設定（関連）](https://manual.biztel.jp/hc/ja/articles/900001537723-1-API%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3) |
 | **Bland** | [bland.ai](https://www.bland.ai/) | - | [API キー削除](https://docs.bland.ai/api-v1/delete/keys-delete) |
+| **blastengine** | [blastengine.jp](https://blastengine.jp/) | - | [API 認証仕様（関連）](https://blastengine.jp/documents/) |
 | **BlazeMeter** | [blazemeter.com](https://www.blazemeter.com/) | - | [API キー管理・再生成](https://help.blazemeter.com/docs/guide/api-blazemeter-api-keys.html) |
 | **Board** | [the-board.jp](https://the-board.jp/) | - | [API キー・トークン設定ガイド（関連）](https://the-board.jp/helps/help_common_api/) |
 | **BoldSign** | [boldsign.com](https://boldsign.com/) | - | [API キー再生成・削除](https://support.boldsign.com/kb/article/26299/regenerate-an-api-key-if-the-original-key-is-unavailable) |
@@ -66,6 +69,8 @@
 | **BugSnag** | [bugsnag.com](https://www.bugsnag.com/) | - | URL 不明（PR 歓迎） |
 | **Buildkite** | [buildkite.com](https://buildkite.com/) | - | [API アクセストークン管理・監査](https://buildkite.com/docs/apis/managing-api-tokens) / [Access Token API（トークン失効）](https://buildkite.com/docs/apis/rest-api/access-token) |
 | **Businessmap** | [businessmap.io](https://businessmap.io/) | - | [My Account / API キー管理](https://knowledgebase.businessmap.io/hc/en-us/articles/115003305549-Overview-of-the-My-Account-Menu) |
+| **b→dash** | [bdash-marketing.com](https://bdash-marketing.com/) | - | URL 不明（要ログイン・PR 歓迎） |
+| **Cacoo** | [cacoo.com/ja](https://cacoo.com/ja/) | [OAuth アプリ連携解除（Nulab）](https://support-ja.nulab.com/hc/ja/articles/115001055548-%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E7%AE%A1%E7%90%86) / [OAuth トークン取り消し（API）](https://developer.nulab.com/ja/docs/cacoo/auth/) | [API キー認証仕様（関連）](https://developer.nulab.com/ja/docs/cacoo/auth/) |
 | **Cal.com** | [cal.com](https://cal.com/) | - | [API v2 認証・キー管理（関連）](https://cal.com/docs/api-reference/v2/introduction) |
 | **Calendly** | [calendly.com](https://calendly.com/) | [OAuth トークン取り消し（API）](https://developer.calendly.com/api-docs/calendly-o-auth/o-auth/post-oauth-revoke) | [PAT 管理](https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens) |
 | **Call Connect** | [callconnect.jp](https://www.callconnect.jp/) | - | [CallConnect REST API の利用方法（API Key 管理）](https://callconnect.zendesk.com/hc/ja/articles/115003970333-CallConnect-REST-API%E3%81%AE%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95) |
@@ -96,6 +101,7 @@
 | **Create!Webフロー** | [createwebflow.jp](https://www.createwebflow.jp/) | - | [API オプション設定（関連）](https://support.createwebflow.jp/manual/files/v5/manager/reference/system/option/option_api.html) |
 | **Crisp** | [crisp.chat/ja](https://crisp.chat/ja/) | - | [Website Token 管理](https://docs.crisp.chat/guides/rest-api/authentication/website-token/) |
 | **CrowdStrike** | [crowdstrike.com/ja-jp](https://www.crowdstrike.com/ja-jp/) | - | [API クライアント管理](https://developer.crowdstrike.com/api-reference/collections/api-clients/) / [OAuth2 トークン取り消し](https://developer.crowdstrike.com/api-reference/collections/oauth2/) |
+| **Cuenote FC** | [cuenote.jp/fc](https://www.cuenote.jp/fc/) | - | URL 不明（要ログイン・PR 歓迎） |
 | **Cursor** | [cursor.com/ja](https://cursor.com/ja) | - | [API キー管理](https://docs.grok.com/build/agents-window/security/api-keys) |
 | **Customer.io** | [customer.io](https://customer.io/) | - | [API 認証情報管理・削除](https://docs.customer.io/accounts/settings/managing-credentials/) / [Service Accounts トークン管理](https://docs.customer.io/ai/cli/service-accounts/) |
 | **Customers Mail Cloud** | [smtps.jp/web](https://smtps.jp/web/) | - | [API ユーザー管理（ロック・削除）](https://smtps.jp/web/docs/api_user) |
@@ -124,12 +130,14 @@
 | **Dropbox Business** | [dropbox.com](https://www.dropbox.com/) | [チームアプリ管理](https://help.dropbox.com/ja-jp/integrations/app-integrations) / [個人リンク解除](https://help.dropbox.com/ja-jp/integrations/third-party-apps) | - |
 | **Dropbox Sign（旧Hellosign）** | [sign.dropbox.com](https://sign.dropbox.com/) | - | [API キー管理・削除](https://developers.hellosign.com/api/api-reference-authentication) |
 | **Dynatrace** | [dynatrace.com](https://www.dynatrace.com/) | [OAuth クライアント設定（関連）](https://docs.dynatrace.com/docs/manage/identity-access-management/access-tokens-and-oauth-clients/oauth-clients) | [アクセストークン管理・削除](https://docs.dynatrace.com/classic/administer/access-tokens) / [アクセストークン削除（API）](https://docs.dynatrace.com/latest/reference/api-environment-v2/access-tokens/api-tokens-id-delete) |
+| **ecforce** | [ec-force.com](https://ec-force.com/) | [インストール済みアプリのアンインストール（サポート依頼）](https://support.ec-force.com/hc/ja/articles/4411364560153-%E3%82%A2%E3%83%97%E3%83%AA%E7%AE%A1%E7%90%86%E3%81%A7%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AF%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%81%8B) | [API 認証トークン更新・旧トークン無効化](https://support.ec-force.com/hc/ja/articles/4497536735897-API%E6%8E%A5%E7%B6%9A%E7%94%A8%E3%81%AE%E8%AA%8D%E8%A8%BC%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3-%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3-%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%9F%E3%82%89%E3%81%A9%E3%81%86%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B) |
 | **Elastic Cloud** | [elastic.co/jp/cloud](https://www.elastic.co/jp/cloud) | - | [API キーの取り消し](https://www.elastic.co/docs/deploy-manage/api-keys/elastic-cloud-api-keys) |
 | **ElevenLabs** | [elevenlabs.io](https://elevenlabs.io/) | - | [API キー管理・ローテーション](https://elevenlabs.io/docs/overview/administration/workspaces/api-keys) / [API キー無効化（API）](https://elevenlabs.io/docs/api-reference/api-keys/disable) |
 | **Envoy** | [envoy.com](https://envoy.com/) | URL 不明（PR 歓迎） | - |
 | **esa** | [esa.io](https://esa.io/) | [API アクセス設定](https://docs.esa.io/posts/556) | [API アクセス設定](https://docs.esa.io/posts/556) / [アクセスリクエスト](https://docs.esa.io/posts/558) |
 | **Exment** | [exment.net](https://exment.net/) | [API 設定・OAuth アプリ（関連）](https://exment.net/docs/ja/api.html) | - |
 | **Expensify** | [expensify.com](https://www.expensify.com/) | - | [Expensify API（認証情報のローテーション）](https://help.expensify.com/articles/expensify-classic/connections/Expensify-API) / [Integration Server API リファレンス](https://integrations.expensify.com/Integration-Server/doc/) |
+| **eセールスマネージャー** | [e-sales.jp](https://www.e-sales.jp/) | - | [API トークン設定・削除](https://www.e-sales-success.jp/guide/remix/web/knowledge1225.html) / [API トークン失効（API）](https://esm-developers.softbrain.com/esm-api/common/token/apiToken.html) |
 | **Fastly** | [fastly.com/jp](https://www.fastly.com/jp) | - | [API トークン管理](https://www.fastly.com/documentation/ja/guides/organizations-and-accounts/account-members-and-permissions/managing-account-level-api-tokens/) |
 | **Fathom** | [fathom.ai](https://www.fathom.ai/) | - | [API キーの無効化に関する FAQ](https://developers.fathom.ai/faq) / [API キー設定](https://developers.fathom.ai/quickstart) |
 | **Favro** | [favro.com](https://www.favro.com/) | - | [API トークン管理](https://favro.com/developer/#authentication) |
@@ -142,8 +150,10 @@
 | **Fly.io** | [fly.io](https://fly.io/) | - | [トークン取り消し（CLI）](https://docs.fly.io/flyctl/cmd/fly_tokens_revoke) / [アクセストークン管理](https://docs.fly.io/security/tokens) |
 | **formrun** | [form.run/home](https://form.run/home) | - | [API キー発行・設定ガイド（関連）](https://faq.form.run/public-api) |
 | **freeeサイン** | [freee.co.jp/sign](https://www.freee.co.jp/sign/) | [OAuth クライアント設定（関連）](https://support.freee.co.jp/hc/ja/articles/7119702256537-OAuth2-0API%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B) / [API 仕様（関連）](https://ninja-sign.com/v1/docs#/) | [認証版 API ガイド](https://support.freee.co.jp/hc/ja/articles/7509424637721-freee%E3%82%B5%E3%82%A4%E3%83%B3%E8%AA%8D%E8%A8%BC%E7%89%88API-%E5%88%A9%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89) |
+| **freeeマイナンバー管理** | [freee.co.jp/my-number](https://www.freee.co.jp/my-number/) | [アプリ連携解除（freeeアプリストア・関連）](https://support.freee.co.jp/hc/ja/articles/360028792712-freee%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9) | - |
 | **freee人事労務** | [freee.co.jp/hr](https://www.freee.co.jp/hr/) | [アプリ連携解除（freeeアプリストア）](https://support.freee.co.jp/hc/ja/articles/360028792712-freee%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9) | - |
 | **freee会計** | [freee.co.jp/accounting](https://www.freee.co.jp/accounting/) | [アプリ連携解除（freeeアプリストア）](https://support.freee.co.jp/hc/ja/articles/360028792712-freee%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9) | - |
+| **freee申告** | [freee.co.jp/tax-filing](https://www.freee.co.jp/tax-filing/) | [アプリ連携解除（freeeアプリストア）](https://support.freee.co.jp/hc/ja/articles/360028792712-freee%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9) / [OAuth トークン無効化（API）](https://developer.freee.co.jp/reference/%E8%AA%8D%E5%8F%AF%E3%82%B3%E3%83%BC%E3%83%89) | - |
 | **freee請求書** | [freee.co.jp/invoice](https://www.freee.co.jp/invoice/) | [アプリ連携解除（freeeアプリストア）](https://support.freee.co.jp/hc/ja/articles/360028792712-freee%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9) | - |
 | **freee販売** | [freee.co.jp/sales-management](https://www.freee.co.jp/sales-management/) | [アプリ連携解除（freeeアプリストア）](https://support.freee.co.jp/hc/ja/articles/360028792712-freee%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9) | - |
 | **FreshBooks** | [freshbooks.com](https://www.freshbooks.com/) | [連携アプリ解除](https://support.freshbooks.com/hc/en-us/articles/360000279027-What-are-apps) | - |
@@ -153,16 +163,19 @@
 | **Freshsales** | [freshworks.com/crm/sales](https://www.freshworks.com/crm/sales/) | - | [API キー管理](https://crmsupport.freshworks.com/support/solutions/articles/50000002503-how-to-find-my-api-key-) |
 | **Freshservice** | [freshworks.com/freshservice](https://www.freshworks.com/freshservice/) | - | [API キー確認（個人アカウント）](https://support.freshservice.com/support/solutions/articles/50000000306-where-do-i-find-my-api-key-) / [API キー管理（インテグレーションユーザー）](https://support.freshservice.com/support/solutions/articles/50000014413-manage-integration-users-in-freshservice) |
 | **Front** | [front.com](https://front.com/) | - | [API トークン作成・無効化](https://help.front.com/en/articles/2331) / [API トークン削除（開発者向け）](https://dev.frontapp.com/docs/create-and-revoke-api-tokens) |
+| **futureshop** | [future-shop.jp](https://www.future-shop.jp/) | - | [API アカウント廃止・変更申請](https://faq.future-shop.jp/hc/ja/articles/24617384194585-%E5%88%A9%E7%94%A8%E4%B8%AD%E3%81%AEAPI%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E6%8E%A5%E7%B6%9A%E8%A8%B1%E5%8F%AFIP%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%82%84%E7%A8%AE%E9%A1%9E%E3%81%AE%E5%A4%89%E6%9B%B4%E3%81%8C%E3%81%82%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AF%E3%81%A9%E3%81%86%E3%81%97%E3%81%9F%E3%82%89%E8%89%AF%E3%81%84%E3%81%A7%E3%81%99%E3%81%8B) |
 | **Gainsight NXT** | [gainsight.com](https://www.gainsight.com/) | - | [API アクセスキーの生成・再生成](https://support.gainsight.com/docs/generate-rest-api-key) |
 | **Ganttpro** | [ganttpro.com/ja](https://ganttpro.com/ja/) | - | [API 設定ガイド（関連）](https://help.ganttpro.com/hc/ja/articles/360020656577-API-%E3%81%A8%E3%81%AF-%E3%81%BE%E3%81%9F%E3%81%9D%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95) / [API ドキュメント（関連）](https://developer.ganttpro.com/) |
 | **Garoon** | [garoon.cybozu.co.jp](https://garoon.cybozu.co.jp/) | - | [共通管理 API トークン](https://jp.kintone.help/general/ja/admin/list_externalservices/api_token) / [ユーザーのパスワード変更](https://jp.kintone.help/general/ja/admin/list_useradmin/list_user/modify/pw) / [2要素認証設定](https://jp.kintone.help/general/ja/admin/list_security/list_login/2fa) |
 | **Gather** | [gather.town](https://www.gather.town/) | - | [Gather API ガイド（関連）](https://support.gather.town/articles/9786368425-gather-api) |
 | **Genesys Cloud** | [genesys.com/ja-jp/genesys-clo…](https://www.genesys.com/ja-jp/genesys-cloud) | [OAuth クライアントの編集・削除](https://help.genesys.cloud/articles/view-edit-or-delete-oauth-clients-in-your-organization/) / [OAuth クライアントの作成](https://help.genesys.cloud/articles/create-an-oauth-client/) | - |
+| **GENIEE SFA/CRM（旧ちきゅう）** | [chikyu.net](https://chikyu.net/) | - | [API トークン・認証キー無効化（API）](https://help.chikyu.net/data/chikyu/chikyu-api.html) |
 | **Ghost** | [ghost.org](https://ghost.org/) | - | [認証リセット（API キー・パスワード一括リセット）](https://ghost.org/help/auth-reset/) / [Admin API / Staff access token](https://docs.ghost.org/admin-api) |
 | **GitHub** | [github.com](https://github.com/) | [OAuth アプリの拒否](https://docs.github.com/ja/organizations/managing-oauth-access-to-your-organizations-data/denying-access-to-a-previously-approved-oauth-app-for-your-organization) / [GitHub App の確認・削除](https://docs.github.com/ja/apps/using-github-apps/reviewing-and-modifying-installed-github-apps) | [PAT の取り消し](https://docs.github.com/ja/organizations/managing-programmatic-access-to-your-organization/reviewing-and-revoking-personal-access-tokens-in-your-organization) |
 | **GitLab** | [about.gitlab.com](https://about.gitlab.com/) | [OAuth 連携](https://docs.gitlab.com/ja-jp/integration/oauth_provider/) | [PAT の失効・ローテーション](https://docs.gitlab.com/ja-jp/user/profile/personal_access_tokens/) / [グループトークンの失効・ローテーション](https://docs.gitlab.com/ja-jp/user/group/settings/group_access_tokens/) |
 | **GMOサイン** | [gmosign.com](https://www.gmosign.com/) | - | [API ユーザーキー・シークレットキー設定](https://helpcenter.gmosign.com/hc/ja/articles/63175395986969-API%E9%80%A3%E6%90%BA-API%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%AD%E3%83%BC-API%E3%82%B7%E3%83%BC%E3%82%AF%E3%83%AC%E3%83%83%E3%83%88%E3%82%AD%E3%83%BC-%E3%81%AE%E8%A8%AD%E5%AE%9A-%E7%99%BA%E8%A1%8C%E6%96%B9%E6%B3%95) |
 | **GMOトラスト・ログイン** | [trustlogin.com](https://trustlogin.com/) | - | [SCIM IDP 連携設定](https://support.trustlogin.com/hc/ja/articles/11036000234393-SaaS%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E9%80%A3%E6%90%BA-by-Bundle-Bundle%E3%81%A8%E3%81%AESCIM-IDP%E9%80%A3%E6%90%BA-%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95) |
+| **GMOペイメントゲートウェイ** | [gmo-pg.com](https://www.gmo-pg.com/) | - | [ショップ・サイトパスワード変更](https://docs.gmo-pg.com/mulpay/docs/security-solution/password-change/overview) / [OpenAPI 認証とセキュリティ（関連）](https://docs.gmo-pg.com/mulpay/docs/connection-method/openapi-type/auth-security) |
 | **Google Ads** | [ads.google.com](https://ads.google.com/) | - | [アカウントのアクセス権管理（付与・削除）](https://support.google.com/google-ads/answer/6372672) / [アカウントのアクセス権の概要](https://support.google.com/google-ads/answer/9978556?hl=ja) |
 | **Google Analytics** | [marketingplatform.google.com/…](https://marketingplatform.google.com/intl/ja/about/analytics/) | [Google アカウント外部アプリ解除](https://support.google.com/accounts/answer/13533235?hl=ja) | - |
 | **Google Cloud** | [cloud.google.com](https://cloud.google.com/) | [OAuth クライアント管理](https://support.google.com/cloud/answer/15549257?hl=ja) / [Google アカウント外部アプリ解除](https://support.google.com/accounts/answer/13533235?hl=ja) | [サービスアカウントキー削除](https://docs.cloud.google.com/iam/docs/keys-create-delete?hl=ja) |
@@ -175,6 +188,7 @@
 | **Grist** | [getgrist.com](https://www.getgrist.com/) | - | [REST API キー管理・削除](https://support.getgrist.com/rest-api/) |
 | **GrooveHQ** | [groovehq.com](https://www.groovehq.com/) | - | [REST API トークン設定（関連）](https://doc.groovehq.com/) / [GraphQL API アクセストークン（関連）](https://developer.groovehq.com/graphql/overview/start/) |
 | **Groq** | [groq.com](https://groq.com/) | - | URL 不明（PR 歓迎） |
+| **GROWI.cloud** | [growi.cloud](https://growi.cloud/) | - | [アクセストークン作成・運用（関連）](https://docs.growi.org/ja/guide/features/mcp-server.html) / [GROWI API リファレンス（関連）](https://docs.growi.org/en/api/) |
 | **Guru** | [getguru.com](https://www.getguru.com/) | - | [API トークン発行・再発行・取り消し](https://help.getguru.com/docs/gurus-api) |
 | **HaloPSA** | [halopsa.com](https://halopsa.com/) | [API アプリケーション設定（OAuth・関連）](https://www.usehalo.com/guides/1823) | - |
 | **Harvest** | [getharvest.com](https://www.getharvest.com/) | [Harvest ID セッション・アプリ接続解除](https://help.getharvest.com/forecast/your-profile/faqs/unauthorized-signout/) / [OAuth2 認証・トークン管理](https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/) | - |
@@ -201,7 +215,9 @@
 | **Jibble** | [jibble.io/ja](https://www.jibble.io/ja) | - | [API キー設定（関連）](https://www.jibble.io/ja/%E3%83%98%E3%83%AB%E3%83%97/%E7%89%B9%E5%AE%9A%E3%81%AE%E3%83%8B%E3%83%BC%E3%82%BA%E3%81%AB%E5%90%88%E3%82%8F%E3%81%9B%E3%81%A6jibble%E3%81%AEapi%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B) / [API ドキュメント（関連）](https://docs.api.jibble.io/) |
 | **Jicoo** | [jicoo.com](https://www.jicoo.com/) | - | [REST API / API キー仕様](https://www.jicoo.com/features/rest-api) / [API キー管理](https://developer.jicoo.com/doc-468187) |
 | **Jira** | [atlassian.com/ja/software/jira](https://www.atlassian.com/ja/software/jira) | - | [ユーザー API トークンの取り消し](https://support.atlassian.com/ja/security-and-access-policies/docs/revoke-user-api-tokens/) / [管理 API キー（組織）](https://support.atlassian.com/ja/organization-administration/docs/manage-an-organization-with-the-admin-apis/) |
+| **Jooto** | [jooto.com](https://www.jooto.com/) | [OAuth 2.0 認証設定（関連）](https://www.jooto.com/api/reference/authentication/) | [API キー管理・削除（API）](https://www.jooto.com/api/reference/authentication/) |
 | **JumpCloud** | [jumpcloud.com](https://jumpcloud.com/) | - | [JumpCloud APIs](https://jumpcloud.com/support/jumpcloud-apis) / [API キーローテーション](https://jumpcloud.com/support/best-practices-jumpcloud-api) |
+| **Kairos3** | [kairosmarketing.net/kairos3](https://www.kairosmarketing.net/kairos3) | - | URL 不明（要ログイン・PR 歓迎） |
 | **Keeper** | [keepersecurity.com](https://www.keepersecurity.com/) | - | [SCIM エンドポイント削除・トークン再生成（CLI）](https://docs.keeper.io/keeperpam/commander-cli/command-reference/enterprise-management-commands#scim-command) / [SCIM プロビジョニング（関連）](https://docs.keeper.io/enterprise-guide/jp/user-and-team-provisioning/automated-provisioning-with-scim) |
 | **Kentik** | [kentik.com](https://www.kentik.com/) | - | [API トークンリセット（ユーザー設定）](https://kb.kentik.com/docs/user-profile#api-token) / [API トークンリセット（User API）](https://kb.kentik.com/docs/user-apis#resetapitoken) |
 | **Kibela** | [kibe.la](https://kibe.la/) | [連携済みアプリ管理](https://support.kibe.la/ja-jp/%E9%80%A3%E6%90%BA%E6%B8%88%E3%81%BF%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1-%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E7%AE%A1%E7%90%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) | [API アクセストークン発行・利用許可設定（関連）](https://support.kibe.la/ja-jp/api%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88-%E3%82%AF%E3%83%B3%E3%81%AE%E5%8F%96%E5%BE%97%E6%96%B9%E6%B3%95%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-) |
@@ -220,6 +236,7 @@
 | **LastPass** | [lastpass.com](https://www.lastpass.com/) | - | [Provisioning Hash 設定・リセット](https://support.lastpass.com/s/document-item?bundleId=lastpass&topicId=LastPass%2Fenterprise_api_reset_provisioning_hash.html&_LANG=enus) |
 | **LaunchDarkly** | [launchdarkly.com](https://launchdarkly.com/) | - | [API トークン削除](https://launchdarkly.com/docs/home/account/api-clone-delete) / [SDK キー管理](https://launchdarkly.com/docs/home/account/environment/keys) |
 | **learningBOX** | [learningbox.online](https://learningbox.online/) | - | [サードパーティーアプリ管理・削除](https://support.learningbox.online/how-to-use/third-party-app/) |
+| **LegalOn（旧LegalOn Cloud）** | [legalontech.com/jp](https://www.legalontech.com/jp/) | - | URL 不明（要ログイン・PR 歓迎） |
 | **lemlist** | [lemlist.com](https://www.lemlist.com/) | - | [API キー管理・削除](https://help.lemlist.com/en/articles/4452694-find-and-use-the-lemlist-api) |
 | **LINE Developers** | [developers.line.biz/ja](https://developers.line.biz/ja/) | [LINE ログイン アクセストークン取り消し（API）](https://developers.line.biz/ja/reference/line-login/#revoke-access-token) | [Messaging API の利用停止・トークン取り消し](https://developers.line.biz/ja/docs/messaging-api/stop-using-messaging-api/) / [チャネルアクセストークン v2.1 取り消し（API）](https://developers.line.biz/ja/reference/messaging-api/#revoke-channel-access-token-v2-1) |
 | **LINE WORKS** | [line-works.com](https://line-works.com/) | [認可・認証](https://developers.worksmobile.com/jp/docs/auth) | [SCIM 長期トークン](https://developers.worksmobile.com/jp/docs/scim-long-lived-token) |
@@ -239,6 +256,7 @@
 | **Mailtrap** | [mailtrap.io](https://mailtrap.io/) | - | [API トークン管理（リセット・削除）](https://docs.mailtrap.io/general/api-tokens) / [API トークン削除 API](https://docs.mailtrap.io/api-docs/account-management/api-tokens/delete-api-token) |
 | **Make** | [make.com](https://www.make.com/) | - | [API トークン管理](https://developers.make.com/api-documentation/authentication/authentication-managing) |
 | **MakeLeaps（メイクリープス）** | [makeleaps.com](https://www.makeleaps.com/) | - | [メンバーの権限設定（API 権限・関連）](https://help.makeleaps.jp/ja/articles/3912094-%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%AE%E6%A8%A9%E9%99%90%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B) |
+| **makeshop byGMO** | [makeshop.jp](https://www.makeshop.jp/) | [連携アプリのアンインストール](https://manual.makeshop.jp/hc/ja/articles/20867096392601-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB) | [API リファレンス・トークン失効（API）](https://developers.makeshop.jp/api/graphql/) / [API 利用設定（関連）](https://manual.makeshop.jp/hc/ja/articles/59400456154649-API%E5%88%A9%E7%94%A8%E8%A8%AD%E5%AE%9A) |
 | **ManageEngine ServiceDesk Plus** (Cloud) | [manageengine.jp/products/Serv…](https://www.manageengine.jp/products/ServiceDesk_Plus/) | [OAuth トークン取り消し（Zoho）](https://www.zoho.com/developer/oauth/revoke-oauth-token.html) | - |
 | **Manatal** | [manatal.com](https://www.manatal.com/) | - | [Open API トークン管理](https://support.manatal.com/docs/manatal-api) |
 | **Manifestly** | [manifest.ly](https://www.manifest.ly/) | - | [API キー管理](https://help.manifest.ly/article/298-managing-api-keys) |
@@ -276,6 +294,7 @@
 | **NotePM** | [notepm.jp](https://notepm.jp/) | - | [API 機能の無効化](https://help.notepm.jp/hc/ja/articles/17261014906521-%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%AE%E7%99%BA%E8%A1%8C-API%E6%A9%9F%E8%83%BD-%E3%82%92%E7%84%A1%E5%8A%B9%E3%81%AB%E3%81%99%E3%82%8B) / [API ドキュメント（関連）](https://notepm.jp/docs/api) |
 | **Notion** | [notion.com](https://www.notion.com/) | [コネクトの管理・解除](https://www.notion.com/ja/help/add-and-manage-connections-with-the-api) | [コネクトの管理・解除](https://www.notion.com/ja/help/add-and-manage-connections-with-the-api) |
 | **npm** | [npmjs.com](https://www.npmjs.com/) | - | [アクセストークン取り消し](https://docs.npmjs.com/revoking-access-tokens/) |
+| **NP掛け払い** | [np-kakebarai.com](https://np-kakebarai.com/) | - | URL 不明（PR 歓迎） |
 | **Okta** | [okta.com](https://www.okta.com/) | - | [API トークン管理](https://help.okta.com/oie/ja-jp/content/topics/security/api.htm) |
 | **OneLogin** | [onelogin.com](https://www.onelogin.com/) | - | [API Credentials 管理](https://developers.onelogin.com/api-docs/2/getting-started/working-with-api-credentials/) |
 | **OneSignal** | [onesignal.com](https://onesignal.com/) | - | [API キー管理・ローテーション・取り消し](https://documentation.onesignal.com/docs/en/keys-and-ids) |
@@ -286,7 +305,9 @@
 | **OpsRamp** | [hpe.com/jp/ja/products/softwa…](https://www.hpe.com/jp/ja/products/software/opsramp-software.html) | - | [カスタムインテグレーション（API キー・トークン失効）](https://docs.opsramp.com/integrations/custom-integration/custom-integration/) |
 | **Outline** | [getoutline.com](https://www.getoutline.com/) | - | [API キー管理・失効](https://www.getoutline.com/developers) |
 | **OutSystems** | [outsystems.com/ja-jp](https://www.outsystems.com/ja-jp) | - | [API クライアントへのアクセス停止・再開](https://success.outsystems.com/ja-jp/documentation/outsystems_developer_cloud/odc_rest_apis/api_authentication_and_authorization/suspend_and_resume_access_to_api_client/) / [API クライアントの概要（削除・シークレット管理）](https://success.outsystems.com/ja-jp/documentation/outsystems_developer_cloud/odc_rest_apis/api_authentication_and_authorization/about_the_api_client/) |
+| **ovice** | [ovice.com/ja](https://www.ovice.com/ja) | [外部サービス連携解除](https://help.ovice.com/hc/ja/articles/15348371751321-%E5%A4%96%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E9%80%A3%E6%90%BA) | [パブリック API キー無効化・削除](https://help.ovice.com/hc/ja/articles/27613800985753-%E3%83%91%E3%83%96%E3%83%AA%E3%83%83%E3%82%AFAPI) |
 | **PagerDuty** | [pagerduty.com](https://www.pagerduty.com/) | [Scoped OAuth Apps 管理](https://docs.pagerduty.com/integrations/apps/scoped-oauth-apps) / [Linked Accounts 解除](https://docs.pagerduty.com/account-admin/user-profile/user-settings) | [API アクセスキー管理](https://docs.pagerduty.com/account-admin/api-access-keys) |
+| **Paid** | [paid.jp](https://paid.jp/) | - | URL 不明（PR 歓迎） |
 | **PandaDoc** | [pandadoc.com](https://www.pandadoc.com/) | - | [API キー認証・無効化仕様](https://developers.pandadoc.com/reference/api-key-authentication-process) / [API キー再生成（既存キー無効化）](https://developers.pandadoc.com/reference/create-api-key) |
 | **PAY.JP** | [pay.jp](https://pay.jp/) | - | [API キーの再発行・無効化](https://help.pay.jp/ja/articles/3438149-api%E3%82%AD%E3%83%BC%E3%81%AE%E5%86%8D%E7%99%BA%E8%A1%8C%E3%81%AF%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%81%8B) |
 | **PayPal** | [paypal.com](https://www.paypal.com/) | - | [REST API アプリ・クレデンシャル管理概要（関連）](https://developer.paypal.com/apps-scopes-and-credentials) / [REST API クレデンシャル取得手順（関連）](https://developer.paypal.com/api/rest/) |
@@ -304,6 +325,7 @@
 | **Postman** | [postman.com](https://www.postman.com/) | - | [API キー管理](https://learning.postman.com/docs/reference/postman-api/authentication/) / [チーム API キー取り消し](https://learning.postman.com/docs/administration/managing-your-team/managing-api-keys/) |
 | **Postmark** | [postmarkapp.com](https://postmarkapp.com/) | - | [Account / Server API トークン管理](https://postmarkapp.com/support/article/1008-what-are-the-account-and-server-api-tokens) |
 | **PyPI** | [pypi.org](https://pypi.org/) | - | [API トークン自動失効（Secret Reporting）](https://docs.pypi.org/api/secrets/) |
+| **Qast** | [qast.jp](https://qast.jp/) | [Teams 連携解除](https://help.qast.jp/ja/articles/9847525-teams%E3%81%A8%E9%80%A3%E6%90%BA%E3%81%99%E3%82%8B) | [AD 連携トークン設定（関連）](https://help.qast.jp/ja/articles/7901625-ad%E9%80%A3%E6%90%BA-ad%E9%80%A3%E6%90%BA%E6%89%8B%E9%A0%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) |
 | **Qiita Team** | [teams.qiita.com](https://teams.qiita.com/) | - | [チーム別アクセストークンの設定](https://teams.qiita.com/help/configure-access-token-for-teams-api/) / [チーム別アクセストークン失効 API](https://qiita.com/api/v2/docs#delete-apiv2team_access_tokensteam_access_token) |
 | **Quantive** | [workboard.com](https://www.workboard.com/) | - | URL 不明（PR 歓迎） |
 | **Quay** | [quay.io](https://quay.io/) | [OAuth 2 アクセストークン削除（アプリケーション削除）](https://docs.redhat.com/ja/documentation/red_hat_quay/3/html/red_hat_quay_api_guide/deleting-oauth-access-token) | - |
@@ -311,11 +333,13 @@
 | **Quickbooks** | [quickbooks.intuit.com](https://quickbooks.intuit.com/) | [アプリ連携解除](https://quickbooks.intuit.com/learn-support/en-global/help-article/mobile-apps/disconnect-app-quickbooks-online-quickbooks-online/L5y72TDf3_ROW_en) | - |
 | **Railway** | [railway.com](https://railway.com/) | - | [Public API トークン管理](https://docs.railway.com/integrations/api) |
 | **Re:lation** | [ingage.jp/relation](https://ingage.jp/relation/) | - | URL 不明（要ログイン・PR 歓迎） |
+| **RECEPTIONIST** | [receptionist.jp](https://receptionist.jp/) | [Microsoft 365 連携解除（調整アポ）](https://scheduling.help.receptionist.jp/help/integration-with-microsoft/) / [Slack 連携設定・解除（関連）](https://help.receptionist.jp/?help=187) | [API 連携・トークン確認（関連）](https://help.receptionist.jp/?help=44068) |
 | **Redash** | [redash.io](https://redash.io/) | - | URL 不明（PR 歓迎） |
 | **Redis Cloud** | [redis.io/cloud](https://redis.io/cloud/) | - | [API キー管理・削除](https://redis.io/docs/latest/operate/rc/api/get-started/manage-api-keys/) |
 | **Reftab** | [reftab.com](https://www.reftab.com/) | - | [API キー管理・削除](https://www.reftab.com/api-docs) |
 | **Render** | [render.com](https://render.com/) | - | [API キー管理・取り消し](https://render.com/docs/api) |
 | **Replicate** | [replicate.com](https://replicate.com/) | - | [API トークン管理・無効化](https://replicate.com/docs/topics/security/api-tokens) |
+| **Repro** | [repro.io](https://repro.io/) | - | [API トークン失効・有効期限設定](https://support.repro.io/hc/ja/articles/63950057507865-Repro-%E6%A9%9F%E8%83%BD%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88-API-%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%AB%E6%9C%89%E5%8A%B9%E6%9C%9F%E9%99%90%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%97%E3%82%88%E3%82%8A%E5%AE%89%E5%85%A8%E3%81%AB%E3%81%94%E5%88%A9%E7%94%A8%E3%81%84%E3%81%9F%E3%81%A0%E3%81%91%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F) / [API トークン再発行（関連）](https://docs.repro.io/ja/dev/user-profile-api/index.html) |
 | **Resend** | [resend.com](https://resend.com/) | - | [API キー管理・削除](https://resend.com/docs/dashboard/api-keys/introduction) |
 | **Retool** | [retool.com](https://retool.com/) | - | [Retool API 認証・トークン管理](https://docs.retool.com/org-users/guides/retool-api/authentication) |
 | **Rollbar** | [rollbar.com](https://rollbar.com/) | - | [アクセストークン管理・削除](https://docs.rollbar.com/docs/access-tokens) |
@@ -347,12 +371,15 @@
 | **Square** | [squareup.com/jp/ja](https://squareup.com/jp/ja) | [OAuth トークン取り消し](https://developer.squareup.com/docs/oauth-api/refresh-revoke-limit-scope) / [RevokeToken API リファレンス](https://developer.squareup.com/reference/square/oauth-api/revoke-token) | - |
 | **Statsig** | [statsig.com](https://www.statsig.com/) | - | [API キー概要（関連）](https://docs.statsig.com/access-management/api-keys) / [Console API 概要（関連）](https://docs.statsig.com/console-api/introduction) |
 | **Statuspage** | [atlassian.com/ja/software/sta…](https://www.atlassian.com/ja/software/statuspage) | - | [API キーの作成・管理・削除](https://support.atlassian.com/ja/statuspage/docs/create-and-manage-api-keys/) |
+| **Stock** | [stock-app.info](https://www.stock-app.info/) | [Slack 連携解除](https://www.stock-app.info/faq/150.html) | - |
 | **STORES** | [stores.jp](https://stores.jp/) | [外部連携の管理・解除](https://help.stores.jp/hc/ja/articles/34292750526361-%E5%A4%96%E9%83%A8%E9%80%A3%E6%90%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84) | - |
 | **Storyblok** | [storyblok.com](https://www.storyblok.com/) | - | [アクセストークン管理・取り消し](https://www.storyblok.com/docs/concepts/access-tokens) |
 | **Stripe** | [stripe.com/jp](https://stripe.com/jp) | [Connect OAuth 連携解除（API）](https://docs.stripe.com/connect/oauth-reference?locale=ja-JP) | [API キー管理・ロール・削除](https://docs.stripe.com/keys?locale=ja-JP) |
 | **StrongDM** | [delinea.com/strongdm](https://delinea.com/strongdm) | - | [Admin Tokens 管理](https://docs.strongdm.com/admin/principals/admin-tokens) |
+| **Studio** | [studio.design/ja](https://studio.design/ja) | [外部アプリ連携（Apps）解除](https://help.studio.design/ja/articles/2639194-%E5%A4%96%E9%83%A8%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%81%AE%E9%80%A3%E6%90%BA-apps%E9%80%A3%E6%90%BA) / [Google スプレッドシート連携解除](https://help.studio.design/ja/articles/4597354-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E5%9B%9E%E7%AD%94%E7%AE%A1%E7%90%86-google%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%83%89%E3%82%B7%E3%83%BC%E3%83%88%E3%81%A7%E7%AE%A1%E7%90%86%E3%81%99%E3%82%8B) | - |
 | **Sumo Logic** | [sumologic.com/ja](https://www.sumologic.com/ja) | - | [アクセスキー管理（無効化・ローテーション・削除）](https://www.sumologic.com/help/docs/manage/security/access-keys/) / [Access Keys Management API](https://www.sumologic.com/help/docs/api/access-keys/) |
 | **Supabase** | [supabase.com](https://supabase.com/) | [OAuth アプリ連携解除](https://supabase.com/docs/guides/integrations/build-a-supabase-oauth-integration/manage-oauth-app-access) / [OAuth トークン取り消し API](https://supabase.com/docs/reference/api/v1-revoke-token) | - |
+| **Synergy!** | [synergy-marketing.co.jp/syner…](https://www.synergy-marketing.co.jp/synergy/) | - | [メール API クライアントシークレット再発行案内（API）](https://docs.synergy-marketing.co.jp/mailapi-reference/api-reference) / [データベース API 認証設定（関連）](https://docs.synergy-marketing.co.jp/dbapi-reference/api-reference) |
 | **Tableau** | [tableau.com/ja-jp](https://www.tableau.com/ja-jp) | [接続済みアプリ（OAuth 2.0）](https://help.tableau.com/current/online/ja-jp/connected_apps_eas.htm) | [個人用アクセストークン](https://help.tableau.com/current/online/ja-jp/security_personal_access_tokens.htm) |
 | **Tailscale** | [tailscale.com](https://tailscale.com/) | - | [API アクセストークン管理（無効化）](https://tailscale.com/docs/reference/key-secret-management) / [Tailscale API 認証・トークン管理](https://tailscale.com/docs/reference/tailscale-api) |
 | **Talentio** | [talentio.co.jp](https://www.talentio.co.jp/) | - | [Talentio API リファレンス（関連）](https://developers.talentio.com/) |
@@ -398,10 +425,12 @@
 | **X-point Cloud** | [atled.jp/xpoint_cloud](https://www.atled.jp/xpoint_cloud/) | [REST API 利用ガイド](https://atled-workflow.github.io/X-point-doc/api/doc/manual.html) | [REST API 利用ガイド](https://atled-workflow.github.io/X-point-doc/api/doc/manual.html) |
 | **Xero** | [xero.com](https://www.xero.com/) | [接続済みアプリ連携解除](https://central.xero.com/0/article/Access-review-or-disconnect-app-connections) | - |
 | **xMatters** | [xmatters.com](https://www.xmatters.com/) | - | [API キー管理](https://help.xmatters.com/ondemand/user/apikeys.htm) |
+| **yaritori** | [yaritori.jp](https://yaritori.jp/) | [Gmail OAuth 認証設定（関連）](https://yaritori.jp/userguide_item/gmail-oauth-setup/) / [Outlook OAuth 認証設定（関連）](https://yaritori.jp/userguide_item/outlook-oauth-setup/) | URL 不明（要ログイン・PR 歓迎） |
 | **Yoom** | [lp.yoom.fun](https://lp.yoom.fun/) | [マイアプリの連携アカウント削除](https://intercom.help/yoom/ja/articles/6780667-%E3%83%9E%E3%82%A4%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AB%E9%80%A3%E6%90%BA%E3%81%97%E3%81%9F%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E6%83%85%E5%A0%B1%E3%82%92%E5%89%8A%E9%99%A4%E3%81%99%E3%82%8B) | - |
 | **YouTrack** | [jetbrains.com/ja-jp/youtrack](https://www.jetbrains.com/ja-jp/youtrack/) | - | [永久トークン管理](https://www.jetbrains.com/help/youtrack/cloud/manage-permanent-token.html) |
 | **YouTrack Self-Hosted** | [jetbrains.com/ja-jp/youtrack](https://www.jetbrains.com/ja-jp/youtrack/) | - | [永久トークン管理（YouTrack Server）](https://www.jetbrains.com/help/youtrack/server/manage-permanent-token.html) / [永久トークン管理（Hub）](https://www.jetbrains.com/help/hub/manage-permanent-tokens.html) |
 | **ZAC** | [oro.com/zac](https://www.oro.com/zac/) | URL 不明（要ログイン・PR 歓迎） | - |
+| **zaico** | [zaico.co.jp](https://www.zaico.co.jp/) | [OAuth トークン失効（API）](https://public-docs.zaico.co.jp/public-api-v2-doc/openapi.html) | [API トークン再生成・失効（API）](https://public-docs.zaico.co.jp/public-api-v2-doc/openapi.html) / [API 利用設定（関連）](https://support.zaico.co.jp/hc/ja/articles/4406632009625-API%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B) |
 | **Zapier** | [zapier.com](https://zapier.com/) | [App Connections 管理](https://help.zapier.com/hc/en-us/articles/8496290788109-Manage-your-app-connections) | - |
 | **Zendesk** | [zendesk.com](https://www.zendesk.com/) | [外部 OAuth クライアント管理・トークン削除](https://support.zendesk.com/hc/ja/articles/9447118302362) | [API トークン管理](https://support.zendesk.com/hc/ja/articles/4408889192858-Zendesk-API%E3%81%B8%E3%81%AEAPI%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%AE%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E7%AE%A1%E7%90%86) |
 | **Zeplin** | [zeplin.io](https://zeplin.io/) | - | URL 不明（PR 歓迎） |
@@ -417,6 +446,7 @@
 | **Zoom** | [zoom.com](https://www.zoom.com/) | [Marketplace アプリ管理](https://support.zoom.com/hc/ja/article?id=zm_kb&sysparm_article=KB0060124) / [Server-to-Server OAuth](https://developers.zoom.us/docs/internal-apps/s2s-oauth/) | - |
 | **さくらのクラウド** | [cloud.sakura.ad.jp](https://cloud.sakura.ad.jp/) | - | [API キー管理・削除](https://manual.sakura.ad.jp/cloud/api/apikey.html) |
 | **オフィスステーション** | [officestation.jp](https://www.officestation.jp/) | - | [外部サービス連携設定（関連）](https://www.officestation.jp/helpcenter/2071/) |
+| **オープンロジ** | [service.openlogi.com](https://service.openlogi.com/) | - | [API トークン発行・削除](https://help.openlogi.com/faq/show/64?site_domain=default) |
 | **カオナビ** | [kaonavi.jp](https://www.kaonavi.jp/) | - | [API v2 仕様](https://developer.kaonavi.jp/api/v2.0/index.html) |
 | **カラーミーショップ** | [shop-pro.jp](https://shop-pro.jp/) | [アプリの解約・削除](https://help.shop-pro.jp/hc/ja/articles/28725832901651-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E8%A7%A3%E7%B4%84%E6%96%B9%E6%B3%95) | - |
 | **クラウドサイン** | [cloudsign.jp](https://www.cloudsign.jp/) | - | [Web API の利用管理・停止](https://help.cloudsign.jp/ja/management-of-web-api-usage) / [クライアント ID 発行・削除](https://help.cloudsign.jp/ja/articles/3761788) |
@@ -432,11 +462,14 @@
 | **スマレジ・タイムカード** | [timecard.smaregi.jp](https://timecard.smaregi.jp/) | [スマレジ・アプリマーケット利用ガイド（利用停止方法）](https://apps.smaregi.jp/user_guide) | - |
 | **セキュリオ** | [lrm.jp/seculio](https://www.lrm.jp/seculio/) | - | [SCIM トークン再発行手順](https://support.lrm.jp/hc/ja/articles/65044599159961--%E6%B3%A8%E6%84%8F%E5%96%9A%E8%B5%B7-Josys%E9%80%A3%E6%90%BA%E3%82%92%E3%81%94%E5%88%A9%E7%94%A8%E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%B8-SCIM-API%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E5%86%8D%E7%99%BA%E8%A1%8C%E3%81%AE%E3%81%8A%E9%A1%98%E3%81%84) / [SCIM 仕様書](https://support.lrm.jp/hc/ja/articles/39998469477273-SCIM-API-%E4%BB%95%E6%A7%98%E6%9B%B8) |
 | **チャネルトーク** | [channel.io/jp](https://channel.io/jp) | - | [API 管理・Open API 認証（関連）](https://developers.channel.io/ja/articles/Authentication-20516f31) |
+| **トヨクモ FormBridge** | [kintoneapp.com/form-bridge](https://www.kintoneapp.com/form-bridge) | [Google / Microsoft ログイン連携解除](https://guide.kintoneapp.com/toyokumo-kintoneapp/login-management/) | [kintone API トークン連携設定（関連）](https://guide.kintoneapp.com/formbridge/setup/) |
+| **トヨクモ kViewer** | [kintoneapp.com/kviewer](https://www.kintoneapp.com/kviewer) | [Google / Microsoft ログイン連携解除](https://guide.kintoneapp.com/toyokumo-kintoneapp/login-management/) | [外部公開 API ビュー設定（関連）](https://guide.kintoneapp.com/kviewer/view_api/) |
 | **トヨクモ 安否確認サービス2** | [anpikakunin.com](https://www.anpikakunin.com/) | - | [API 認証トークン発行](https://anpi-guide.toyokumo.co.jp/api/) / [API 仕様（トークン破棄）](https://api.cloud.anpikakunin.com/docs/api.html) |
 | **ネクストエンジン** | [next-engine.net](https://next-engine.net/) | [API 開発者ドキュメント（関連）](https://developer.next-engine.com/) | - |
 | **ハーモス勤怠** | [hrmos.co/kintai](https://hrmos.co/kintai/) | - | [API KEY（Secret Key）生成・更新](https://atdguide.hrmos.co/hc/ja/articles/58758614047769-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E8%A8%AD%E5%AE%9A%E7%94%BB%E9%9D%A2%E3%81%AE-API-KEY%E3%81%AE%E8%A8%AD%E5%AE%9A-Secret-Key-%E3%81%A8%E3%81%AF) |
 | **バクラク** | [bakuraku.jp](https://bakuraku.jp/) | - | URL 不明（要ログイン・PR 歓迎） |
 | **ホットプロファイル** | [hammock.jp/hpr](https://www.hammock.jp/hpr/) | - | URL 不明（要ログイン・PR 歓迎） |
+| **マネーフォワード クラウドBox** | [biz.moneyforward.com/box](https://biz.moneyforward.com/box/) | [連携中アプリの解除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g016.html) / [連携用アプリの削除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g012.html) | [API キー管理・削除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g017.html) |
 | **マネーフォワード クラウド人事管理** | [biz.moneyforward.com/employee](https://biz.moneyforward.com/employee/) | [連携中アプリの解除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g016.html) | - |
 | **マネーフォワード クラウド会計** | [biz.moneyforward.com/accounti…](https://biz.moneyforward.com/accounting/) | [連携中アプリの解除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g016.html) / [連携用アプリの削除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g012.html) | - |
 | **マネーフォワード クラウド会計Plus（コストデータ）** | [biz.moneyforward.com/accounti…](https://biz.moneyforward.com/accounting/plus/) | [連携中アプリの解除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g016.html) | - |
@@ -444,6 +477,8 @@
 | **マネーフォワード クラウド勤怠** | [biz.moneyforward.com/attendan…](https://biz.moneyforward.com/attendance/) | [連携中アプリの解除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g016.html) | - |
 | **マネーフォワード クラウド勤怠Plus（旧AKASHI）** | [biz.moneyforward.com/attendan…](https://biz.moneyforward.com/attendance-plus/) | - | [公開 API 設定（利用停止）](https://akashi.zendesk.com/hc/ja/articles/115004379053-%E5%BE%93%E6%A5%AD%E5%93%A1%E8%A8%AD%E5%AE%9A) / [公開 API 仕様](https://akashi.zendesk.com/hc/ja/articles/115000475854-%E3%83%9E%E3%83%8D%E3%83%BC%E3%83%95%E3%82%A9%E3%83%AF%E3%83%BC%E3%83%89-%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E5%8B%A4%E6%80%A0Plus-%E5%85%AC%E9%96%8BAPI-%E4%BB%95%E6%A7%98) |
 | **マネーフォワード クラウド契約** | [biz.moneyforward.com/contract](https://biz.moneyforward.com/contract/) | [連携中アプリの解除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g016.html) | - |
+| **マネーフォワード クラウド年末調整** | [biz.moneyforward.com/tax-adju…](https://biz.moneyforward.com/tax-adjustment/) | [連携中アプリの解除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g016.html) | - |
+| **マネーフォワード クラウド社会保険** | [biz.moneyforward.com/social_i…](https://biz.moneyforward.com/social_insurance/) | [連携中アプリの解除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g016.html) | - |
 | **マネーフォワード クラウド経費** | [biz.moneyforward.com/expense](https://biz.moneyforward.com/expense/) | [連携中アプリの解除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g016.html) / [API 連携（開発者向け）](https://biz.moneyforward.com/support/expense/faq/setting/se09.html) | - |
 | **マネーフォワード クラウド請求書** | [biz.moneyforward.com/invoice](https://biz.moneyforward.com/invoice/) | [連携中アプリの解除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g016.html) | - |
 | **マネーフォワード クラウド連結会計** | [biz.moneyforward.com/consolid…](https://biz.moneyforward.com/consolidated-accounting/) | [連携中アプリの解除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g016.html) | - |
@@ -451,9 +486,15 @@
 | **マネーフォワードクラウド給与** | [biz.moneyforward.com/payroll](https://biz.moneyforward.com/payroll/) | - | [外部システム連携用識別子（API KEY）](https://biz.moneyforward.com/support/ac-plus/guide/business/mf_series_payroll.html) / [API キー削除（アプリポータル）](https://biz.moneyforward.com/support/app-portal/guide/g017.html) |
 | **メールディーラー** | [maildealer.jp](https://www.maildealer.jp/) | - | [API 連携設定（関連）](https://www.rakus.co.jp/support-rakus/jidootai/config/api/) |
 | **メールワイズ** | [mailwise.cybozu.co.jp](https://mailwise.cybozu.co.jp/) | - | [共通管理 API トークン](https://jp.kintone.help/general/ja/admin/list_externalservices/api_token) |
+| **ユビレジ** | [ubiregi.jp](https://ubiregi.jp/) | [弥生連携解除（関連）](https://help.ubiregi.jp/%E5%BC%A5%E7%94%9F%E9%80%A3%E6%90%A8-6758ecc6c8c6fb2c37216ea1) | [API アクセストークン発行手順（関連）](https://help.ubiregi.jp/%E3%82%8C%E3%81%99%E3%81%A0%E3%81%8F%E9%80%A3%E6%90%A8%EF%BC%88%E3%83%A6%E3%83%93%E3%83%AC%E3%82%B8%E3%81%AEAPI%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E9%80%A3%E6%90%A8%E6%96%B9%E5%BC%8F%EF%BC%89-6847b4d51256630a163b3366) |
 | **ラクロー** | [raku-ro.com](https://www.raku-ro.com/) | - | [ラクロー API（トークン再発行・無効化）](https://rakuro.zendesk.com/hc/ja/articles/4873496975518-%E3%83%A9%E3%82%AF%E3%83%AD%E3%83%BCAPI%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91) |
+| **ロジクラ** | [logikura.jp](https://logikura.jp/) | - | URL 不明（PR 歓迎） |
+| **奉行クラウド** | [obc.co.jp/bugyo-cloud](https://www.obc.co.jp/bugyo-cloud) | URL 不明（要ログイン・PR 歓迎） | - |
+| **楽楽メールマーケティング（旧配配メール）** | [rakus.co.jp/rakurakucloud/mai…](https://www.rakus.co.jp/rakurakucloud/mailmarketing/) | - | [API トークン再生成・削除](https://www.rakus.co.jp/support-rakus/mailmarketing/manual/setting/api/) |
 | **楽楽明細** | [rakus.co.jp/rakurakucloud/mei…](https://www.rakus.co.jp/rakurakucloud/meisai/) | - | URL 不明（PR 歓迎） |
 | **楽楽精算** | [rakus.co.jp/rakurakucloud/sei…](https://www.rakus.co.jp/rakurakucloud/seisan/) | - | URL 不明（PR 歓迎） |
+| **空電プッシュ** | [karaden.jp](https://www.karaden.jp/) | - | URL 不明（要ログイン・PR 歓迎） |
+| **請求管理ロボ** | [robotpayment.co.jp/service/mi…](https://www.robotpayment.co.jp/service/mikata/) | - | [API 接続設定（アクセスキー再発行）](https://keirinomikata.zendesk.com/hc/ja/articles/115000131162-API%E6%8E%A5%E7%B6%9A%E8%A8%AD%E5%AE%9A) / [API 仕様書（関連）](https://apispec.billing-robo.jp/) |
 
 ---
 
