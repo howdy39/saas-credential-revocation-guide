@@ -1107,6 +1107,12 @@
     - label: アプリ削除・トークン管理
       url: https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/installing-uninstalling-apps
 
+- name: Iru (Kandji)
+  url: https://www.iru.com/
+  api:
+    - label: Kandji API（トークン取り消し）
+      url: https://support.kandji.io/kb/kandji-api
+
 - name: Jamf (Pro)
   url: https://www.jamf.com/ja/products/jamf-pro/
   api:
@@ -1150,12 +1156,6 @@
       url: https://jumpcloud.com/support/jumpcloud-apis
     - label: API キーローテーション
       url: https://jumpcloud.com/support/best-practices-jumpcloud-api
-
-- name: Kandji (Iru)
-  url: https://www.kandji.io/
-  api:
-    - label: Kandji API（トークン取り消し）
-      url: https://support.kandji.io/kb/kandji-api
 
 - name: Keeper
   url: https://www.keepersecurity.com/
