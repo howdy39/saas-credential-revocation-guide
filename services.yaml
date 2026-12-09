@@ -16,6 +16,22 @@
     - label: Connect サーバー・トークン管理
       url: https://www.1password.dev/connect/manage-connect
 
+- name: 1Password SaaS Manager（旧Trelica）
+  url: https://1password.com/jp/product/saas-manager
+  oauth:
+    - label: API アプリ OAuth アクセス取り消し
+      url: https://support.1password.com/saas-manager-revoking-access/
+    - label: アプリ連携の切断
+      url: https://support.1password.com/saas-manager-disconnect-an-integration/
+  api:
+    - label: API アプリ OAuth アクセス取り消し
+      url: https://support.1password.com/saas-manager-revoking-access/
+
+- name: a-FILTER（旧StartIn）
+  url: https://www.daj.jp/bs/a-filter/
+  oauth:
+    - label: URL 不明（要ログイン・PR 歓迎）
+
 - name: Acall
   url: https://www.workstyleos.com/
   oauth:
@@ -51,6 +67,15 @@
   api:
     - label: OAuth Server-to-Server
       url: https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/implementation
+
+- name: Adyen
+  url: https://www.adyen.com/ja_JP/
+  oauth:
+    - label: パートナーユーザーのアクセス取り消し
+      url: https://docs.adyen.com/account/users/partner-users
+  api:
+    - label: API 認証情報管理・キー即時失効・無効化
+      url: https://docs.adyen.com/development-resources/api-credentials
 
 - name: Aha!
   url: https://www.aha.io/
@@ -94,6 +119,17 @@
   api:
     - label: PAT 管理
       url: https://support.airtable.com/articles/9934989703-creating-personal-access-tokens
+
+- name: Akamai (Linode)
+  url: https://www.linode.com/
+  oauth:
+    - label: OAuth アプリ連携解除（API）
+      url: https://techdocs.akamai.com/linode-api/reference/delete-profile-app
+  api:
+    - label: Personal Access Token 管理・取り消し
+      url: https://techdocs.akamai.com/cloud-computing/docs/manage-personal-access-tokens
+    - label: Personal Access Token 取り消し（API）
+      url: https://techdocs.akamai.com/linode-api/reference/delete-personal-access-token
 
 - name: Akerun
   url: https://akerun.com/
@@ -273,6 +309,15 @@
   api:
     - label: API トークン管理
       url: https://betterstack.com/docs/uptime/api/getting-started-with-uptime-api/
+
+- name: BetterCloud
+  url: https://www.bettercloud.com/
+  oauth:
+    - label: Integration Center 連携管理（関連）
+      url: https://help.bettercloud.com/en/articles/890-integration-center
+  api:
+    - label: API トークン作成・削除
+      url: https://help.bettercloud.com/en/articles/996-how-to-execute-an-action-via-the-bettercloud-user-administration-api
 
 - name: Bigin by Zoho CRM
   url: https://www.bigin.com/jp/
@@ -513,6 +558,17 @@
     - label: 開発者 API キー
       url: https://platform.claude.com/docs/ja/manage-claude/api-keys
 
+- name: Clerk
+  url: https://clerk.com/
+  oauth:
+    - label: OAuth アプリトークン取り消し（API）
+      url: https://clerk.com/docs/reference/backend/oauth-applications/revoke-token
+  api:
+    - label: API キーローテーション・削除
+      url: https://clerk.com/docs/guides/secure/rotate-api-keys
+    - label: API キー取り消し（API）
+      url: https://clerk.com/docs/reference/backend/api-keys/revoke
+
 - name: ClickHouse Cloud
   url: https://clickhouse.com/
   api:
@@ -593,6 +649,12 @@
     - label: Codecov トークン管理
       url: https://docs.codecov.com/docs/codecov-tokens
 
+- name: Cohere
+  url: https://cohere.com/
+  api:
+    - label: チーム権限・API キー削除（関連）
+      url: https://docs.cohere.com/reference/teams-and-roles
+
 - name: Confluence
   url: https://www.atlassian.com/ja/software/confluence
   oauth:
@@ -669,6 +731,15 @@
     - label: API ユーザー管理（ロック・削除）
       url: https://smtps.jp/web/docs/api_user
 
+- name: CyberArk
+  url: https://www.paloaltonetworks.jp/idira
+  oauth:
+    - label: OAuth トークン取り消し（API）
+      url: https://docs.cyberark.com/identity/latest/ja/content/developer/oidc/oidc-logout/revoke-tokens.htm
+  api:
+    - label: API トークン無効化・取り消し
+      url: https://docs.cyberark.com/identity/latest/ja/content/analytics/apis.htm
+
 - name: CyberMail
   url: https://www.cybersolutions.co.jp/product/cybermail/
   api:
@@ -741,6 +812,25 @@
     - label: OAuth 2.0 クライアント・同意解除
       url: https://developer.deputy.com/docs/using-oauth-20
 
+- name: Descope
+  url: https://www.descope.com/
+  oauth:
+    - label: OIDC / OAuth トークン取り消し（API）
+      url: https://docs.descope.com/identity-federation/applications/oidc-apps/oidc-endpoints
+  api:
+    - label: Management Key 失効・削除
+      url: https://docs.descope.com/management
+    - label: M2M Access Key 失効・削除
+      url: https://docs.descope.com/management/m2m-access-keys
+
+- name: desknet's NEO
+  url: https://www.desknets.com/
+  api:
+    - label: 外部サービス連携・アクセスキー削除（管理者）
+      url: https://www.desknets.com/neo/help/ja_JP/admin/set/006.html
+    - label: アクセスキー管理・削除（ユーザー）
+      url: https://www.desknets.com/neo/help/ja_JP/public/pset/001.html
+
 - name: Dialpad
   url: https://www.dialpad.com/jp/
   api:
@@ -748,6 +838,14 @@
       url: https://developers.dialpad.com/reference/deleteapikey
     - label: API キー管理
       url: https://developers.dialpad.com/docs/api-key-generation
+
+- name: Dify
+  url: https://dify.ai/ja
+  api:
+    - label: ナレッジベース API キー置き換え・削除
+      url: https://docs.dify.ai/ja/api-reference/guides/knowledge-base-api
+    - label: Dify API クイックスタート（関連）
+      url: https://docs.dify.ai/ja/api-reference/guides/get-started
 
 - name: DigitalOcean
   url: https://www.digitalocean.com/
@@ -908,6 +1006,17 @@
     - label: Integration Server API リファレンス
       url: https://integrations.expensify.com/Integration-Server/doc/
 
+- name: Expo (EAS)
+  url: https://expo.dev/
+  api:
+    - label: アクセストークン取り消し・Robot 削除
+      url: https://docs.expo.dev/accounts/programmatic-access/
+
+- name: Extic
+  url: https://www.exgen.co.jp/extic/
+  oauth:
+    - label: URL 不明（要ログイン・PR 歓迎）
+
 - name: eセールスマネージャー
   url: https://www.e-sales.jp/
   api:
@@ -986,6 +1095,15 @@
   api:
     - label: API キー発行・設定ガイド（関連）
       url: https://faq.form.run/public-api
+
+- name: freee IT管理（旧Bundle）
+  url: https://www.freee.co.jp/it-management/
+  oauth:
+    - label: マイアプリ連携削除
+      url: https://support.freee.co.jp/hc/ja/articles/45635628777241--%E5%85%B1%E9%80%9A-%E3%83%9E%E3%82%A4%E3%82%A2%E3%83%97%E3%83%AA%E3%81%8B%E3%82%89%E5%89%8A%E9%99%A4%E3%81%99%E3%82%8B
+  api:
+    - label: API アクセストークン発行・無効化
+      url: https://support.freee.co.jp/hc/ja/articles/45636337613081-freee-IT%E7%AE%A1%E7%90%86-API-%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3-%E3%82%92%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B
 
 - name: freeeサイン
   url: https://www.freee.co.jp/sign/
@@ -1162,6 +1280,14 @@
     - label: グループトークンの失効・ローテーション
       url: https://docs.gitlab.com/ja-jp/user/group/settings/group_access_tokens/
 
+- name: Gluegent Gate
+  url: https://www.gluegent.com/service/gate/
+  oauth:
+    - label: シングルサインオン設定（OAuth / OIDC 削除）
+      url: https://support.gluegent.com/hc/ja/articles/900005838306-%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E3%82%B5%E3%82%A4%E3%83%B3%E3%82%AA%E3%83%B3%E8%A8%AD%E5%AE%9A
+  api:
+    - label: URL 不明（要ログイン・PR 歓迎）
+
 - name: GMOサイン
   url: https://www.gmosign.com/
   api:
@@ -1189,6 +1315,12 @@
       url: https://support.google.com/google-ads/answer/6372672
     - label: アカウントのアクセス権の概要
       url: https://support.google.com/google-ads/answer/9978556?hl=ja
+
+- name: Google AI Studio (Gemini API)
+  url: https://aistudio.google.com/
+  api:
+    - label: Gemini API キー管理・無効化・削除
+      url: https://aistudio.google.com/docs/api-key
 
 - name: Google Analytics
   url: https://marketingplatform.google.com/intl/ja/about/analytics/
@@ -1387,11 +1519,28 @@
     - label: User Access Tokens 管理・取り消し
       url: https://huggingface.co/docs/hub/security-tokens
 
+- name: IBM Cloud
+  url: https://www.ibm.com/jp-ja/products/cloud
+  api:
+    - label: ユーザー API キーのロック・削除
+      url: https://cloud.ibm.com/docs/iam?topic=iam-userapikey&locale=ja
+    - label: サービス ID API キーのロック・削除
+      url: https://cloud.ibm.com/docs/iam?topic=iam-serviceidapikeys&locale=ja
+
 - name: IBM MaaS360
   url: https://www.ibm.com/jp-ja/products/maas360
   api:
     - label: アクセス・キー管理
       url: https://www.ibm.com/docs/ja/maas360?topic=services-auto-provisioning-web
+
+- name: IIJ IDサービス
+  url: https://www.iij.ad.jp/biz/iid/
+  oauth:
+    - label: リフレッシュトークンの失効
+      url: https://manual.iij.jp/iid/admin-help/11633788.html
+  api:
+    - label: アクセストークンの失効
+      url: https://manual.iij.jp/iid/admin-help/9054395.html
 
 - name: Insightly
   url: https://www.insightly.com/
@@ -1427,6 +1576,16 @@
   api:
     - label: JetBrains Account API トークン管理・無効化
       url: https://sales.jetbrains.com/hc/ja/articles/4406854152978-JetBrains-Account-API
+
+- name: JFrog
+  url: https://jfrog.com/ja/
+  api:
+    - label: Access Token 確認・取り消し
+      url: https://docs.jfrog.com/administration/docs/access-tokens
+    - label: Identity Token 取り消し
+      url: https://docs.jfrog.com/user-management/docs/identity-tokens
+    - label: トークン取り消し（API）
+      url: https://docs.jfrog.com/administration/reference/revoketokenbyid
 
 - name: Jibble
   url: https://www.jibble.io/ja
@@ -1474,6 +1633,12 @@
   api:
     - label: URL 不明（要ログイン・PR 歓迎）
 
+- name: KARTE
+  url: https://karte.io/
+  api:
+    - label: API v2 概要（関連）
+      url: https://developers.karte.io/reference/api-v2-overview
+
 - name: Keeper
   url: https://www.keepersecurity.com/
   api:
@@ -1489,6 +1654,25 @@
       url: https://kb.kentik.com/docs/user-profile#api-token
     - label: API トークンリセット（User API）
       url: https://kb.kentik.com/docs/user-apis#resetapitoken
+
+- name: Keycloak
+  url: https://www.keycloak.org/
+  oauth:
+    - label: トークン取り消しエンドポイント（API）
+      url: "https://www.keycloak.org/securing-apps/oidc-layers#_token_revocation_endpoint"
+    - label: セッション・トークン失効ポリシー
+      url: "https://www.keycloak.org/docs/latest/server_admin/index.html#_revocation-policy"
+  api:
+    - label: クライアントシークレットローテーション
+      url: "https://www.keycloak.org/docs/latest/server_admin/index.html#_secret_rotation"
+
+- name: Keyspider
+  url: https://www.axio.co.jp/keyspider/
+  oauth:
+    - label: 特定システムの ID 連携解除
+      url: https://www.axio.co.jp/keyspider/faq/output/provisioning/p2326.html
+  api:
+    - label: URL 不明（要ログイン・PR 歓迎）
 
 - name: Kibela
   url: https://kibe.la/
@@ -1655,6 +1839,14 @@
     - label: "API & Webhooks"
       url: https://linear.app/docs/api-and-webhooks
 
+- name: LinkedIn
+  url: https://www.linkedin.com/
+  oauth:
+    - label: OAuth トークン状態確認（関連）
+      url: https://learn.microsoft.com/ja-jp/linkedin/shared/authentication/token-introspection
+    - label: 3-Legged OAuth 認証（関連）
+      url: https://learn.microsoft.com/ja-jp/linkedin/shared/authentication/authorization-code-flow
+
 - name: Livestorm
   url: https://livestorm.co/
   api:
@@ -1704,6 +1896,15 @@
   api:
     - label: 開発者ツール / SCIM
       url: https://help.lucid.co/hc/ja/articles/17919029366164-Lucid-%E3%81%AE%E9%96%8B%E7%99%BA%E8%80%85%E3%83%84%E3%83%BC%E3%83%AB
+
+- name: Lumos
+  url: https://www.lumos.com/
+  oauth:
+    - label: 連携アプリの切断（API）
+      url: https://docs.lumos.com/api-reference/v1/apps/disconnect-app
+  api:
+    - label: 管理者退職時のトークン失効・削除
+      url: https://docs.lumos.com/for-admins/platform-administration/what-to-do-when-a-lumos-admin-leaves-your-company
 
 - name: Lychee Redmine
   url: https://lychee-redmine.jp/
@@ -2031,6 +2232,12 @@
   api:
     - label: URL 不明（PR 歓迎）
 
+- name: NuGet
+  url: https://www.nuget.org/
+  api:
+    - label: スコープ付き API キー更新・削除
+      url: https://learn.microsoft.com/ja-jp/nuget/nuget-org/scoped-api-keys
+
 - name: Okta
   url: https://www.okta.com/
   api:
@@ -2057,6 +2264,15 @@
     - label: マイアカウント 開発者設定（API キー管理）
       url: https://cad.onshape.com/help/ja_JP/Content/Plans/my_account_developer.htm
 
+- name: Oomnitza
+  url: https://www.oomnitza.com/
+  oauth:
+    - label: OAuth アプリ削除・アクセス取り消し
+      url: https://oomnitza.zendesk.com/hc/en-us/articles/43939081508247-Deleting-applications
+  api:
+    - label: API トークン追加・失効・更新
+      url: https://oomnitza.zendesk.com/hc/en-us/articles/360049276794-Adding-revoking-and-refreshing-an-Oomnitza-API-token
+
 - name: OpenAI Platform
   url: https://openai.com/api/
   api:
@@ -2073,6 +2289,14 @@
     - label: API キー管理
       url: https://help.openai.com/ja-jp/articles/4936850-where-do-i-find-my-openai-api-key
 
+- name: OpenRouter
+  url: https://openrouter.ai/
+  api:
+    - label: API キーローテーション・削除
+      url: https://openrouter.ai/docs/cookbook/administration/api-key-rotation
+    - label: API キー削除（API）
+      url: https://openrouter.ai/docs/api/api-reference/api-keys/delete-an-api-key
+
 - name: oplus（オプラス）
   url: https://opluswork.com/
   api:
@@ -2083,6 +2307,17 @@
   api:
     - label: カスタムインテグレーション（API キー・トークン失効）
       url: https://docs.opsramp.com/integrations/custom-integration/custom-integration/
+
+- name: Oracle Cloud Infrastructure (OCI)
+  url: https://www.oracle.com/jp/cloud/
+  oauth:
+    - label: OAuth 2.0 クライアント資格証明の削除
+      url: https://docs.oracle.com/ja-jp/iaas/Content/Identity/access/to_delete_an_OAuth20_token.htm
+  api:
+    - label: API 署名キーの削除
+      url: https://docs.oracle.com/ja-jp/iaas/Content/Identity/access/to_delete_an_API_signing_key.htm
+    - label: 認証トークンの削除
+      url: https://docs.oracle.com/ja-jp/iaas/Content/Identity/access/to_delete_an_auth_token.htm
 
 - name: Outline
   url: https://www.getoutline.com/
@@ -2131,6 +2366,11 @@
     - label: API キー再生成（既存キー無効化）
       url: https://developers.pandadoc.com/reference/create-api-key
 
+- name: PassLogic
+  url: https://passlogic.jp/
+  api:
+    - label: URL 不明（要ログイン・PR 歓迎）
+
 - name: PAY.JP
   url: https://pay.jp/
   api:
@@ -2144,6 +2384,17 @@
       url: https://developer.paypal.com/apps-scopes-and-credentials
     - label: REST API クレデンシャル取得手順（関連）
       url: https://developer.paypal.com/api/rest/
+
+- name: PayPay for Developers
+  url: https://developer.paypay.ne.jp/
+  oauth:
+    - label: アカウント連携解除（ユーザー側）
+      url: https://paypay.ne.jp/help/c0366/
+    - label: ユーザー連携解除（API）
+      url: "https://www.paypay.ne.jp/opa/doc/jp/v1.0/continuous_payments#tag/User/operation/unlinkUser"
+  api:
+    - label: API キー・シークレット変更案内
+      url: https://integration.paypay.ne.jp/hc/ja/articles/8471552976655-API%E3%82%AD%E3%83%BC-%E3%82%B7%E3%83%BC%E3%82%AF%E3%83%AC%E3%83%83%E3%83%88%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AF%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%81%8B
 
 - name: Perdoo
   url: https://www.perdoo.com/
@@ -2361,11 +2612,26 @@
     - label: Retool API 認証・トークン管理
       url: https://docs.retool.com/org-users/guides/retool-api/authentication
 
+- name: Rippling
+  url: https://www.rippling.com/
+  oauth:
+    - label: OAuth インストール・トークン失効挙動（関連）
+      url: https://developer.rippling.com/documentation/developer-portal/v2-guides/installation
+  api:
+    - label: API トークン取り消し・削除
+      url: https://developer.rippling.com/documentation/rest-api/essentials/api-tokens
+
 - name: Rollbar
   url: https://rollbar.com/
   api:
     - label: アクセストークン管理・削除
       url: https://docs.rollbar.com/docs/access-tokens
+
+- name: RubyGems
+  url: https://rubygems.org/
+  api:
+    - label: API キー削除・リセット
+      url: https://guides.rubygems.org/api-key-scopes/
 
 - name: Runn
   url: https://www.runn.io/
@@ -2378,6 +2644,19 @@
   api:
     - label: API キー管理
       url: https://support.sage.hr/en/articles/18670704-manage-your-sage-hr-application-programming-interface-key
+
+- name: SailPoint
+  url: https://www.sailpoint.com/ja/
+  oauth:
+    - label: API キー・OAuth クライアント削除
+      url: https://documentation.sailpoint.com/saas/help/common/api_keys.html
+    - label: OAuth クライアント削除（API）
+      url: https://developer.sailpoint.com/docs/api/delete-oauth-client-v-1/
+  api:
+    - label: API キー・PAT 削除
+      url: https://documentation.sailpoint.com/saas/help/common/api_keys.html
+    - label: PAT 削除（API）
+      url: https://developer.sailpoint.com/docs/api/delete-personal-access-token-v-1/
 
 - name: Salesforce
   url: https://www.salesforce.com/
@@ -2407,6 +2686,15 @@
     - label: API キー確認・再発行（無効化）
       url: https://satorihelp.zendesk.com/hc/ja/articles/115005443587-API%E9%80%A3%E6%90%BA%E3%81%AB%E5%BF%85%E8%A6%81%E3%81%AA%E5%90%84%E7%A8%AE%E3%82%AD%E3%83%BC%E3%81%AE%E5%8F%96%E5%BE%97%E6%96%B9%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6
 
+- name: SeciossLink
+  url: https://www.secioss.co.jp/seciosslink/
+  oauth:
+    - label: OAuth コンシューマー管理・削除
+      url: https://support.secioss.co.jp/hc/ja/articles/20090981920281-OAuth
+  api:
+    - label: 接続アプリケーション削除（API トークン）
+      url: https://support.secioss.co.jp/hc/ja/articles/20092642885785-%E6%8E%A5%E7%B6%9A%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3
+
 - name: SECURE DELIVER
   url: https://sp-jp.fujifilm.com/secure_deliver/
   api:
@@ -2425,6 +2713,11 @@
       url: https://sendgrid.kke.co.jp/docs/User_Manual_JP/Settings/api_keys.html
     - label: API キー削除（Twilio 公式）
       url: https://www.twilio.com/docs/sendgrid/ui/account-and-settings/api-keys
+
+- name: SentinelOne
+  url: https://www.sentinelone.com/ja/
+  api:
+    - label: URL 不明（要ログイン・PR 歓迎）
 
 - name: Sentry
   url: https://sentry.io/
@@ -2525,6 +2818,15 @@
       url: https://docs.snyk.io/developer-tools/snyk-api/authentication-for-api/personal-access-tokens-pats
     - label: Service Account
       url: https://docs.snyk.io/platform-administration/service-accounts/service-accounts
+
+- name: Soliton OneGate
+  url: https://www.soliton.co.jp/products/onegate/
+  oauth:
+    - label: SAML / OIDC 認証連携設定（関連）
+      url: https://faq1.soliton.co.jp/faq/show/18640?category_id=1998&site_domain=sog
+  api:
+    - label: OneGate API キー発行・再発行（関連）
+      url: https://www.netattest.com/OneGateAPI-2025_tec_sol
 
 - name: SonarQube Cloud（旧SonarCloud）
   url: https://www.sonarsource.com/products/sonarqube/cloud/
@@ -2722,11 +3024,30 @@
     - label: API 認証ガイド
       url: https://apidocs.teamwork.com/guides/teamwork/authentication
 
+- name: Tenable
+  url: https://jp.tenable.com/
+  api:
+    - label: API キー再生成・旧キー無効化（Vulnerability Management）
+      url: https://jp.docs.tenable.com/vulnerability-management/Content/Settings/my-account/GenerateAPIKey.htm
+    - label: API キー削除・再生成（Security Center）
+      url: https://docs.tenable.com/security-center/Content/manage-api-keys.htm
+
 - name: TestRail
   url: https://www.testrail.com/
   api:
     - label: API Management Dashboard
       url: https://support.testrail.com/hc/en-us/articles/53326600062100-Managing-API-Access-with-the-API-Management-Dashboard
+
+- name: TikTok for Business
+  url: https://ads.tiktok.com/business/ja
+  oauth:
+    - label: パートナーアクセス権取り消し
+      url: https://ads.tiktok.com/resources/help/article/how-to-remove-a-partners-access-to-an-ad-account?lang=ja
+    - label: パートナー統合の切断
+      url: https://ads.tiktok.com/resources/help/article/disconnect-integration?lang=ja
+  api:
+    - label: 長期アクセストークン失効（API）
+      url: https://business-api.tiktok.com/portal/docs/revoke-a-long-term-access-token/v1.3
 
 - name: TimeCrowd
   url: https://timecrowd.net/
@@ -2771,6 +3092,15 @@
       url: https://support.keihi.com/tokium-contract/api-key
     - label: 経費精算等はサポートへ問い合わせ（URL 不明・PR 歓迎）
 
+- name: Torii
+  url: https://www.toriihq.com/
+  oauth:
+    - label: 外部アプリ連携管理（関連）
+      url: https://support.toriihq.com/hc/en-us/articles/6755817160347-Introduction-to-Integrations-in-Torii
+  api:
+    - label: Torii API キーローテーション・削除
+      url: https://support.toriihq.com/hc/en-us/articles/5201866360219-Torii-API
+
 - name: Trello
   url: https://trello.com/
   oauth:
@@ -2779,6 +3109,14 @@
   api:
     - label: トークンの取り消し
       url: https://support.atlassian.com/ja/trello/docs/revoking-a-trello-token/
+
+- name: Trend Micro (Trend Vision One)
+  url: https://www.trendmicro.com/ja_jp/business.html
+  api:
+    - label: Vision One API キー管理（関連）
+      url: https://automation.trendmicro.com/xdr/Guides/First-steps-toward-using-the-APIs/
+    - label: Cloud One API キーロックアウト・削除
+      url: https://docs.trendmicro.com/ja-jp/documentation/article/trend-micro-cloud-one-identity-account-management-c1-api-key
 
 - name: TROCCO
   url: https://trocco.io/
@@ -2952,6 +3290,14 @@
     - label: REST API 利用ガイド
       url: https://atled-workflow.github.io/X-point-doc/api/doc/manual.html
 
+- name: xAI (Grok API)
+  url: https://grok.com/product/api
+  api:
+    - label: Management API による API キー削除
+      url: https://docs.grok.com/developers/management-api-guide
+    - label: API キーローテーション・削除（API）
+      url: https://docs.grok.com/developers/rest-api-reference/management/auth
+
 - name: Xero
   url: https://www.xero.com/
   oauth:
@@ -2973,6 +3319,12 @@
       url: https://yaritori.jp/userguide_item/outlook-oauth-setup/
   api:
     - label: URL 不明（要ログイン・PR 歓迎）
+
+- name: YESOD
+  url: https://yesod.co/
+  api:
+    - label: API トークン発行・削除
+      url: https://help.yesod.co/4e66299bf99f457fac71096ba6a84cd5
 
 - name: Yoom
   url: https://lp.yoom.fun/
@@ -3029,6 +3381,15 @@
   url: https://zeplin.io/
   api:
     - label: URL 不明（PR 歓迎）
+
+- name: Zluri
+  url: https://www.zluri.com/
+  oauth:
+    - label: 連携インスタンスの切断・削除
+      url: https://help.zluri.com/docs/instances
+  api:
+    - label: API 認証ガイド（関連）
+      url: https://developers.zluri.com/reference/authentication-1
 
 - name: Zoho Analytics
   url: https://www.zoho.com/jp/analytics/
@@ -3108,6 +3469,26 @@
     - label: Server-to-Server OAuth
       url: https://developers.zoom.us/docs/internal-apps/s2s-oauth/
 
+- name: Zscaler
+  url: https://www.zscaler.com/jp
+  oauth:
+    - label: API クライアント編集・削除（ZIdentity）
+      url: https://help.zscaler.com/ja/zidentity/editing-or-deleting-api-client
+    - label: アクセストークン取り消し
+      url: https://help.zscaler.com/ja/authentication-service/revoking-access-tokens
+  api:
+    - label: Cloud Service API キー再生成・削除（ZIA）
+      url: https://help.zscaler.com/ja/zia/managing-cloud-service-api-key
+
+- name: Zylo
+  url: https://zylo.com/
+  oauth:
+    - label: Connected App OAuth 設定（関連）
+      url: https://developer.zylo.com/saas/authorization/client-credentials
+  api:
+    - label: Company Token（API キー）管理（関連）
+      url: https://developer.zylo.com/saas/authorization/api-key
+
 - name: さくらのクラウド
   url: https://cloud.sakura.ad.jp/
   api:
@@ -3186,6 +3567,15 @@
     - label: 経費精算 API Token
       url: https://jobcanwf.zendesk.com/hc/ja/articles/360004561354-%E3%82%B8%E3%83%A7%E3%83%96%E3%82%AB%E3%83%B3%E7%B5%8C%E8%B2%BB%E7%B2%BE%E7%AE%97-%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%95%E3%83%AD%E3%83%BC%E3%81%AE%E8%AA%8D%E8%A8%BC%E3%82%B3%E3%83%BC%E3%83%89-API-Token-%E3%82%92%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B
 
+- name: ジョーシス（Josys）
+  url: https://www.josys.com/jp
+  oauth:
+    - label: 連携アプリの削除・再連携
+      url: https://support.josys.com/hc/ja/articles/4750652597534-%E9%80%A3%E6%90%A8%E3%82%A2%E3%83%97%E3%83%AA%E3%82%92%E5%89%8A%E9%99%A4-%E5%86%8D%E9%80%A3%E6%90%A8%E3%81%99%E3%82%8B
+  api:
+    - label: Josys API 利用ガイド（関連）
+      url: https://support.josys.com/hc/ja/articles/4750419479710-Josys-API%E3%82%92%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B
+
 - name: ジンジャー（Jinjer）
   url: https://hcm-jinjer.com/
   api:
@@ -3213,6 +3603,14 @@
       url: https://support.lrm.jp/hc/ja/articles/65044599159961--%E6%B3%A8%E6%84%8F%E5%96%9A%E8%B5%B7-Josys%E9%80%A3%E6%90%BA%E3%82%92%E3%81%94%E5%88%A9%E7%94%A8%E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%B8-SCIM-API%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E5%86%8D%E7%99%BA%E8%A1%8C%E3%81%AE%E3%81%8A%E9%A1%98%E3%81%84
     - label: SCIM 仕様書
       url: https://support.lrm.jp/hc/ja/articles/39998469477273-SCIM-API-%E4%BB%95%E6%A7%98%E6%9B%B8
+
+- name: タレントパレット
+  url: https://www.pa-consul.co.jp/talentpalette/
+  api:
+    - label: API・アップローダー利用マニュアル（要ログイン）
+      url: https://www.pa-solution.net/as/scope3/tpfaq/f/detail.aspx?id=972&a=102
+    - label: データ自動連携オプション概要（関連）
+      url: https://www.pa-solution.net/as/scope3/tpfaq/f/detail.aspx?id=307&a=102
 
 - name: チャネルトーク
   url: https://channel.io/jp
@@ -3409,6 +3807,14 @@
   url: https://www.obc.co.jp/bugyo-cloud
   oauth:
     - label: URL 不明（要ログイン・PR 歓迎）
+
+- name: 弥生オンライン
+  url: https://www.yayoi-kk.co.jp/
+  oauth:
+    - label: 弥生 ID 連携サービス確認・解除
+      url: https://support.yayoi-kk.co.jp/faq_Subcontents.html?page_id=29278
+    - label: 連携サービス・口座の解除
+      url: https://support.yayoi-kk.co.jp/subcontents.html?page_id=26996
 
 - name: 楽楽メールマーケティング（旧配配メール）
   url: https://www.rakus.co.jp/rakurakucloud/mailmarketing/
