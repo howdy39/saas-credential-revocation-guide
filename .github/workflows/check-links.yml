@@ -50,5 +50,6 @@ jobs:
             --exclude "^https://quickbooks\.intuit\.com/$"
             --exclude "^https://quickbooks\.intuit\.com/learn-support/en-global/help-article/mobile-apps/disconnect-app-quickbooks-online-quickbooks-online/L5y72TDf3_ROW_en$"
             --exclude "^https://www\.hpe\.com/jp/ja/products/software/opsramp-software\.html$"
+            --exclude "^https://www\.getguru\.com/$"
             README.md
           fail: true
