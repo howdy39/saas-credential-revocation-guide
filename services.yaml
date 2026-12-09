@@ -5,7 +5,7 @@
 - name: 15Five
   url: https://www.15five.com/
   api:
-    - label: SCIM OAuth トークン管理
+    - label: SCIM トークン設定ガイド（関連）
       url: https://success.15five.com/hc/en-us/articles/50988324130075-Set-up-SCIM-provisioning-with-Google-Workspace
 
 - name: ActiveCampaign
@@ -177,9 +177,9 @@
 - name: Autosana
   url: https://autosana.ai/
   api:
-    - label: API キー管理
+    - label: API リファレンス（関連）
       url: https://docs.autosana.ai/api-reference
-    - label: API Keys API
+    - label: API Keys 一覧（API・関連）
       url: https://docs.autosana.ai/api-keys
 
 - name: Avoma
@@ -289,7 +289,7 @@
 - name: Board
   url: https://the-board.jp/
   api:
-    - label: API キー・API トークン管理
+    - label: API キー・トークン設定ガイド（関連）
       url: https://the-board.jp/helps/help_common_api/
 
 - name: BoldSign
@@ -318,7 +318,7 @@
   api:
     - label: API キー管理・削除
       url: https://help.brevo.com/hc/en-us/articles/209467485-Create-and-manage-your-API-keys
-    - label: API キー認証
+    - label: API キー認証（関連）
       url: https://developers.brevo.com/docs/api-key-authentication
 
 - name: BugSnag
@@ -493,7 +493,7 @@
 - name: Create!Webフロー
   url: https://www.createwebflow.jp/
   api:
-    - label: API オプション設定
+    - label: API オプション設定（関連）
       url: https://support.createwebflow.jp/manual/files/v5/manager/reference/system/option/option_api.html
 
 - name: Crisp
@@ -674,8 +674,13 @@
 - name: Dynatrace
   url: https://www.dynatrace.com/
   oauth:
-    - label: OAuth クライアント管理
+    - label: OAuth クライアント設定（関連）
       url: https://docs.dynatrace.com/docs/manage/identity-access-management/access-tokens-and-oauth-clients/oauth-clients
+  api:
+    - label: アクセストークン管理・削除
+      url: https://docs.dynatrace.com/classic/administer/access-tokens
+    - label: アクセストークン削除（API）
+      url: https://docs.dynatrace.com/latest/reference/api-environment-v2/access-tokens/api-tokens-id-delete
 
 - name: Elastic Cloud
   url: https://www.elastic.co/jp/cloud
@@ -710,7 +715,7 @@
 - name: Exment
   url: https://exment.net/
   oauth:
-    - label: API 設定（OAuth アプリ）
+    - label: API 設定・OAuth アプリ（関連）
       url: https://exment.net/docs/ja/api.html
 
 - name: Expensify
@@ -769,9 +774,9 @@
 - name: freeeサイン
   url: https://www.freee.co.jp/sign/
   oauth:
-    - label: OAuth クライアント
+    - label: OAuth クライアント設定（関連）
       url: https://support.freee.co.jp/hc/ja/articles/7119702256537-OAuth2-0API%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B
-    - label: API 仕様
+    - label: API 仕様（関連）
       url: https://ninja-sign.com/v1/docs#/
   api:
     - label: 認証版 API ガイド
@@ -844,9 +849,9 @@
 - name: Ganttpro
   url: https://ganttpro.com/ja/
   api:
-    - label: API 設定ガイド
+    - label: API 設定ガイド（関連）
       url: https://help.ganttpro.com/hc/ja/articles/360020656577-API-%E3%81%A8%E3%81%AF-%E3%81%BE%E3%81%9F%E3%81%9D%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95
-    - label: API ドキュメント
+    - label: API ドキュメント（関連）
       url: https://developer.ganttpro.com/
 
 - name: Garoon
@@ -862,7 +867,7 @@
 - name: Gather
   url: https://www.gather.town/
   api:
-    - label: Gather API ガイド
+    - label: Gather API ガイド（関連）
       url: https://support.gather.town/articles/9786368425-gather-api
 
 - name: Genesys Cloud
@@ -991,9 +996,9 @@
 - name: GrooveHQ
   url: https://www.groovehq.com/
   api:
-    - label: REST API トークン設定
+    - label: REST API トークン設定（関連）
       url: https://doc.groovehq.com/
-    - label: GraphQL API アクセス トークン
+    - label: GraphQL API アクセストークン（関連）
       url: https://developer.groovehq.com/graphql/overview/start/
 
 - name: Guru
@@ -1005,7 +1010,7 @@
 - name: HaloPSA
   url: https://halopsa.com/
   oauth:
-    - label: API アプリケーション設定（OAuth）
+    - label: API アプリケーション設定（OAuth・関連）
       url: https://www.usehalo.com/guides/1823
 
 - name: Harvest
@@ -1107,6 +1112,12 @@
     - label: アプリ削除・トークン管理
       url: https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/installing-uninstalling-apps
 
+- name: Iru (Kandji)
+  url: https://www.iru.com/
+  api:
+    - label: Kandji API（トークン取り消し）
+      url: https://support.kandji.io/kb/kandji-api
+
 - name: Jamf (Pro)
   url: https://www.jamf.com/ja/products/jamf-pro/
   api:
@@ -1122,9 +1133,9 @@
 - name: Jibble
   url: https://www.jibble.io/ja
   api:
-    - label: API キー設定
+    - label: API キー設定（関連）
       url: https://www.jibble.io/ja/%E3%83%98%E3%83%AB%E3%83%97/%E7%89%B9%E5%AE%9A%E3%81%AE%E3%83%8B%E3%83%BC%E3%82%BA%E3%81%AB%E5%90%88%E3%82%8F%E3%81%9B%E3%81%A6jibble%E3%81%AEapi%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B
-    - label: API ドキュメント
+    - label: API ドキュメント（関連）
       url: https://docs.api.jibble.io/
 
 - name: Jicoo
@@ -1151,16 +1162,12 @@
     - label: API キーローテーション
       url: https://jumpcloud.com/support/best-practices-jumpcloud-api
 
-- name: Kandji (Iru)
-  url: https://www.kandji.io/
-  api:
-    - label: Kandji API（トークン取り消し）
-      url: https://support.kandji.io/kb/kandji-api
-
 - name: Keeper
   url: https://www.keepersecurity.com/
   api:
-    - label: SCIM プロビジョニング
+    - label: SCIM エンドポイント削除・トークン再生成（CLI）
+      url: https://docs.keeper.io/keeperpam/commander-cli/command-reference/enterprise-management-commands#scim-command
+    - label: SCIM プロビジョニング（関連）
       url: https://docs.keeper.io/enterprise-guide/jp/user-and-team-provisioning/automated-provisioning-with-scim
 
 - name: Kentik
@@ -1177,7 +1184,7 @@
     - label: 連携済みアプリ管理
       url: https://support.kibe.la/ja-jp/%E9%80%A3%E6%90%BA%E6%B8%88%E3%81%BF%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1-%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E7%AE%A1%E7%90%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6
   api:
-    - label: API アクセストークン管理
+    - label: API アクセストークン発行・利用許可設定（関連）
       url: https://support.kibe.la/ja-jp/api%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88-%E3%82%AF%E3%83%B3%E3%81%AE%E5%8F%96%E5%BE%97%E6%96%B9%E6%B3%95%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-
 
 - name: kickflow
@@ -1185,7 +1192,7 @@
   api:
     - label: アクセストークン利用ユーザー設定
       url: https://support.kickflow.com/hc/ja/articles/59394836332825-%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%82%92%E5%88%A9%E7%94%A8%E3%81%A7%E3%81%8D%E3%82%8B%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B
-    - label: REST API 仕様
+    - label: REST API 仕様（関連）
       url: https://developer.kickflow.com/rest/
 
 - name: Kincone
@@ -1226,9 +1233,9 @@
 - name: Klipfolio
   url: https://www.klipfolio.com/
   api:
-    - label: API キー生成・管理
+    - label: API キー生成ガイド（関連）
       url: https://support.klipfolio.com/hc/en-us/articles/215548478-How-do-I-generate-a-Klipfolio-Klips-API-key
-    - label: API 認証リファレンス
+    - label: API 認証リファレンス（関連）
       url: https://apidocs.klipfolio.com/reference/getting-started#authentication
 
 - name: KnowledgeOwl
@@ -1356,7 +1363,9 @@
 - name: Lychee Redmine
   url: https://lychee-redmine.jp/
   api:
-    - label: REST API・API キー設定（Redmine 公式）
+    - label: API アクセスキー確認・リセット（Redmine）
+      url: https://redmine.jp/faq/api/api-key/
+    - label: REST API 仕様（Redmine 公式・関連）
       url: https://www.redmine.org/projects/redmine/wiki/Rest_api
 
 - name: Mackerel
@@ -1415,9 +1424,9 @@
 - name: Marketo Engage
   url: https://business.adobe.com/jp/products/marketo.html
   api:
-    - label: カスタムサービス（API のみユーザー）
+    - label: カスタムサービス（API のみユーザー・関連）
       url: https://experienceleague.adobe.com/ja/docs/marketo-developer/marketo/rest/custom-services
-    - label: REST API 認証（Client Secret）
+    - label: REST API 認証（Client Secret・関連）
       url: https://experienceleague.adobe.com/ja/docs/marketo-developer/marketo/rest/authentication
 
 - name: Mekari Jurnal
@@ -1458,14 +1467,14 @@
 - name: Missive
   url: https://missiveapp.com/
   api:
-    - label: REST API 認証（API トークン）
+    - label: REST API 認証（API トークン・関連）
       url: https://missiveapp.com/docs/developers/rest-api#authentication
 
 - name: Mixmax
   url: https://www.mixmax.com/
   api:
-    - label: API トークン・API キー管理
-      url: https://developer.mixmax.com/reference/getting-started-with-the-api#authentication
+    - label: API キー管理・ローテーション・取り消し
+      url: https://success.mixmax.com/en/articles/11643056-mixmax-rest-api
 
 - name: Mixpanel
   url: https://mixpanel.com/
@@ -1564,7 +1573,7 @@
 - name: noCRM.io
   url: https://www.nocrm.io/
   api:
-    - label: API キー管理・無効化
+    - label: API キー作成・連携ガイド（関連）
       url: https://help.nocrm.io/en/articles/40-direct-integrations-with-api
 
 - name: NotePM
@@ -1572,7 +1581,7 @@
   api:
     - label: API 機能の無効化
       url: https://help.notepm.jp/hc/ja/articles/17261014906521-%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%AE%E7%99%BA%E8%A1%8C-API%E6%A9%9F%E8%83%BD-%E3%82%92%E7%84%A1%E5%8A%B9%E3%81%AB%E3%81%99%E3%82%8B
-    - label: API ドキュメント
+    - label: API ドキュメント（関連）
       url: https://notepm.jp/docs/api
 
 - name: Notion
@@ -1667,9 +1676,9 @@
 - name: PayPal
   url: https://www.paypal.com/
   api:
-    - label: REST API アプリ・クレデンシャル管理概要
+    - label: REST API アプリ・クレデンシャル管理概要（関連）
       url: https://developer.paypal.com/apps-scopes-and-credentials
-    - label: REST API クレデンシャル取得手順
+    - label: REST API クレデンシャル取得手順（関連）
       url: https://developer.paypal.com/api/rest/
 
 - name: Perdoo
@@ -1699,9 +1708,9 @@
 - name: Pingdom
   url: https://www.pingdom.com/
   api:
-    - label: Pingdom API 概要
+    - label: Pingdom API 概要（関連）
       url: https://documentation.solarwinds.com/en/success_center/pingdom/content/topics/the-pingdom-api.htm
-    - label: Pingdom API リファレンス
+    - label: Pingdom API リファレンス（関連）
       url: https://docs.pingdom.com/api/
 
 - name: PingIdentity (PingOne)
@@ -1728,9 +1737,9 @@
 - name: Pipefy
   url: https://www.pipefy.com/
   api:
-    - label: Personal Access Token 管理
+    - label: Personal Access Token ガイド（関連）
       url: https://developers.pipefy.com/reference/personal-access-token
-    - label: API 認証方式（Personal Access Token 非推奨・Service Accounts）
+    - label: API 認証方式・Service Accounts（関連）
       url: https://developers.pipefy.com/reference/authentication
 
 - name: Plain
@@ -1841,7 +1850,7 @@
 - name: Sansan
   url: https://jp.sansan.com/
   api:
-    - label: API 連携ガイド
+    - label: API 連携ガイド（関連）
       url: https://jp-help.sansan.com/hc/ja/articles/206511517-API%E3%82%92%E5%88%A9%E7%94%A8%E3%81%97%E3%81%A6%E4%BB%96%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%A8%E9%80%A3%E6%90%BA%E3%81%99%E3%82%8B
     - label: ユーザー一時停止
       url: https://jp-help.sansan.com/hc/ja/articles/15640494829337-%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%92%E4%B8%80%E6%99%82%E5%81%9C%E6%AD%A2%E3%81%99%E3%82%8B
@@ -1997,9 +2006,9 @@
 - name: Statsig
   url: https://www.statsig.com/
   api:
-    - label: API キー管理
+    - label: API キー概要（関連）
       url: https://docs.statsig.com/access-management/api-keys
-    - label: Console API 概要
+    - label: Console API 概要（関連）
       url: https://docs.statsig.com/console-api/introduction
 
 - name: StrongDM
@@ -2067,9 +2076,9 @@
 - name: TeamViewer
   url: https://www.teamviewer.com/ja/
   oauth:
-    - label: TeamViewer API の使用（トークン管理・削除）
+    - label: TeamViewer API の使用（関連）
       url: https://www.teamviewer.com/ja/global/support/knowledge-base/teamviewer-remote/for-developers/use-the-teamviewer-api/
-    - label: TeamViewer 統合・OAuth アプリ作成
+    - label: TeamViewer 統合・OAuth アプリ作成（関連）
       url: https://www.teamviewer.com/ja/global/support/knowledge-base/teamviewer-remote/for-developers/build-a-teamviewer-integration/
 
 - name: Teamwork
@@ -2093,7 +2102,7 @@
 - name: TimeCrowd
   url: https://timecrowd.net/
   api:
-    - label: OAuth での API 連携方法
+    - label: OAuth での API 連携方法（関連）
       url: https://help.timecrowd.net/api-oauth
 
 - name: Timely
@@ -2105,7 +2114,7 @@
 - name: Timetastic
   url: https://timetastic.co.uk/
   api:
-    - label: API トークン設定
+    - label: API トークン設定（関連）
       url: https://help.timetastic.co.uk/en/articles/13193377-timetastic-api
 
 - name: Todoist
@@ -2150,7 +2159,11 @@
     - label: Integration 解除
       url: https://vercel.com/docs/integrations/install-an-integration/product-integration
   api:
-    - label: アクセストークン管理
+    - label: トークン削除（API）
+      url: https://vercel.com/docs/rest-api/authentication/delete-an-authentication-token
+    - label: トークン管理・削除（CLI）
+      url: https://vercel.com/docs/cli/tokens
+    - label: アクセストークン概要（関連）
       url: https://vercel.com/docs/accounts/access-tokens
 
 - name: WakaTime
@@ -2216,8 +2229,8 @@
 - name: Workplace from Meta
   url: https://www.meta.com/ja-jp/workplace/
   api:
-    - label: カスタム統合・アクセストークン管理
-      url: https://developers.facebook.com/docs/workplace/custom-integrations-new?locale=ja_JP
+    - label: アクセストークンのリセット
+      url: https://developers.facebook.com/docs/workplace/reference/permissions/?locale=ja_JP
 
 - name: Wrike
   url: https://www.wrike.com/
@@ -2421,7 +2434,7 @@
 - name: チャネルトーク
   url: https://channel.io/jp
   api:
-    - label: API 管理（Open API 認証）
+    - label: API 管理・Open API 認証（関連）
       url: https://developers.channel.io/ja/articles/Authentication-20516f31
 
 - name: トヨクモ 安否確認サービス2
@@ -2435,7 +2448,7 @@
 - name: ハーモス勤怠
   url: https://hrmos.co/kintai/
   api:
-    - label: API KEY（Secret Key）設定
+    - label: API KEY（Secret Key）生成・更新
       url: https://atdguide.hrmos.co/hc/ja/articles/58758614047769-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E8%A8%AD%E5%AE%9A%E7%94%BB%E9%9D%A2%E3%81%AE-API-KEY%E3%81%AE%E8%A8%AD%E5%AE%9A-Secret-Key-%E3%81%A8%E3%81%AF
 
 - name: バクラク
