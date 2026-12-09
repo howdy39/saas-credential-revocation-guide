@@ -8,6 +8,14 @@
     - label: SCIM トークン設定ガイド（関連）
       url: https://success.15five.com/hc/en-us/articles/50988324130075-Set-up-SCIM-provisioning-with-Google-Workspace
 
+- name: 1Password
+  url: https://1password.com/jp
+  api:
+    - label: Service Accounts 管理・トークン取り消し
+      url: https://www.1password.dev/service-accounts/manage-service-accounts
+    - label: Connect サーバー・トークン管理
+      url: https://www.1password.dev/connect/manage-connect
+
 - name: ActiveCampaign
   url: https://www.activecampaign.com/
   api:
@@ -40,6 +48,12 @@
       url: https://support.aha.io/aha-develop/support-articles/settings/personal-settings~7444667310024510227
     - label: OAuth2 認証ドキュメント
       url: https://www.aha.io/api/oauth2
+
+- name: Airbyte
+  url: https://airbyte.com/
+  api:
+    - label: API アクセス設定（関連）
+      url: https://docs.airbyte.com/platform/using-airbyte/configuring-api-access
 
 - name: Aircall
   url: https://aircall.io/
@@ -75,6 +89,12 @@
   oauth:
     - label: アクセストークン無効化
       url: https://developers.akerun.com/#revoke-token
+
+- name: Algolia
+  url: https://www.algolia.com/
+  api:
+    - label: API キー管理・削除・ローテーション
+      url: https://www.algolia.com/doc/guides/security/api-keys
 
 - name: Amazon Web Services (AWS IAM)
   url: https://aws.amazon.com/
@@ -237,6 +257,12 @@
     - label: 連携アプリ解除
       url: https://5.basecamp-help.com/article/1148-third-party-integrations
 
+- name: Better Stack
+  url: https://betterstack.com/
+  api:
+    - label: API トークン管理
+      url: https://betterstack.com/docs/uptime/api/getting-started-with-uptime-api/
+
 - name: Bigin by Zoho CRM
   url: https://www.bigin.com/jp/
   oauth:
@@ -324,6 +350,12 @@
     - label: Platform アプリ管理
       url: https://docs.box.com/ja/box-admin-tools/how-to-guides-for-admins/managing-platform-apps
 
+- name: Braze
+  url: https://www.braze.com/ja
+  api:
+    - label: REST API キー管理
+      url: https://www.braze.com/docs/ja/api/api_key
+
 - name: Brevo
   url: https://www.brevo.com/
   api:
@@ -331,6 +363,12 @@
       url: https://help.brevo.com/hc/en-us/articles/209467485-Create-and-manage-your-API-keys
     - label: API キー認証（関連）
       url: https://developers.brevo.com/docs/api-key-authentication
+
+- name: BrowserStack
+  url: https://www.browserstack.com/
+  api:
+    - label: アクセスキーのリセット
+      url: https://www.browserstack.com/docs/automate/selenium/reset-access-key
 
 - name: BugSnag
   url: https://www.bugsnag.com/
@@ -350,6 +388,12 @@
   api:
     - label: My Account / API キー管理
       url: https://knowledgebase.businessmap.io/hc/en-us/articles/115003305549-Overview-of-the-My-Account-Menu
+
+- name: Cal.com
+  url: https://cal.com/
+  api:
+    - label: API v2 認証・キー管理（関連）
+      url: https://cal.com/docs/api-reference/v2/introduction
 
 - name: Calendly
   url: https://calendly.com/
@@ -390,6 +434,12 @@
   api:
     - label: API トークン（再発行）
       url: https://help.chatwork.com/hc/ja/articles/115000172402-API%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%82%92%E7%99%BA%E8%A1%8C%E3%81%99%E3%82%8B
+
+- name: CircleCI
+  url: https://circleci.com/ja/
+  api:
+    - label: API トークン管理・削除
+      url: https://circleci.com/docs/guides/toolkit/managing-api-tokens/
 
 - name: Cisco Duo
   url: https://duo.com/
@@ -476,6 +526,12 @@
     - label: SP 削除
       url: https://cg-support.isr.co.jp/hc/ja/articles/8422999722265-%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%97%E3%83%AD%E3%83%90%E3%82%A4%E3%83%80%E3%83%BC%E3%82%92%E5%89%8A%E9%99%A4%E3%81%99%E3%82%8B
 
+- name: Cloudinary
+  url: https://cloudinary.com/
+  api:
+    - label: API キー管理・ローテーション
+      url: https://cloudinary.com/documentation/control_access_to_media#api_keys
+
 - name: CloudTalk
   url: https://www.cloudtalk.io/
   api:
@@ -483,6 +539,17 @@
       url: https://help.cloudtalk.io/guides/authentication
     - label: API キー管理
       url: https://help.cloudtalk.io/en/articles/15272380-how-to-access-and-generate-your-cloudtalk-api-keys
+
+- name: Coda
+  url: https://coda.io/
+  api:
+    - label: URL 不明（PR 歓迎）
+
+- name: Codecov
+  url: https://about.codecov.io/
+  api:
+    - label: Codecov トークン管理
+      url: https://docs.codecov.com/docs/codecov-tokens
 
 - name: Confluence
   url: https://www.atlassian.com/ja/software/confluence
@@ -497,6 +564,12 @@
       url: https://support.conoha.jp/v/addapiuser/
     - label: API ユーザー作成（API・関連）
       url: https://doc.conoha.jp/reference/api-vps3/api-cp-vps3/cp-create_api_user-v3/
+
+- name: Contentful
+  url: https://www.contentful.com/
+  api:
+    - label: アクセストークン管理
+      url: https://www.contentful.com/help/tokens/access-tokens/
 
 - name: ContractS CLM
   url: https://www.contracts.co.jp/
@@ -534,6 +607,14 @@
   api:
     - label: API キー管理
       url: https://docs.grok.com/build/agents-window/security/api-keys
+
+- name: Customer.io
+  url: https://customer.io/
+  api:
+    - label: API 認証情報管理・削除
+      url: https://docs.customer.io/accounts/settings/managing-credentials/
+    - label: Service Accounts トークン管理
+      url: https://docs.customer.io/ai/cli/service-accounts/
 
 - name: Customers Mail Cloud
   url: https://smtps.jp/web/
@@ -591,6 +672,12 @@
     - label: API トークン無効化 API
       url: https://developer.deel.com/api/reference/endpoints/api-tokens/post-api-tokens-by-token-id-invalidate-v-2026-11-05
 
+- name: DeepL
+  url: https://www.deepl.com/ja/translator
+  api:
+    - label: DeepL API キー管理・無効化
+      url: https://support.deepl.com/hc/ja/articles/360020695820-DeepL-API%E3%81%AEAPI%E3%82%AD%E3%83%BC
+
 - name: DeployGate
   url: https://deploygate.com/ja
   api:
@@ -614,6 +701,12 @@
       url: https://developers.dialpad.com/reference/deleteapikey
     - label: API キー管理
       url: https://developers.dialpad.com/docs/api-key-generation
+
+- name: DigitalOcean
+  url: https://www.digitalocean.com/
+  api:
+    - label: PAT 管理・取り消し
+      url: https://docs.digitalocean.com/reference/api/create-personal-access-token/
 
 - name: DirectCloud
   url: https://directcloud.jp/
@@ -675,6 +768,14 @@
       url: https://www.domo.com/docs/s/article/000005240
     - label: アクセストークンの取り消し
       url: https://www.domo.com/docs/s/article/360042934494#revoke-an-access-token
+
+- name: Doppler
+  url: https://www.doppler.com/
+  api:
+    - label: Service Tokens 管理・取り消し
+      url: https://docs.doppler.com/docs/service-tokens
+    - label: Service Token 削除（API）
+      url: https://docs.doppler.com/reference/service_tokens-delete
 
 - name: Drata
   url: https://drata.com/
@@ -771,6 +872,12 @@
     - label: API トークン管理
       url: https://favro.com/developer/#authentication
 
+- name: Figma
+  url: https://www.figma.com/ja-jp/
+  api:
+    - label: Personal Access Token 管理・取り消し
+      url: https://help.figma.com/hc/en-us/articles/8085703771159-Manage-personal-access-tokens
+
 - name: FileForce
   url: https://www.fileforce.jp/
   oauth:
@@ -801,6 +908,14 @@
   api:
     - label: API トークン管理
       url: https://developer.float.com/overview_authentication.html
+
+- name: Fly.io
+  url: https://fly.io/
+  api:
+    - label: トークン取り消し（CLI）
+      url: https://docs.fly.io/flyctl/cmd/fly_tokens_revoke
+    - label: アクセストークン管理
+      url: https://docs.fly.io/security/tokens
 
 - name: formrun
   url: https://form.run/home
@@ -1050,6 +1165,11 @@
     - label: GraphQL API アクセストークン（関連）
       url: https://developer.groovehq.com/graphql/overview/start/
 
+- name: Groq
+  url: https://groq.com/
+  api:
+    - label: URL 不明（PR 歓迎）
+
 - name: Guru
   url: https://www.getguru.com/
   api:
@@ -1154,6 +1274,12 @@
       url: https://support.hubstaff.com/time-tracking-api/
     - label: API 認証（トークン仕様・失効）
       url: https://developer.hubstaff.com/authentication/
+
+- name: Hugging Face
+  url: https://huggingface.co/
+  api:
+    - label: User Access Tokens 管理・取り消し
+      url: https://huggingface.co/docs/hub/security-tokens
 
 - name: IBM MaaS360
   url: https://www.ibm.com/jp-ja/products/maas360
@@ -1296,6 +1422,12 @@
     - label: 共通管理 API トークン
       url: https://jp.kintone.help/general/ja/admin/list_externalservices/api_token
 
+- name: Klaviyo
+  url: https://www.klaviyo.com/
+  api:
+    - label: Private API Key 管理・削除
+      url: https://help.klaviyo.com/hc/en-us/articles/7423954176283
+
 - name: Klipfolio
   url: https://www.klipfolio.com/
   api:
@@ -1432,6 +1564,11 @@
     - label: アカウント設定（個人用 API キー削除）
       url: https://docs.cloud.google.com/looker/docs/user-account?hl=ja
 
+- name: Loom
+  url: https://www.loom.com/
+  api:
+    - label: URL 不明（PR 歓迎）
+
 - name: Lucidchart
   url: https://www.lucidchart.com/
   oauth:
@@ -1463,6 +1600,12 @@
   url: https://magicpod.com/
   api:
     - label: URL 不明（PR 歓迎）
+
+- name: Mailchimp
+  url: https://mailchimp.com/
+  api:
+    - label: API キー管理・取り消し
+      url: https://mailchimp.com/help/about-api-keys/
 
 - name: Mailgun
   url: https://www.mailgun.com/
@@ -1510,6 +1653,12 @@
     - label: API キー管理
       url: https://help.manifest.ly/article/298-managing-api-keys
 
+- name: Mapbox
+  url: https://www.mapbox.jp/
+  api:
+    - label: アクセストークン管理・削除・ローテーション
+      url: https://docs.mapbox.com/accounts/guides/tokens/
+
 - name: Marketo Engage
   url: https://business.adobe.com/jp/products/marketo.html
   api:
@@ -1534,6 +1683,21 @@
   api:
     - label: HMAC API アクセス設定
       url: https://help-center.talenta.co/hc/en-us/articles/11617708664473-How-to-Set-Talenta-s-HMAC-API-Access
+
+- name: Meta for Developers
+  url: https://developers.facebook.com/
+  oauth:
+    - label: 連携アプリ・ゲームの削除
+      url: https://www.facebook.com/help/170585223002660
+  api:
+    - label: アクセストークン管理・無効化
+      url: https://developers.facebook.com/documentation/facebook-login/guides/access-tokens
+
+- name: Metabase
+  url: https://www.metabase.com/
+  api:
+    - label: API キー管理・削除・再生成
+      url: https://www.metabase.com/docs/latest/people-and-groups/api-keys
 
 - name: microCMS
   url: https://microcms.io/
@@ -1584,6 +1748,12 @@
   api:
     - label: REST API 認証（API トークン・関連）
       url: https://missiveapp.com/docs/developers/rest-api#authentication
+
+- name: Mistral AI
+  url: https://mistral.ai/
+  api:
+    - label: API ドキュメント（関連）
+      url: https://docs.mistral.ai/
 
 - name: Mixmax
   url: https://www.mixmax.com/
@@ -1636,6 +1806,12 @@
   api:
     - label: API キー削除
       url: https://docs.n8n.io/connect/n8n-api/authentication#delete-an-api-key
+
+- name: Neon
+  url: https://neon.com/
+  api:
+    - label: API キー管理・取り消し
+      url: https://neon.com/docs/manage/api-keys
 
 - name: Netlify
   url: https://www.netlify.com/
@@ -1708,6 +1884,12 @@
     - label: コネクトの管理・解除
       url: https://www.notion.com/ja/help/add-and-manage-connections-with-the-api
 
+- name: npm
+  url: https://www.npmjs.com/
+  api:
+    - label: アクセストークン取り消し
+      url: https://docs.npmjs.com/revoking-access-tokens/
+
 - name: Okta
   url: https://www.okta.com/
   api:
@@ -1719,6 +1901,12 @@
   api:
     - label: API Credentials 管理
       url: https://developers.onelogin.com/api-docs/2/getting-started/working-with-api-credentials/
+
+- name: OneSignal
+  url: https://onesignal.com/
+  api:
+    - label: API キー管理・ローテーション・取り消し
+      url: https://documentation.onesignal.com/docs/en/keys-and-ids
 
 - name: Onshape
   url: https://www.onshape.com/ja/
@@ -1810,6 +1998,12 @@
     - label: API 連携ガイド
       url: https://support.perdoo.com/en/articles/3629954-api-integration
 
+- name: Perplexity
+  url: https://www.perplexity.ai/
+  api:
+    - label: API クイックスタート（関連）
+      url: https://docs.perplexity.ai/docs/getting-started/quickstart
+
 - name: PHONE APPLI PEOPLE
   url: https://phoneappli.net/papeople/
   api:
@@ -1825,6 +2019,12 @@
       url: https://support.phrase.com/hc/ja/articles/5808341130268-API%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3-Strings-%E3%81%AE%E7%94%9F%E6%88%90
     - label: Strings API 認可削除（API）
       url: https://developers.phrase.com/en/api/strings/authorizations/delete-an-authorization
+
+- name: Pinecone
+  url: https://www.pinecone.io/
+  api:
+    - label: API キー・シークレットのローテーション・削除
+      url: https://docs.pinecone.io/admin/security/rotate-keys-and-secrets
 
 - name: Pingdom
   url: https://www.pingdom.com/
@@ -1883,6 +2083,18 @@
     - label: チーム API キー取り消し
       url: https://learning.postman.com/docs/administration/managing-your-team/managing-api-keys/
 
+- name: Postmark
+  url: https://postmarkapp.com/
+  api:
+    - label: Account / Server API トークン管理
+      url: https://postmarkapp.com/support/article/1008-what-are-the-account-and-server-api-tokens
+
+- name: PyPI
+  url: https://pypi.org/
+  api:
+    - label: API トークン自動失効（Secret Reporting）
+      url: https://docs.pypi.org/api/secrets/
+
 - name: Qiita Team
   url: https://teams.qiita.com/
   api:
@@ -1914,6 +2126,12 @@
     - label: アプリ連携解除
       url: https://quickbooks.intuit.com/learn-support/en-global/help-article/mobile-apps/disconnect-app-quickbooks-online-quickbooks-online/L5y72TDf3_ROW_en
 
+- name: Railway
+  url: https://railway.com/
+  api:
+    - label: Public API トークン管理
+      url: https://docs.railway.com/integrations/api
+
 - name: Re:lation
   url: https://ingage.jp/relation/
   api:
@@ -1935,6 +2153,30 @@
   api:
     - label: API キー管理・削除
       url: https://www.reftab.com/api-docs
+
+- name: Render
+  url: https://render.com/
+  api:
+    - label: API キー管理・取り消し
+      url: https://render.com/docs/api
+
+- name: Replicate
+  url: https://replicate.com/
+  api:
+    - label: API トークン管理・無効化
+      url: https://replicate.com/docs/topics/security/api-tokens
+
+- name: Resend
+  url: https://resend.com/
+  api:
+    - label: API キー管理・削除
+      url: https://resend.com/docs/dashboard/api-keys/introduction
+
+- name: Retool
+  url: https://retool.com/
+  api:
+    - label: Retool API 認証・トークン管理
+      url: https://docs.retool.com/org-users/guides/retool-api/authentication
 
 - name: Rollbar
   url: https://rollbar.com/
@@ -1986,6 +2228,12 @@
   url: https://sp-jp.fujifilm.com/secure_deliver/
   api:
     - label: URL 不明（PR 歓迎）
+
+- name: Segment
+  url: https://www.twilio.com/en-us/segment
+  api:
+    - label: Public API トークン管理
+      url: https://segment.com/docs/api/public-api/
 
 - name: SendGrid
   url: https://sendgrid.com/
@@ -2122,6 +2370,12 @@
     - label: サードパーティ統合用 API キー設定
       url: https://support-splashtopbusiness.splashtop.com/hc/ja/articles/360034476831-%E3%82%B5%E3%83%BC%E3%83%89%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%81%AE%E7%B5%B1%E5%90%88%E3%81%AB%E5%BF%85%E8%A6%81%E3%81%AAAPI%E3%82%AD%E3%83%BC%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95
 
+- name: Splunk
+  url: https://www.splunk.com/ja_jp
+  api:
+    - label: 認証トークン管理・取り消し
+      url: https://docs.splunk.com/Documentation/SplunkCloud/latest/Security/ManageAuthTokens
+
 - name: Square
   url: https://squareup.com/jp/ja
   oauth:
@@ -2138,11 +2392,32 @@
     - label: Console API 概要（関連）
       url: https://docs.statsig.com/console-api/introduction
 
+- name: Statuspage
+  url: https://www.atlassian.com/ja/software/statuspage
+  api:
+    - label: API キーの作成・管理・削除
+      url: https://support.atlassian.com/ja/statuspage/docs/create-and-manage-api-keys/
+
 - name: STORES
   url: https://stores.jp/
   oauth:
     - label: 外部連携の管理・解除
       url: https://help.stores.jp/hc/ja/articles/34292750526361-%E5%A4%96%E9%83%A8%E9%80%A3%E6%90%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84
+
+- name: Storyblok
+  url: https://www.storyblok.com/
+  api:
+    - label: アクセストークン管理・取り消し
+      url: https://www.storyblok.com/docs/concepts/access-tokens
+
+- name: Stripe
+  url: https://stripe.com/jp
+  oauth:
+    - label: Connect OAuth 連携解除（API）
+      url: https://docs.stripe.com/connect/oauth-reference?locale=ja-JP
+  api:
+    - label: API キー管理・ロール・削除
+      url: https://docs.stripe.com/keys?locale=ja-JP
 
 - name: StrongDM
   url: https://delinea.com/strongdm
@@ -2321,6 +2596,15 @@
     - label: OAuth アプリ FAQ（シークレットローテーション・削除）
       url: https://www.twilio.com/docs/iam/oauth-apps/faqs
 
+- name: Typeform
+  url: https://www.typeform.com/
+  oauth:
+    - label: 外部アプリ連携管理・解除
+      url: https://help.typeform.com/hc/en-us/articles/360029577011-connect-your-typeform-to-other-apps
+  api:
+    - label: Personal Access Token 管理・削除
+      url: https://www.typeform.com/developers/get-started/personal-access-token/
+
 - name: Unipos
   url: https://unipos.me/ja/
   api:
@@ -2330,6 +2614,18 @@
   url: https://up-sider.com/
   api:
     - label: URL 不明（PR 歓迎）
+
+- name: Upstash
+  url: https://upstash.com/
+  api:
+    - label: Developer API キー管理（関連）
+      url: https://upstash.com/docs/devops/developer-api/introduction
+
+- name: Vanta
+  url: https://www.vanta.com/
+  oauth:
+    - label: Build Integrations API（トークン停止・関連）
+      url: https://developer.vanta.com/reference/build-integrations/overview
 
 - name: Vercel
   url: https://vercel.com/
@@ -2358,6 +2654,15 @@
     - label: Control Hub 設定
       url: https://help.webex.com/ja-jp/article/4c30cx/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%AB%E3%83%8F%E3%83%96%E3%81%A7-Webex-%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AE%E3%82%B5%E3%83%BC%E3%83%89%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E7%B5%B1%E5%90%88%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%97%E3%81%BE%E3%81%99
 
+- name: Webflow
+  url: https://webflow.com/
+  oauth:
+    - label: アプリ・連携の管理・解除
+      url: https://help.webflow.com/hc/en-us/articles/33961366752787-Manage-Apps-and-Integrations
+  api:
+    - label: API 認証・トークン取り消し
+      url: https://developers.webflow.com/data/reference/authentication
+
 - name: Wistia
   url: https://wistia.com/
   api:
@@ -2371,6 +2676,11 @@
       url: https://support.wix.com/ja/article/wix-api-%E3%82%AD%E3%83%BC%E3%82%92%E7%AE%A1%E7%90%86%E3%81%99%E3%82%8B
     - label: API キー侵害時の対処
       url: https://support.wix.com/ja/article/api-%E3%82%AD%E3%83%BC%E3%81%AE%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6
+
+- name: Wiz
+  url: https://www.wiz.io/
+  api:
+    - label: URL 不明（PR 歓迎）
 
 - name: Wordpress
   url: https://wordpress.com/ja/
@@ -2418,6 +2728,15 @@
   api:
     - label: Wrike API（トークン無効化）
       url: https://help.wrike.com/hc/ja/articles/210409445-Wrike-API
+
+- name: X (Twitter)
+  url: https://x.com/
+  oauth:
+    - label: サードパーティアプリのアクセス取り消し
+      url: https://help.x.com/ja/managing-your-account/connect-or-revoke-access-to-third-party-apps
+  api:
+    - label: API 認証・キー管理
+      url: https://docs.x.com/fundamentals/authentication/overview
 
 - name: X-point Cloud
   url: https://www.atled.jp/xpoint_cloud/
