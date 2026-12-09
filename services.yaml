@@ -2229,8 +2229,8 @@
 - name: Workplace from Meta
   url: https://www.meta.com/ja-jp/workplace/
   api:
-    - label: カスタム統合・アクセストークン管理
-      url: https://developers.facebook.com/docs/workplace/custom-integrations-new?locale=ja_JP
+    - label: アクセストークンのリセット
+      url: https://developers.facebook.com/docs/workplace/reference/permissions/?locale=ja_JP
 
 - name: Wrike
   url: https://www.wrike.com/
