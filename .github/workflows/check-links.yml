@@ -43,6 +43,7 @@ jobs:
             --exclude "^https://www\.bugsnag\.com/$"
             --exclude "^https://clickhouse\.com/$"
             --exclude "^https://www\.domo\.com/ja$"
+            --exclude "^https://www\.domo\.com/docs/s/article/000005240$"
             --exclude "^https://www\.domo\.com/docs/s/article/360042934494"
             --exclude "^https://business\.adobe\.com/jp/products/marketo\.html$"
             --exclude "^https://developer\.apple\.com/"

@@ -11,7 +11,9 @@
 - name: ActiveCampaign
   url: https://www.activecampaign.com/
   api:
-    - label: API キーのリセット
+    - label: API キーのリセット（管理画面）
+      url: https://help.activecampaign.com/hc/en-us/articles/207317590
+    - label: API キーのリセット（API）
       url: https://developers.activecampaign.com/reference/reset-an-api-key
 
 - name: Admina
@@ -169,6 +171,8 @@
   api:
     - label: Client Secret ローテーション
       url: https://auth0.com/docs/get-started/applications/rotate-client-secret
+    - label: API アクセス取り消し（Application Grants）
+      url: https://auth0.com/docs/get-started/applications/revoke-api-access
 
 - name: Autosana
   url: https://autosana.ai/
@@ -297,8 +301,8 @@
 - name: Bonusly
   url: https://bonusly.com/
   api:
-    - label: PAT 管理・取り消し
-      url: https://help.bonus.ly/en/articles/1258685-connecting-to-the-bonusly-api
+    - label: 管理者向け PAT 管理・取り消し
+      url: https://help.bonus.ly/en/articles/15264520-bonusly-api-access-for-admins
 
 - name: Box
   url: https://www.box.com/
@@ -339,7 +343,7 @@
 - name: Calendly
   url: https://calendly.com/
   oauth:
-    - label: OAuth 取り消し
+    - label: OAuth トークン取り消し（API）
       url: https://developer.calendly.com/api-docs/calendly-o-auth/o-auth/post-oauth-revoke
   api:
     - label: PAT 管理
@@ -600,10 +604,8 @@
 - name: Discord
   url: https://discord.com/
   oauth:
-    - label: アプリ削除・認証解除
-      url: https://support-apps.discord.com/hc/ja/articles/26577510840087-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%81%AF
-    - label: サーバー連携管理
-      url: https://support.discord.com/hc/ja/articles/360045093012-%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E9%80%A3%E6%90%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B8
+    - label: OAuth2 トークン取り消し（API）
+      url: https://docs.discord.com/developers/topics/oauth2
   api:
     - label: Bot トークン
       url: https://support-dev.discord.com/hc/en-us/articles/6470840524311-Why-can-t-I-copy-my-bot-s-token
@@ -644,6 +646,8 @@
 - name: Domo
   url: https://www.domo.com/ja
   api:
+    - label: API クライアント管理・削除
+      url: https://www.domo.com/docs/s/article/000005240
     - label: アクセストークンの取り消し
       url: https://www.domo.com/docs/s/article/360042934494#revoke-an-access-token
 
@@ -1240,6 +1244,9 @@
       url: https://developers.kommo.com/docs/oauth-20
     - label: 連携の権限・アクセス取り消し
       url: https://developers.kommo.com/docs/permissions
+  api:
+    - label: 長期トークン管理・取り消し
+      url: https://developers.kommo.com/docs/long-lived-token
 
 - name: LANSCOPE エンドポイントマネージャー（デバイス）
   url: https://www.lanscope.jp/endpoint-manager/
@@ -1686,6 +1693,8 @@
       url: https://support.phrase.com/hc/ja/articles/22675071795996-Phrase-Platform-API-%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E7%AE%A1%E7%90%86
     - label: Strings API アクセストークン管理（削除）
       url: https://support.phrase.com/hc/ja/articles/5808341130268-API%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3-Strings-%E3%81%AE%E7%94%9F%E6%88%90
+    - label: Strings API 認可削除（API）
+      url: https://developers.phrase.com/en/api/strings/authorizations/delete-an-authorization
 
 - name: Pingdom
   url: https://www.pingdom.com/
@@ -1711,12 +1720,10 @@
 - name: Pipedrive
   url: https://www.pipedrive.com/ja
   api:
+    - label: ユーザーの API アクセス無効化・取り消し
+      url: https://support.pipedrive.com/ja/article/can-all-users-access-the-pipedrive-api
     - label: 個人用 API キーの確認方法
       url: https://support.pipedrive.com/ja/article/how-can-i-find-my-personal-api-key
-    - label: API トークン確認方法（開発者ドキュメント）
-      url: https://pipedrive.readme.io/docs/how-to-find-the-api-token
-    - label: 会社ユーザーの API アクセス有効化・無効化設定
-      url: https://pipedrive.readme.io/docs/enabling-api-for-company-users
 
 - name: Pipefy
   url: https://www.pipefy.com/
@@ -2279,8 +2286,7 @@
 - name: Zeplin
   url: https://zeplin.io/
   api:
-    - label: Personal Access Token 管理
-      url: https://docs.zeplin.dev/docs/getting-started-with-zeplin-api
+    - label: URL 不明（PR 歓迎）
 
 - name: Zoho Analytics
   url: https://www.zoho.com/jp/analytics/
