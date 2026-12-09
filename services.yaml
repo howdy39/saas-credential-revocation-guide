@@ -2239,8 +2239,6 @@
       url: https://support.teamwork.com/projects/frequently-asked-questions/locating-your-api-key
     - label: API キー管理・無効化（Teamwork Spaces）
       url: https://support.teamwork.com/spaces/settings/managing-your-api-keys
-    - label: API キー管理・無効化（Teamwork Desk）
-      url: https://support.teamwork.com/desk/site-settings/generating-an-api-key
     - label: API 認証ガイド
       url: https://apidocs.teamwork.com/guides/teamwork/authentication
 
