@@ -5,7 +5,7 @@
 - name: 15Five
   url: https://www.15five.com/
   api:
-    - label: SCIM OAuth トークン管理
+    - label: SCIM トークン設定ガイド（関連）
       url: https://success.15five.com/hc/en-us/articles/50988324130075-Set-up-SCIM-provisioning-with-Google-Workspace
 
 - name: ActiveCampaign
