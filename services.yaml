@@ -2599,10 +2599,10 @@
 - name: Typeform
   url: https://www.typeform.com/
   oauth:
-    - label: 外部アプリ連携管理・解除
-      url: https://help.typeform.com/hc/en-us/articles/360029577011-connect-your-typeform-to-other-apps
+    - label: OAuth アプリ管理・クライアントシークレット再生成
+      url: https://www.typeform.com/developers/get-started/applications/
   api:
-    - label: Personal Access Token 管理・削除
+    - label: Personal Access Token 管理・再生成・削除
       url: https://www.typeform.com/developers/get-started/personal-access-token/
 
 - name: Unipos
