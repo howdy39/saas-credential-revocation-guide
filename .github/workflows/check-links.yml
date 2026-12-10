@@ -54,5 +54,9 @@ jobs:
             --exclude "^https://docs\.cyberark\.com/"
             --exclude "^https://karte\.io/$"
             --exclude "^https://www\.exgen\.co\.jp/extic/$"
+            --exclude "^https://crates\.io/$"
+            --exclude "^https://www\.sophos\.com/ja-jp$"
+            --exclude "^https://www\.cybereason\.co\.jp/$"
+            --exclude "^https://www\.wingarc\.com/product/motionboard/$"
             README.md
           fail: true
