@@ -54,5 +54,7 @@ jobs:
             --exclude "^https://docs\.cyberark\.com/"
             --exclude "^https://karte\.io/$"
             --exclude "^https://www\.exgen\.co\.jp/extic/$"
+            --exclude "^https://crates\.io/$"
+            --exclude "^https://www\.sophos\.com/ja-jp$"
             README.md
           fail: true
