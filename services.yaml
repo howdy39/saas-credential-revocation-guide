@@ -156,6 +156,14 @@
     - label: API キーの削除
       url: https://www.alibabacloud.com/help/ja/ram/user-guide/delete-api-key
 
+- name: Amazon Business
+  url: https://business.amazon.co.jp/
+  oauth:
+    - label: App Center アプリ認可フロー（関連）
+      url: https://docs.business.amazon.com/docs/app-center-authorization-workflow
+    - label: API アプリ認可・アクセス削除（関連）
+      url: https://docs.business.amazon.com/docs/step-1-authorize-your-amazon-business-api-apps
+
 - name: Amazon Seller Central (SP-API)
   url: https://sell.amazon.co.jp/
   oauth:
@@ -208,6 +216,14 @@
   api:
     - label: API トークン管理・取り消し
       url: https://docs.api.appfollow.io/reference/api-management-in-appfollow
+
+- name: Apple Business（旧Apple Business Manager）
+  url: https://www.apple.com/jp/business/
+  api:
+    - label: サービスアカウント削除・API 接続の無効化
+      url: https://support.apple.com/ja-jp/guide/business/abcb4226f877/web
+    - label: API アカウント作成ガイド（関連）
+      url: https://support.apple.com/ja-jp/guide/business/axm33189f66a/web
 
 - name: Apple Developer Enterprise Program
   url: https://developer.apple.com/jp/programs/enterprise/
@@ -567,6 +583,21 @@
   api:
     - label: API キー管理・無効化・削除
       url: https://www.chargebee.com/docs/billing/2.0/site-configuration/api_keys
+
+- name: ChatGPT
+  url: https://chatgpt.com/
+  oauth:
+    - label: 接続済みアプリの接続解除
+      url: https://help.openai.com/ja-jp/articles/11487775-connected-apps-in-chatgpt
+    - label: アプリアカウントの接続解除
+      url: https://help.openai.com/ja-jp/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt
+    - label: 「ChatGPT でサインイン」連携の切断
+      url: https://help.openai.com/ja-jp/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites
+    - label: 管理者によるアプリの無効化（Business / Enterprise / Edu）
+      url: https://help.openai.com/ja-jp/articles/11509118-admin-controls-security-and-compliance-for-plugins-and-apps
+  api:
+    - label: 管理者キー（Admin key）の取り消し（Enterprise / Edu / Healthcare）
+      url: https://help.openai.com/ja-jp/articles/20001407-managing-admin-keys-in-admin-console
 
 - name: ChatPlus（チャットプラス）
   url: https://chatplus.jp/
