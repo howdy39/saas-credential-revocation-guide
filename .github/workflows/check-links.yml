@@ -9,6 +9,8 @@ on:
     paths:
       - "services.yaml"
       - "scripts/generate_readme.py"
+      - "scripts/check_links.py"
+      - ".github/workflows/check-links.yml"
 
 jobs:
   validate-and-check-links:
@@ -16,6 +18,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -28,7 +32,33 @@ jobs:
       - name: Validate services.yaml and render README.md
         run: python3 scripts/generate_readme.py
 
+      - name: Collect changed URLs for PR
+        if: github.event_name == 'pull_request'
+        id: changed-urls
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          python3 - <<'PY'
+          import os, sys
+          from pathlib import Path
+          sys.path.insert(0, "scripts")
+          from check_links import collect_changed_urls
+
+          changed = collect_changed_urls(os.environ["BASE_SHA"])
+          out = Path(os.environ["RUNNER_TEMP"]) / "changed_urls.md"
+          lines = [f"- {name}: <{url}>" for name, url in changed]
+          out.write_text("\n".join(lines) + ("\n" if lines else ""), encoding="utf-8")
+
+          print(f"Changed/added URLs to check: {len(changed)}")
+          for name, url in changed:
+              print(f"  - [{name}] {url}")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write(f"has_urls={'true' if changed else 'false'}\n")
+          PY
+
       - name: Check links with lychee
+        if: github.event_name != 'pull_request' || steps.changed-urls.outputs.has_urls == 'true'
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
@@ -58,5 +88,5 @@ jobs:
             --exclude "^https://www\.sophos\.com/ja-jp$"
             --exclude "^https://www\.cybereason\.co\.jp/$"
             --exclude "^https://www\.wingarc\.com/product/motionboard/$"
-            README.md
+            ${{ github.event_name == 'pull_request' && format('{0}/changed_urls.md', runner.temp) || 'README.md' }}
           fail: true

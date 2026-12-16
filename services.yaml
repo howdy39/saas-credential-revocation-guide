@@ -1277,7 +1277,7 @@
       url: https://docs.fortinet.com/document/forticloud/latest/identity-access-management-iam/264675/managing-api-users
 
 - name: Framer
-  url: https://www.framer.com/ja/
+  url: https://www.framer.com/
   api:
     - label: Server API キー発行・設定（関連）
       url: https://www.framer.com/developers/server-api-quick-start
