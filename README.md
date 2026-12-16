@@ -1,7 +1,7 @@
 <!-- This file is auto-generated from services.yaml. Do not edit directly. -->
 # SaaS 認証情報・OAuth 連携解除クイックガイド
 
-インシデント発生時や定期棚卸しの際に、SaaS の **OAuth 連携解除・API キー／トークン無効化** に関する公式ドキュメントへ素早く辿り着くためのリンク集です（現在 612 サービス掲載、アルファベット順 → 五十音順）。
+インシデント発生時や定期棚卸しの際に、SaaS の **OAuth 連携解除・API キー／トークン無効化** に関する公式ドキュメントへ素早く辿り着くためのリンク集です（現在 615 サービス掲載、アルファベット順 → 五十音順）。
 
 * `Cmd + F` / `Ctrl + F` でサービス名を検索してご利用ください。
 * 正データは [`services.yaml`](services.yaml) で管理しています（そのまま CSV 化・社内ツール取り込み等にも利用できます）。
@@ -32,6 +32,7 @@
 | **Akerun** | [akerun.com](https://akerun.com/) | [アクセストークン無効化](https://developers.akerun.com/#revoke-token) | - |
 | **Algolia** | [algolia.com](https://www.algolia.com/) | - | [API キー管理・削除・ローテーション](https://www.algolia.com/doc/guides/security/api-keys) |
 | **Alibaba Cloud** | [alibabacloud.com/ja](https://www.alibabacloud.com/ja) | [OAuth アプリケーションの削除](https://www.alibabacloud.com/help/ja/ram/delete-an-application) | [RAM アクセスキーの無効化](https://www.alibabacloud.com/help/ja/ram/user-guide/disable-an-accesskey-pair-of-a-ram-user) / [RAM アクセスキーの削除](https://www.alibabacloud.com/help/ja/ram/user-guide/delete-an-accesskey-pair-of-a-ram-user) / [API キーの削除](https://www.alibabacloud.com/help/ja/ram/user-guide/delete-api-key) |
+| **Amazon Business** | [business.amazon.co.jp](https://business.amazon.co.jp/) | [App Center アプリ認可フロー（関連）](https://docs.business.amazon.com/docs/app-center-authorization-workflow) / [API アプリ認可・アクセス削除（関連）](https://docs.business.amazon.com/docs/step-1-authorize-your-amazon-business-api-apps) | - |
 | **Amazon Seller Central** (SP-API) | [sell.amazon.co.jp](https://sell.amazon.co.jp/) | [認可の取り消し（OAuth・自己認可）](https://developer-docs.amazon.com/sp-api/docs/revoke-authorizations) | [LWA 認証情報のローテーション](https://developer-docs.amazon.com/sp-api/docs/rotating-your-apps-lwa-credentials) / [アプリケーションの削除](https://developer-docs.amazon.com/sp-api/docs/delete-an-application-from-your-developer-account) |
 | **Amazon Web Services** (AWS IAM) | [aws.amazon.com](https://aws.amazon.com/) | - | [IAM ロールの削除](https://docs.aws.amazon.com/ja_jp/IAM/latest/UserGuide/id_roles_manage_delete.html) / [IAM アクセスキー](https://docs.aws.amazon.com/ja_jp/IAM/latest/UserGuide/id_credentials_access-keys.html) |
 | **Amplitude** | [amplitude.com](https://amplitude.com/) | - | [SCIM キー管理・再生成](https://amplitude.com/docs/ja/admin/account-management/scim-provision) |
@@ -39,6 +40,7 @@
 | **App Store Connect** | [developer.apple.com/jp/app-st…](https://developer.apple.com/jp/app-store-connect/) | - | [App Store Connect API キー管理・無効化](https://developer.apple.com/jp/help/app-store-connect/get-started/app-store-connect-api/) / [API キーの無効化](https://developer.apple.com/documentation/appstoreconnectapi/revoking-api-keys) |
 | **AppFigures** | [appfigures.com](https://appfigures.com/) | - | [API クライアント・キー管理](https://help.appfigures.com/en/article/making-your-first-api-request-1rqbwy7/) / [API 認証・クライアント設定](https://docs.appfigures.com/guides/authentication/) |
 | **AppFollow** | [appfollow.io](https://appfollow.io/) | - | [API トークン管理・取り消し](https://docs.api.appfollow.io/reference/api-management-in-appfollow) |
+| **Apple Business（旧Apple Business Manager）** | [apple.com/jp/business](https://www.apple.com/jp/business/) | - | [サービスアカウント削除・API 接続の無効化](https://support.apple.com/ja-jp/guide/business/abcb4226f877/web) / [API アカウント作成ガイド（関連）](https://support.apple.com/ja-jp/guide/business/axm33189f66a/web) |
 | **Apple Developer Enterprise Program** | [developer.apple.com/jp/progra…](https://developer.apple.com/jp/programs/enterprise/) | - | [Enterprise Program API キー管理・無効化](https://developer.apple.com/jp/help/account/keys/enterprise-program-api/) / [API キーの無効化](https://developer.apple.com/documentation/enterpriseprogramapi/revoking-api-keys) |
 | **AppsFlyer** | [appsflyer.com/ja](https://www.appsflyer.com/ja/) | - | [AppsFlyer トークンの管理・削除](https://support.appsflyer.com/hc/ja/articles/360004562377-AppsFlyer%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%AE%E7%AE%A1%E7%90%86) |
 | **Asana** | [asana.com](https://asana.com/) | [API / 認可解除](https://help.asana.com/s/article/api?language=ja) / [管理者向け連携管理](https://help.asana.com/s/article/app-management-and-integrations?language=ja) | [API / 認可解除](https://help.asana.com/s/article/api?language=ja) |
@@ -87,6 +89,7 @@
 | **Canny** | [canny.io](https://canny.io/) | - | [API リファレンス（Secret API Key 認証）](https://developers.canny.io/api-reference) / [API & Webhooks ヘルプ](https://help.canny.io/en/articles/4195400-the-canny-api) |
 | **Canva** | [canva.com/ja_jp](https://www.canva.com/ja_jp/) | - | [SCIM プロビジョニングと解除](https://www.canva.com/ja_jp/help/scim-provisioning-and-deprovisioning/) / [SCIM API 認証（トークン失効・再生成）](https://www.canva.dev/docs/scim/authentication/) |
 | **Chargebee** | [chargebee.com](https://www.chargebee.com/) | - | [API キー管理・無効化・削除](https://www.chargebee.com/docs/billing/2.0/site-configuration/api_keys) |
+| **ChatGPT** | [chatgpt.com](https://chatgpt.com/) | [接続済みアプリの接続解除](https://help.openai.com/ja-jp/articles/11487775-connected-apps-in-chatgpt) / [アプリアカウントの接続解除](https://help.openai.com/ja-jp/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt) / [「ChatGPT でサインイン」連携の切断](https://help.openai.com/ja-jp/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites) / [管理者によるアプリの無効化（Business / Enterprise / Edu）](https://help.openai.com/ja-jp/articles/11509118-admin-controls-security-and-compliance-for-plugins-and-apps) | [管理者キー（Admin key）の取り消し（Enterprise / Edu / Healthcare）](https://help.openai.com/ja-jp/articles/20001407-managing-admin-keys-in-admin-console) |
 | **ChatPlus（チャットプラス）** | [chatplus.jp](https://chatplus.jp/) | - | [外部連携 API 出力 ON/OFF・削除](https://faq.chatplus.jp/article/189) / [API 一覧（関連）](https://faq.chatplus.jp/article/188) |
 | **Chatwork** | [go.chatwork.com/ja](https://go.chatwork.com/ja/) | [OAuth クライアント（シークレット再発行）](https://help.chatwork.com/hc/ja/articles/115000169521-OAuth%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B) | [API利用申請の承認・却下（利用停止・管理者向け）](https://help.chatwork.com/hc/ja/articles/115000169501-API%E3%81%AE%E5%88%A9%E7%94%A8%E7%94%B3%E8%AB%8B%E3%82%92%E6%89%BF%E8%AA%8D-%E5%8D%B4%E4%B8%8B%E3%81%99%E3%82%8B) |
 | **Checkly** | [checklyhq.com](https://www.checklyhq.com/) | - | [API キー管理・削除](https://www.checklyhq.com/docs/admin/creating-api-key/) |
